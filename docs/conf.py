@@ -9,8 +9,8 @@ from datetime import date
 # ============================================================================
 
 guide_name = 'advISO Glossary of Terms'
-author = 'advISO Team'
-copyright = f'{author} & contributors'
+author = 'Cardiff University, Public Health Wales, Wellcome Sanger Institute & University of the Western Cape'
+copyright = f'{date.today().year}, {author}'
 release = '0.1'
 version = '0.1.0'
 
