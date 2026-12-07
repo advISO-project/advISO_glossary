@@ -11,9 +11,9 @@ type: Feature
 
 ## Proposed glossary term
 
-Thanks for helping to grow the [advISO Glossary of Terms](https://adviso-glossary.readthedocs.io/en/latest/glossary.html)! Please complete as many sections as you can. A maintainer will help refine the wording before the term is added.
+Thanks for helping to grow the [advISO Glossary of Terms](https://adviso-glossary.readthedocs.io/en/latest/pages/glossary.html)! Please complete as many sections as you can. A maintainer will help refine the wording before the term is added.
 
-Before you start, please search the [existing glossary](https://adviso-glossary.readthedocs.io/en/latest/glossary.html) and open issues to check the term isn't already covered or proposed.
+Before you start, please search the [existing glossary](https://adviso-glossary.readthedocs.io/en/latest/pages/glossary.html) and open issues to check the term isn't already covered or proposed.
 
 ---
 

@@ -10,7 +10,7 @@ type: Feature
 
 ## Propose change to an existing glossary term
 
-Thanks for helping to improve the [advISO Glossary of Terms](https://adviso-glossary.readthedocs.io/en/latest/glossary.html)! Please complete as many sections as you can. A maintainer will review the suggestion and help refine the wording before any change is made.
+Thanks for helping to improve the [advISO Glossary of Terms](https://adviso-glossary.readthedocs.io/en/latest/pages/glossary.html)! Please complete as many sections as you can. A maintainer will review the suggestion and help refine the wording before any change is made.
 
 Before you start, please check open issues to see whether a change to this term has already been proposed.
 
@@ -34,6 +34,7 @@ Before you start, please check open issues to see whether a change to this term 
 - [ ] Example usage (wet-lab)
 - [ ] Bioinformatics translation
 - [ ] Example usage (bioinformatics)
+- [ ] Common confusion
 - [ ] Ontological references
 - [ ] Source standard or clause reference
 
