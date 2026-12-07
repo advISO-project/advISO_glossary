@@ -31,7 +31,8 @@ SAME_MEANING = {"as above", "same as above", "as above."}
 
 TEAL, TEAL_DARK, TEAL_BG = colors.HexColor("#A9741F"), colors.HexColor("#7E5615"), colors.HexColor("#FBF5EA")
 GREY, GREY_BG = colors.HexColor("#7A8494"), colors.HexColor("#F5F7FA")
-BIO_BG = colors.HexColor("#FBF5EA")
+BIO_BG = colors.HexColor("#F1F7F6")
+BIO, BIO_DARK = colors.HexColor("#4E8A85"), colors.HexColor("#3F6965")
 AMBER, AMBER_BG = colors.HexColor("#D99A1E"), colors.HexColor("#FFF8EB")
 INK, MUTED, RULE = colors.HexColor("#14171C"), colors.HexColor("#5B6270"), colors.HexColor("#E1E4E8")
 
@@ -127,7 +128,7 @@ def write_pdf(rows):
         "ex": ParagraphStyle("ex", fontName="Helvetica-Oblique", fontSize=9, leading=12.5, textColor=colors.HexColor("#3C424C"), leftIndent=8, spaceBefore=4),
         "meta": ParagraphStyle("meta", fontName="Helvetica", fontSize=8.5, leading=12, textColor=MUTED, spaceBefore=3),
     }
-    S["blabel"] = ParagraphStyle("blabel", parent=S["label"], textColor=TEAL_DARK)
+    S["blabel"] = ParagraphStyle("blabel", parent=S["label"], textColor=BIO_DARK)
     S["alabel"] = ParagraphStyle("alabel", parent=S["label"], textColor=colors.HexColor("#9A6A0E"))
 
     W = A4[0] - 36 * mm
@@ -208,13 +209,13 @@ def write_pdf(rows):
             current = letter
         tags = []
         if r["_same"]:
-            tags.append('<font color="#7E5615" size="8">  SAME MEANING IN BIOINFORMATICS</font>')
+            tags.append('<font color="#3F6965" size="8">  SAME MEANING IN BIOINFORMATICS</font>')
         if r["Source"]:
             tags.append('<font color="#17A2B8" size="8">  PILOT SITE WORKSHOP</font>')
         head = Paragraph(f'<a name="{re.sub(r"[^a-z0-9]+", "-", r["Term"].lower())}"/>{html.escape(r["Term"])}{"".join(tags)}', S["term"])
         parts = [block(S["label"], "IN THE LABORATORY (ISO)", r["Definition (laboratory, ISO)"], r["Example (laboratory)"], GREY, GREY_BG), Spacer(1, 3)]
         bio = r["Bioinformatics translation"] or "No bioinformatics translation yet."
-        parts += [block(S["blabel"], "IN BIOINFORMATICS", bio, r["Example (bioinformatics)"], TEAL, BIO_BG)]
+        parts += [block(S["blabel"], "IN BIOINFORMATICS", bio, r["Example (bioinformatics)"], BIO, BIO_BG)]
         if r["Common confusion"]:
             parts += [Spacer(1, 3), block(S["alabel"], "COMMON CONFUSION", r["Common confusion"], "", AMBER, AMBER_BG)]
         meta = []

@@ -104,7 +104,7 @@ a.ct-action:hover { transform:translateY(-2px); box-shadow:0 6px 14px rgba(0,0,0
 .ct-part b { display:block; color:#14171C; margin-bottom:2px; }
 .ct-part span { color:#404040; font-size:95%; }
 .ct-lab { background:#F5F7FA; border-left-color:#7A8494; }
-.ct-bio { background:#FBF5EA; border-left-color:#A9741F; }
+.ct-bio { background:#F1F7F6; border-left-color:#4E8A85; }
 .ct-conf { background:#FFF8EB; border-color:#F1DFB8; border-left-color:#D99A1E; }
 .ct-dodont { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0 18px; }
 .ct-do, .ct-dont { border-radius:8px; padding:10px 14px 4px; border:1px solid #E1E4E8; background:#fff; }

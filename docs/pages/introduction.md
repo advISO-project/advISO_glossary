@@ -105,9 +105,9 @@ Each term in the {ref}`glossary <glossary>` shows its name and a one-line summar
 .in-part b { display:block; color:#14171C; margin-bottom:2px; }
 .in-part span { color:#404040; font-size:95%; }
 .in-lab { background:#F5F7FA; border-left-color:#7A8494; }
-.in-bio { background:#FBF5EA; border-left-color:#A9741F; }
+.in-bio { background:#F1F7F6; border-left-color:#4E8A85; }
 .in-conf { background:#FFF8EB; border-color:#F1DFB8; border-left-color:#D99A1E; }
-.in-same { font-style:normal; font-size:12px; font-weight:600; padding:1px 7px; border-radius:10px; background:#FBF5EA; color:#7E5615; border:1px solid #EEDDBF; white-space:nowrap; }
+.in-same { font-style:normal; font-size:12px; font-weight:600; padding:1px 7px; border-radius:10px; background:#ECF3F2; color:#3F6965; border:1px solid #CFE0DE; white-space:nowrap; }
 </style>
 ```
 

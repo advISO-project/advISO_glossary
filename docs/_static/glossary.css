@@ -27,7 +27,7 @@
 .gl-badges { display: inline-flex; gap: 6px; flex-wrap: wrap; }
 .gl-badges .sd-badge, .gl-badge { font-size: 11px; line-height: 1.5; }
 .gl-badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-weight: 600; }
-.gl-badge-same { background: #FBF5EA; color: #7E5615; border: 1px solid #EEDDBF; }
+.gl-badge-same { background: #ECF3F2; color: #3F6965; border: 1px solid #CFE0DE; }
 .gl-summary { flex-basis: 100%; font-size: 14px; color: #5B6270; line-height: 1.4; }
 .gl-entry[open] .gl-summary { display: none; }
 
@@ -36,9 +36,9 @@
 .gl-col { border-radius: 8px; padding: 10px 12px; }
 .gl-col p { margin: 0 0 8px; font-size: 15px; line-height: 1.5; }
 .gl-col-lab { background: #F5F7FA; border-left: 4px solid #7A8494; }
-.gl-col-bio { background: #FBF5EA; border-left: 4px solid #A9741F; }
+.gl-col-bio { background: #F1F7F6; border-left: 4px solid #4E8A85; }
 .rst-content .gl-col h3.gl-col-title { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; margin: 0 0 6px; color: #555D6A; }
-.gl-col-bio h3.gl-col-title { color: #7E5615 !important; }
+.gl-col-bio h3.gl-col-title { color: #3F6965 !important; }
 .gl-label { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: #8A919C; margin-bottom: 2px; }
 .gl-example { border-left: 3px solid #D5DAE0; padding-left: 10px; margin-top: 6px; }
 .gl-example p { font-style: italic; color: #3C424C; font-size: 14px !important; }
