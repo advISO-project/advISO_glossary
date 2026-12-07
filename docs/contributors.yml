@@ -2,9 +2,15 @@ intro: >
   This glossary is a community effort. We are grateful to everyone who has
   contributed their time and expertise to make it better.
 
+# Each person can also have an optional organisation, shown on their card, e.g.
+#   - name: Jo Bloggs
+#     github: jbloggs
+#     organisation: Public Health Wales
+
 authors:
   - name: Ash Sendell-Price
     github: ASendellPrice
+    organisation: Public Health Wales
 
 maintainers:
   - name: advISO Project
@@ -17,3 +23,10 @@ contributors:
     github: advISO-project
   - name: Ash Sendell-Price
     github: ASendellPrice
+
+# Thanks to groups who are not listed individually above.
+acknowledgements:
+  - >
+    We also thank the participants of the advISO October 2026 Pilot Site
+    Workshop, who contributed definitions to the glossary. Their entries are
+    marked with a Pilot Site Workshop badge.
