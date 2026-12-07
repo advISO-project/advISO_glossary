@@ -1,1939 +1,712 @@
+(glossary)=
+
 # Glossary of ISO terms
 
+Each entry gives the meaning of the term in an ISO 15189 laboratory alongside what it means for bioinformatics. The examples are drawn from {ref}`Pathogen Exemplar <case-study>`, the fictional case study used across the advISO Guide Series.
+
+Entries marked <span class='gl-badge gl-badge-ws'>Pilot Site Workshop</span> include definitions contributed by participants at the advISO October 2026 Pilot Site Workshop.
+
 ```{raw} html
-<input type="text" id="glossarySearch" placeholder="Search glossary..." style="width: 100%; padding: 8px; margin-bottom: 16px; font-size: 1em;">
+<div class="gl-downloads"><span>Download the glossary:</span><a href="../_static/downloads/advISO_Glossary_of_Terms.pdf" download>PDF</a><a href="../_static/downloads/advISO_Glossary_of_Terms.xlsx" download>Excel</a><a href="../_static/downloads/advISO_Glossary_of_Terms.csv" download>CSV</a></div>
+<div class="gl-toolbar">
+  <div class="gl-search">
+    <input type="search" id="glossarySearch" placeholder="Search terms, definitions and examples…" aria-label="Search the glossary">
+    <button type="button" id="glossaryClear" aria-label="Clear search" hidden>Clear</button>
+  </div>
+  <nav class="gl-az" aria-label="Jump to letter"><a href="#gl-letter-A" data-letter="A">A</a><span class="gl-az-off">B</span><a href="#gl-letter-C" data-letter="C">C</a><a href="#gl-letter-D" data-letter="D">D</a><a href="#gl-letter-E" data-letter="E">E</a><a href="#gl-letter-F" data-letter="F">F</a><span class="gl-az-off">G</span><span class="gl-az-off">H</span><a href="#gl-letter-I" data-letter="I">I</a><span class="gl-az-off">J</span><span class="gl-az-off">K</span><a href="#gl-letter-L" data-letter="L">L</a><a href="#gl-letter-M" data-letter="M">M</a><a href="#gl-letter-N" data-letter="N">N</a><span class="gl-az-off">O</span><a href="#gl-letter-P" data-letter="P">P</a><a href="#gl-letter-Q" data-letter="Q">Q</a><a href="#gl-letter-R" data-letter="R">R</a><a href="#gl-letter-S" data-letter="S">S</a><a href="#gl-letter-T" data-letter="T">T</a><a href="#gl-letter-U" data-letter="U">U</a><a href="#gl-letter-V" data-letter="V">V</a><a href="#gl-letter-W" data-letter="W">W</a><span class="gl-az-off">X</span><span class="gl-az-off">Y</span><span class="gl-az-off">Z</span></nav>
+  <p class="gl-count" id="glossaryCount" aria-live="polite">90 terms</p>
+</div>
+<p class="gl-empty" id="glossaryEmpty" hidden>No terms match your search. <a href="https://github.com/advISO-project/advISO_glossary/issues/new/choose">Suggest a new term</a>.</p>
+```
+
+```{raw} html
+<section class="gl-group" data-letter="A"><h2 class="gl-letter" id="gl-letter-A">A</h2>
 ```
 
 (acceptability_criteria)=
 
-::::{dropdown} Acceptability criteria
-
-Predefined specifications or limits used to determine whether a result, process, or product is considered fit for purpose. Must be documented before testing, e.g., control values must fall within a certain range, PCR efficiency must meet specified thresholds.
-
-**Example usage:**  
-*“Acceptability criteria for the qPCR assay required that positive control Ct values fall within ±1.0 of the established mean and that the negative control showed no amplification before results were approved.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Predefined quality control (QC) or performance thresholds applied to sequencing data and pipelines. Examples include minimum read quality (e.g., Phred ≥ 30), acceptable mapping/alignment rate (e.g., ≥ 90%), and validated benchmark performance (e.g., sensitivity, specificity, and PPV for variant calling). May also cover reproducibility and runtime expectations for bioinformatics workflows.
-
-**Example usage:**  
-*“Acceptability criteria required that at least 90% of exome target bases achieved a minimum coverage of 20×”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="acceptability_criteria" data-id="acceptability_criteria" data-search="acceptability criteria predefined specifications or limits used to determine whether a result, process, or product is considered fit for purpose. must be documented before testing, e.g., control values must fall within a certain range, pcr efficiency must meet specified thresholds. acceptability criteria for exemplar sequencing library preparation required the no-template control to produce no library and the positive control to pass before the run could be sequenced. predefined quality control (qc) or performance thresholds applied to sequencing data and pipelines. examples include minimum read quality (e.g., phred ≥ 30), acceptable mapping/alignment rate (e.g., ≥ 90%), and validated benchmark performance (e.g., sensitivity, specificity, and ppv for variant calling). may also cover reproducibility and runtime expectations for bioinformatics workflows. acceptability criteria in the exemplar sequencing pipeline required at least 95% of the genome to be covered at 100× or more, with a mean depth of at least 1,000×, before a sample&#x27;s results could be released."><summary><span class="gl-term">Acceptability criteria</span><span class="gl-badges"></span><span class="gl-summary">Predefined specifications or limits used to determine whether a result, process, or product is considered fit for purpose.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Predefined specifications or limits used to determine whether a result, process, or product is considered fit for purpose. Must be documented before testing, e.g., control values must fall within a certain range, PCR efficiency must meet specified thresholds.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Acceptability criteria for Exemplar sequencing library preparation required the no-template control to produce no library and the positive control to pass before the run could be sequenced.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Predefined quality control (QC) or performance thresholds applied to sequencing data and pipelines. Examples include minimum read quality (e.g., Phred ≥ 30), acceptable mapping/alignment rate (e.g., ≥ 90%), and validated benchmark performance (e.g., sensitivity, specificity, and PPV for variant calling). May also cover reproducibility and runtime expectations for bioinformatics workflows.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Acceptability criteria in the Exemplar sequencing pipeline required at least 95% of the genome to be covered at 100× or more, with a mean depth of at least 1,000×, before a sample&#x27;s results could be released.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="acceptability_criteria" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (accreditation)=
 
-::::{dropdown} Accreditation
-
-Formal recognition by an authoritative body that a laboratory or organisation is competent to perform specific tests or activities in accordance with established standards (e.g., ISO 15189).
-
-**Example usage:**  
-*“The laboratory received ISO 15189 accreditation for molecular diagnostics, confirming it met all requirements for quality management, personnel competence, and technical performance.”*
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-primary sd-text-white" href="http://id.nlm.nih.gov/mesh/D000068" title="Certification as complying with a standard set by non-governmental organizations, applied for by institutions, programs, and facilities on a voluntary basis">mesh:D000068</a> 
+<details class="gl-entry" id="accreditation" data-id="accreditation" data-search="accreditation formal recognition by an authoritative body that a laboratory or organisation is competent to perform specific tests or activities in accordance with established standards (e.g., iso 15189). the laboratory extended its iso 15189 accreditation to include exemplar sequencing, after an assessment of every step from sample receipt to report authorisation."><summary><span class="gl-term">Accreditation</span><span class="gl-badges"></span><span class="gl-summary">Formal recognition by an authoritative body that a laboratory or organisation is competent to perform specific tests or activities in accordance with…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Formal recognition by an authoritative body that a laboratory or organisation is competent to perform specific tests or activities in accordance with established standards (e.g., ISO 15189).</p><div class="gl-example"><span class="gl-label">Example</span><p>“The laboratory extended its ISO 15189 accreditation to include Exemplar sequencing, after an assessment of every step from sample receipt to report authorisation.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-missing">No bioinformatics translation yet. <a href="https://github.com/advISO-project/advISO_glossary/issues/new/choose">Suggest one</a>.</p></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-primary sd-text-white" href="http://id.nlm.nih.gov/mesh/D000068" title="Certification as complying with a standard set by non-governmental organizations, applied for by institutions, programs, and facilities on a voluntary basis">mesh:D000068</a></div><button type="button" class="gl-copy" data-target="accreditation" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (adequacy)=
 
-::::{dropdown} Adequacy
-
-Suitability of resources, processes, or systems to achieve intended objectives. In ISO 15189, adequacy is judged against documented requirements.
-
-**Example usage:**  
-*“The adequacy of the PCR thermocycler and reagents was verified to ensure accurate amplification across all samples.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, adequacy refers to whether computational infrastructure (e.g., storage, CPU/GPU resources), methods, pipelines, and reference datasets are sufficient to perform analyses reliably and accurately. For example, assessing whether available compute resources can handle whole-genome sequencing data or whether reference databases are comprehensive enough to detect updated resistance mutations.
-
-**Example usage:**  
-*“The reference genome and variant database were reviewed for adequacy to ensure they included updated known resistance mutations in pathogen datasets, enabling accurate detection and reporting.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="adequacy" data-id="adequacy" data-search="adequacy suitability of resources, processes, or systems to achieve intended objectives. in iso 15189, adequacy is judged against documented requirements. before exemplar sequencing went live, the adequacy of the laboratory&#x27;s refrigerator space and thermocycler capacity was reviewed against the expected number of samples each week. in bioinformatics, adequacy refers to whether computational infrastructure (e.g., storage, cpu/gpu resources), methods, pipelines, and reference datasets are sufficient to perform analyses reliably and accurately. for example, assessing whether available compute resources can handle whole-genome sequencing data or whether reference databases are comprehensive enough to detect updated resistance mutations. the adequacy of the compute cluster and storage was reviewed before exemplar sequencing went live, to confirm they could analyse the expected number of runs within the turnaround time and keep the data for the retention period."><summary><span class="gl-term">Adequacy</span><span class="gl-badges"></span><span class="gl-summary">Suitability of resources, processes, or systems to achieve intended objectives.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Suitability of resources, processes, or systems to achieve intended objectives. In ISO 15189, adequacy is judged against documented requirements.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Before Exemplar sequencing went live, the adequacy of the laboratory&#x27;s refrigerator space and thermocycler capacity was reviewed against the expected number of samples each week.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, adequacy refers to whether computational infrastructure (e.g., storage, CPU/GPU resources), methods, pipelines, and reference datasets are sufficient to perform analyses reliably and accurately. For example, assessing whether available compute resources can handle whole-genome sequencing data or whether reference databases are comprehensive enough to detect updated resistance mutations.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The adequacy of the compute cluster and storage was reviewed before Exemplar sequencing went live, to confirm they could analyse the expected number of runs within the turnaround time and keep the data for the retention period.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="adequacy" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (authorisation)=
 
-::::{dropdown} Authorisation
+```{raw} html
+<details class="gl-entry" id="authorisation" data-id="authorisation" data-search="authorisation official permission granted by a competent person or authority to perform a specific activity, release results, or operate equipment in accordance with established procedures. each exemplar sequencing report was authorised by an authorised signatory, a second clinical scientist named on the signatory list, before it could be released to the requesting clinician."><summary><span class="gl-term">Authorisation</span><span class="gl-badges"></span><span class="gl-summary">Official permission granted by a competent person or authority to perform a specific activity, release results, or operate equipment in accordance…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Official permission granted by a competent person or authority to perform a specific activity, release results, or operate equipment in accordance with established procedures.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Each Exemplar sequencing report was authorised by an Authorised Signatory, a second clinical scientist named on the signatory list, before it could be released to the requesting clinician.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-missing">No bioinformatics translation yet. <a href="https://github.com/advISO-project/advISO_glossary/issues/new/choose">Suggest one</a>.</p></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="authorisation" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-Official permission granted by a competent person or authority to perform a specific activity, release results, or operate equipment in accordance with established procedures.
+```{raw} html
+</section>
+```
 
-**Example usage:**  
-*“The clinical scientist provided authorisation to release patient RNA-seq results after verifying QC metrics and reviewing the final report.”*
-
-::::
+```{raw} html
+<section class="gl-group" data-letter="C"><h2 class="gl-letter" id="gl-letter-C">C</h2>
+```
 
 (calibration)=
 
-::::{dropdown} Calibration
-
-Operation establishing the relationship between instrument indications and reference standards (ISO VIM). Calibration ensures that measurements are accurate, traceable, and reliable.
-
-**Example usage:**  
-*“Calibration of the qPCR instrument was performed using standard reference materials to ensure accurate viral load quantification.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, calibration focuses on benchmarking algorithms or tools against reference datasets rather than hardware. Examples include calibrating variant quality scores, adjusting machine-learning thresholds, or normalizing QC metrics using gold-standard datasets to ensure accurate and reliable results.
-
-**Example usage:**  
-*“Calibration of the variant quality score model was performed using Genome in a Bottle reference calls to ensure accurate variant classification.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-primary sd-text-white" href="http://id.nlm.nih.gov/mesh/D002138" title="Determination, by measurement or comparison with a standard, of the correct value of each scale reading on a meter or other measuring instrument; or determination of the settings of a control device that correspond to particular values of voltage, current, frequency or other output">mesh:D002138</a> <a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C69187" title="The act of checking or adjusting (by comparison with a standard) the accuracy of a measuring instrument">NCIT:C69187</a> 
+<details class="gl-entry" id="calibration" data-id="calibration" data-search="calibration operation establishing the relationship between instrument indications and reference standards (iso vim). calibration ensures that measurements are accurate, traceable, and reliable. the pipettes used for exemplar sequencing library preparation were calibrated every six months under lab-sop-008, and any pipette outside tolerance was taken out of use. in bioinformatics, calibration focuses on benchmarking algorithms or tools against reference datasets rather than hardware. examples include calibrating variant quality scores, adjusting machine-learning thresholds, or normalizing qc metrics using gold-standard datasets to ensure accurate and reliable results. once a pipeline is validated, its parameters are fixed, and results are only verified with those parameters, so changing a parameter requires change control and re-verification. the exemplar sequencing pipeline was run on samples of known lineage and resistance profile to confirm that the 5% variant frequency threshold gave reliable calls, and its parameters were then fixed in the production release. bioinformatics translation extended with contributions from the adviso october 2026 pilot site workshop."><summary><span class="gl-term">Calibration</span><span class="gl-badges"><span class="gl-badge gl-badge-ws">Pilot Site Workshop</span></span><span class="gl-summary">Operation establishing the relationship between instrument indications and reference standards (ISO VIM).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Operation establishing the relationship between instrument indications and reference standards (ISO VIM). Calibration ensures that measurements are accurate, traceable, and reliable.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The pipettes used for Exemplar sequencing library preparation were calibrated every six months under LAB-SOP-008, and any pipette outside tolerance was taken out of use.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, calibration focuses on benchmarking algorithms or tools against reference datasets rather than hardware. Examples include calibrating variant quality scores, adjusting machine-learning thresholds, or normalizing QC metrics using gold-standard datasets to ensure accurate and reliable results. Once a pipeline is validated, its parameters are fixed, and results are only verified with those parameters, so changing a parameter requires change control and re-verification.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The Exemplar sequencing pipeline was run on samples of known lineage and resistance profile to confirm that the 5% variant frequency threshold gave reliable calls, and its parameters were then fixed in the production release.”</p></div></div></div><p class="gl-source">Bioinformatics translation extended with contributions from the advISO October 2026 Pilot Site Workshop.</p><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-primary sd-text-white" href="http://id.nlm.nih.gov/mesh/D002138" title="Determination, by measurement or comparison with a standard, of the correct value of each scale reading on a meter or other measuring instrument; or determination of the settings of a control device that correspond to particular values of voltage, current, frequency or other output">mesh:D002138</a> <a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C69187" title="The act of checking or adjusting (by comparison with a standard) the accuracy of a measuring instrument">NCIT:C69187</a></div><button type="button" class="gl-copy" data-target="calibration" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (change_control)=
 
-::::{dropdown} Change control
-
-A formal process within the Quality Management System (QMS) for managing modifications to documents, procedures, equipment, or systems. It ensures that any changes are reviewed, approved, implemented, and documented in a controlled manner to maintain quality and compliance.
-
-**Example usage:**  
-*“A change control was initiated to document and approve the update of the sequencing pipeline to version 3.4, ensuring validation and user re-training were completed before deployment.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-The formal management of changes to computational workflows, analysis pipelines, software tools, reference genomes, or databases. Change control ensures that updates are systematically reviewed, validated, approved, and documented before implementation, to prevent unintended impact on results and maintain reproducibility.
-
-**Example usage:**  
-*“Change control was required when updating the reference genome for Mycobacterium tuberculosis to a new version, ensuring that the updated reference, pipeline re-validation, and impact on drug-resistance mutation reporting were fully documented before implementation.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="change_control" data-id="change_control" data-search="change control a formal process within the quality management system (qms) for managing modifications to documents, procedures, equipment, or systems. it ensures that any changes are reviewed, approved, implemented, and documented in a controlled manner to maintain quality and compliance. a change of library preparation kit for exemplar sequencing was managed through change control, with verification of the new kit and retraining of staff completed before it was used for patient samples. the formal management of changes to computational workflows, analysis pipelines, software tools, reference genomes, or databases. change control ensures that updates are systematically reviewed, validated, approved, and documented before implementation, to prevent unintended impact on results and maintain reproducibility. change control was used when a new version of the resistance mutation catalogue was released: the update was verified under bio-sop-006, the production release was updated, and ex-bio-sop-002 was revised from version 4.0 to 4.1."><summary><span class="gl-term">Change control</span><span class="gl-badges"></span><span class="gl-summary">A formal process within the Quality Management System (QMS) for managing modifications to documents, procedures, equipment, or systems.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A formal process within the Quality Management System (QMS) for managing modifications to documents, procedures, equipment, or systems. It ensures that any changes are reviewed, approved, implemented, and documented in a controlled manner to maintain quality and compliance.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A change of library preparation kit for Exemplar sequencing was managed through change control, with verification of the new kit and retraining of staff completed before it was used for patient samples.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>The formal management of changes to computational workflows, analysis pipelines, software tools, reference genomes, or databases. Change control ensures that updates are systematically reviewed, validated, approved, and documented before implementation, to prevent unintended impact on results and maintain reproducibility.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Change control was used when a new version of the resistance mutation catalogue was released: the update was verified under BIO-SOP-006, the production release was updated, and EX-BIO-SOP-002 was revised from version 4.0 to 4.1.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="change_control" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (change_request)=
 
-::::{dropdown} Change request
-
-A formal request submitted to modify a controlled document (e.g., SOP, validation protocol). Change requests must include justification, details of the proposed modification, and undergo review and approval before implementation. All approved change requests must be recorded in the Quality Management System (QMS).
-
-**Example usage:**  
-*“A change request was submitted to update the DNA extraction SOP to use a new extraction kit”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“A change request was submitted to update the server IP address specified in the SOP following a change in the server configuration.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="change_request" data-id="change_request" data-search="change request a formal request submitted to modify a controlled document (e.g., sop, validation protocol). change requests must include justification, details of the proposed modification, and undergo review and approval before implementation. all approved change requests must be recorded in the quality management system (qms). a change request was raised against ex-pre-sop-001 after sample reception staff found that the stability limit in the sop no longer matched the exemplar sequencing user guide. a bioinformatician raised a change request against ex-bio-sop-002 because the new resistance mutation catalogue changed the catalogue version listed in its resources &amp; tools section."><summary><span class="gl-term">Change request</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">A formal request submitted to modify a controlled document (e.g., SOP, validation protocol).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A formal request submitted to modify a controlled document (e.g., SOP, validation protocol). Change requests must include justification, details of the proposed modification, and undergo review and approval before implementation. All approved change requests must be recorded in the Quality Management System (QMS).</p><div class="gl-example"><span class="gl-label">Example</span><p>“A change request was raised against EX-PRE-SOP-001 after sample reception staff found that the stability limit in the SOP no longer matched the Exemplar sequencing user guide.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A bioinformatician raised a change request against EX-BIO-SOP-002 because the new resistance mutation catalogue changed the catalogue version listed in its Resources &amp; Tools section.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="change_request" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (checklists)=
 
-::::{dropdown} Checklists
-
-Structured tools used to verify compliance with requirements, procedures, or standards during audits. Checklists help ensure that all critical elements are reviewed consistently.
-
-**Example usage:**  
-*“A checklist was used during the internal audit to confirm that sample labeling, reagent storage, and instrument maintenance complied with SOPs.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“During pipeline audits, a checklist ensured that software versions, reference databases, QC metrics, and documentation were reviewed for compliance with quality standards.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-primary sd-text-white" href="http://id.nlm.nih.gov/mesh/D057189" title="Aid for consistent recording of data such as tasks completed and observations noted.">mesh:D057189</a> 
+<details class="gl-entry" id="checklists" data-id="checklists" data-search="checklists structured tools used to verify compliance with requirements, procedures, or standards during audits. checklists help ensure that all critical elements are reviewed consistently. during the internal audit of exemplar sequencing sample reception, a checklist was used to confirm that request forms were scanned, samples were registered in lims and rejections were recorded with a rejection code. a checklist was used during the audit of the exemplar sequencing pipeline to confirm that each production release had an approved merge request, a passing test run and a verification record."><summary><span class="gl-term">Checklists</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Structured tools used to verify compliance with requirements, procedures, or standards during audits.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Structured tools used to verify compliance with requirements, procedures, or standards during audits. Checklists help ensure that all critical elements are reviewed consistently.</p><div class="gl-example"><span class="gl-label">Example</span><p>“During the internal audit of Exemplar sequencing sample reception, a checklist was used to confirm that request forms were scanned, samples were registered in LIMS and rejections were recorded with a rejection code.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A checklist was used during the audit of the Exemplar sequencing pipeline to confirm that each production release had an approved merge request, a passing test run and a verification record.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-primary sd-text-white" href="http://id.nlm.nih.gov/mesh/D057189" title="Aid for consistent recording of data such as tasks completed and observations noted.">mesh:D057189</a></div><button type="button" class="gl-copy" data-target="checklists" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (clinical_accuracy)=
 
-::::{dropdown} Clinical accuracy
-
-Degree to which test results correctly reflect the clinical status of the patient (ISO 15197, CLSI). Clinical accuracy goes beyond analytical correctness to measure how well results correspond to actual patient condition.
-
-**Example usage:**  
-*“Clinical accuracy of the HIV viral load assay was confirmed by comparing measured values with patient outcomes and treatment response”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, clinical accuracy applies to diagnostic pipelines, ensuring that results reflect true patient status—for example, detecting a pathogen in sequencing data corresponds to an actual infection. It evaluates the clinical relevance of bioinformatics analyses beyond analytical performance metrics.
-
-**Example usage:**  
-*“Clinical accuracy of the TB genomics pipeline was confirmed by comparing detected Mycobacterium tuberculosis sequences and resistance markers with patient microbiology results, ensuring reported variants reflected true infection and drug resistance status.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="clinical_accuracy" data-id="clinical_accuracy" data-search="clinical accuracy degree to which test results correctly reflect the clinical status of the patient (iso 15197, clsi). clinical accuracy goes beyond analytical correctness to measure how well results correspond to actual patient condition. the clinical accuracy of exemplar sequencing was assessed by comparing its resistance predictions with the treatment outcomes of the patients tested during validation. in bioinformatics, clinical accuracy applies to diagnostic pipelines, ensuring that results reflect true patient status—for example, detecting a pathogen in sequencing data corresponds to an actual infection. it evaluates the clinical relevance of bioinformatics analyses beyond analytical performance metrics. the clinical accuracy of the exemplar sequencing pipeline was confirmed by comparing its predicted resistance to drug a with phenotypic susceptibility results for the same validation samples."><summary><span class="gl-term">Clinical accuracy</span><span class="gl-badges"></span><span class="gl-summary">Degree to which test results correctly reflect the clinical status of the patient (ISO 15197, CLSI).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Degree to which test results correctly reflect the clinical status of the patient (ISO 15197, CLSI). Clinical accuracy goes beyond analytical correctness to measure how well results correspond to actual patient condition.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The clinical accuracy of Exemplar sequencing was assessed by comparing its resistance predictions with the treatment outcomes of the patients tested during validation.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, clinical accuracy applies to diagnostic pipelines, ensuring that results reflect true patient status—for example, detecting a pathogen in sequencing data corresponds to an actual infection. It evaluates the clinical relevance of bioinformatics analyses beyond analytical performance metrics.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The clinical accuracy of the Exemplar sequencing pipeline was confirmed by comparing its predicted resistance to Drug A with phenotypic susceptibility results for the same validation samples.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="clinical_accuracy" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (clinical_decision_limits)=
 
-::::{dropdown} Clinical decision limits
-
-Predefined values of a biomarker or measurement used for clinical decision-making (ISO 15189).
-
-**Example usage:**  
-*“A clinical decision limit of 20 copies/mL, corresponding to the assay’s lower limit of quantitation, was applied for reporting HIV viral load; results below this threshold were reported as “detected but not quantifiable.””*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, clinical decision limits are predefined thresholds applied to computational results—such as variant allele frequencies, read depths, or genome assembly metrics—to guide reporting and clinical interpretation. Variants or signals below these limits are not reported because they cannot be reliably distinguished from errors or background noise.
-
-**Example usage:**  
-*“A clinical decision limit was applied to variant allele frequencies, where only variants present above 20% were reported, as lower-frequency variants could not be reliably distinguished from sequencing or pipeline errors.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="clinical_decision_limits" data-id="clinical_decision_limits" data-search="clinical decision limits predefined values of a biomarker or measurement used for clinical decision-making (iso 15189). the exemplar sequencing reporting guidance defined resistance to a first-line treatment as a clinical decision point, so such results were telephoned to the requester as urgent. in bioinformatics, clinical decision limits are predefined thresholds applied to computational results—such as variant allele frequencies, read depths, or genome assembly metrics—to guide reporting and clinical interpretation. variants or signals below these limits are not reported because they cannot be reliably distinguished from errors or background noise. exemplar sequencing reports resistance variants present in at least 5% of reads and supported by at least 50 reads; variants below this limit are not reported, as they cannot be reliably told apart from sequencing errors."><summary><span class="gl-term">Clinical decision limits</span><span class="gl-badges"></span><span class="gl-summary">Predefined values of a biomarker or measurement used for clinical decision-making (ISO 15189).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Predefined values of a biomarker or measurement used for clinical decision-making (ISO 15189).</p><div class="gl-example"><span class="gl-label">Example</span><p>“The Exemplar sequencing reporting guidance defined resistance to a first-line treatment as a clinical decision point, so such results were telephoned to the requester as urgent.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, clinical decision limits are predefined thresholds applied to computational results—such as variant allele frequencies, read depths, or genome assembly metrics—to guide reporting and clinical interpretation. Variants or signals below these limits are not reported because they cannot be reliably distinguished from errors or background noise.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Exemplar sequencing reports resistance variants present in at least 5% of reads and supported by at least 50 reads; variants below this limit are not reported, as they cannot be reliably told apart from sequencing errors.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="clinical_decision_limits" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (commutability)=
 
-::::{dropdown} Commutability
-
-Property of a reference material to behave like patient samples across different measurement procedures, ensuring that results are comparable and meaningful.
-
-**Example usage:**  
-*“Reference plasma samples showed commutability by producing results consistent with patient specimens across multiple viral load assays.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, commutability refers to whether reference datasets behave comparably to real patient samples across analysis pipelines. For example, synthetic spike-ins were assessed for commutability to ensure they accurately mimicked biological variability.
-
-**Example usage:**  
-*“The synthetic reference dataset lacked commutability and did not represent patient sample variability, highlighting limitations for benchmarking variant detection pipelines.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="commutability" data-id="commutability" data-search="commutability property of a reference material to behave like patient samples across different measurement procedures, ensuring that results are comparable and meaningful. the commercial pathogen exemplar reference material was checked for commutability by confirming that it behaved like patient samples through extraction and library preparation. in bioinformatics, commutability refers to whether reference datasets behave comparably to real patient samples across analysis pipelines. for example, synthetic spike-ins were assessed for commutability to ensure they accurately mimicked biological variability. simulated exemplar sequencing reads were found to lack commutability, as they did not reproduce the uneven coverage seen in patient samples, so real control samples were added to the validation set."><summary><span class="gl-term">Commutability</span><span class="gl-badges"></span><span class="gl-summary">Property of a reference material to behave like patient samples across different measurement procedures, ensuring that results are comparable and…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Property of a reference material to behave like patient samples across different measurement procedures, ensuring that results are comparable and meaningful.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The commercial Pathogen Exemplar reference material was checked for commutability by confirming that it behaved like patient samples through extraction and library preparation.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, commutability refers to whether reference datasets behave comparably to real patient samples across analysis pipelines. For example, synthetic spike-ins were assessed for commutability to ensure they accurately mimicked biological variability.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Simulated Exemplar sequencing reads were found to lack commutability, as they did not reproduce the uneven coverage seen in patient samples, so real control samples were added to the validation set.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="commutability" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (comparability)=
 
-::::{dropdown} Comparability
-
-Ability to compare results across different laboratories, methods, or time points, within defined limits of agreement. Ensures that measurements are consistent and interpretable in different contexts.
-
-**Example usage:**  
-*“Comparability of viral load results was confirmed by re-analyzing the same patient samples in three independent laboratories using the same SOPs.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, comparability refers to ensuring that results from different pipelines, datasets, or centres can be aligned and interpreted consistently. This is achieved through standardized data formats, shared reference datasets, harmonized QC metrics, and agreed cut-offs or settings for computational tools.
-
-**Example usage:**  
-*“Comparability of variant calling results across three sequencing centres was ensured by using shared reference datasets, harmonized QC metrics, and agreed tool settings and cut-offs”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="comparability" data-id="comparability" data-search="comparability ability to compare results across different laboratories, methods, or time points, within defined limits of agreement. ensures that measurements are consistent and interpretable in different contexts. the comparability of exemplar sequencing results was confirmed when the laboratory and a partner laboratory sequenced the same ten samples and reported the same lineages and resistance markers. in bioinformatics, comparability refers to ensuring that results from different pipelines, datasets, or centres can be aligned and interpreted consistently. this is achieved through standardized data formats, shared reference datasets, harmonized qc metrics, and agreed cut-offs or settings for computational tools. comparability between pipeline releases was checked by re-analysing earlier exemplar sequencing runs with the new release and confirming that lineage assignments and resistance calls were unchanged."><summary><span class="gl-term">Comparability</span><span class="gl-badges"></span><span class="gl-summary">Ability to compare results across different laboratories, methods, or time points, within defined limits of agreement.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Ability to compare results across different laboratories, methods, or time points, within defined limits of agreement. Ensures that measurements are consistent and interpretable in different contexts.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The comparability of Exemplar sequencing results was confirmed when the laboratory and a partner laboratory sequenced the same ten samples and reported the same lineages and resistance markers.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, comparability refers to ensuring that results from different pipelines, datasets, or centres can be aligned and interpreted consistently. This is achieved through standardized data formats, shared reference datasets, harmonized QC metrics, and agreed cut-offs or settings for computational tools.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Comparability between pipeline releases was checked by re-analysing earlier Exemplar sequencing runs with the new release and confirming that lineage assignments and resistance calls were unchanged.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="comparability" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (competence)=
 
-::::{dropdown} Competence
-
-Demonstrated ability to apply knowledge, skills, and experience to achieve intended results (ISO/IEC 17025:2017; ISO 15189:2022). Includes performing assays, maintaining instruments, following SOPs and safety/QC protocols, and executing analyses with awareness of limitations. Competence must be documented and maintained, e.g., through training records, competency assessments, DOPs, and competency profiles (see competence record).
-
-**Example usage:**  
-*“Laboratory staff demonstrated competence by planning and performing PCR assays, conducting QC checks, operating instruments correctly, and interpreting results while adhering to SOPs and acknowledging assay limitations.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, competence is the ability to design, execute, and interpret analyses—such as quality control, pipeline selection, statistical testing, and data interpretation—while understanding the limitations of the tools, datasets, and methods used.
-
-**Example usage:**  
-*“Competence was demonstrated by designing a new pathogen genomics pipeline to meet clinical requirements, selecting appropriate analysis tools, performing QC checks, and interpreting results while considering the limitations of datasets and algorithms.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-secondary sd-text-white" href="http://purl.obolibrary.org/obo/OCCO_00000121" title="A disposition borne by an organism in virtue of training such that, if realized, is realized in the successful performance of a skilled task for which that training was pursued">OCCO:00000121</a> 
-```
+<details class="gl-entry" id="competence" data-id="competence" data-search="competence demonstrated ability to apply knowledge, skills, and experience to achieve intended results (iso/iec 17025:2017; iso 15189:2022). includes performing assays, maintaining instruments, following sops and safety/qc protocols, and executing analyses with awareness of limitations. competence must be documented and maintained, e.g., through training records, competency assessments, dops, and competency profiles (see competence record). a biomedical scientist demonstrated competence in exemplar sequencing library preparation by completing supervised runs and a library preparation competency assessment before working independently. in bioinformatics, competence is the ability to design, execute, and interpret analyses—such as quality control, pipeline selection, statistical testing, and data interpretation—while understanding the limitations of the tools, datasets, and methods used. a bioinformatician demonstrated competence by running the exemplar sequencing pipeline, reviewing results qc in the qc release database and recording clear reasons for every failed sample. sometimes reduced to “qualifications” or “training completed” → but iso requires evidence of performance (observation, proficiency testing, peer review).
 
-::::
+distinct from “technical knowledge” (what you know) and “skill” (ability to do) — competence is the integrated proof you can deliver valid results."><summary><span class="gl-term">Competence</span><span class="gl-badges"></span><span class="gl-summary">Demonstrated ability to apply knowledge, skills, and experience to achieve intended results (ISO/IEC 17025:2017; ISO 15189:2022).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Demonstrated ability to apply knowledge, skills, and experience to achieve intended results (ISO/IEC 17025:2017; ISO 15189:2022). Includes performing assays, maintaining instruments, following SOPs and safety/QC protocols, and executing analyses with awareness of limitations. Competence must be documented and maintained, e.g., through training records, competency assessments, DOPs, and competency profiles (see competence record).</p><div class="gl-example"><span class="gl-label">Example</span><p>“A biomedical scientist demonstrated competence in Exemplar sequencing library preparation by completing supervised runs and a library preparation competency assessment before working independently.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, competence is the ability to design, execute, and interpret analyses—such as quality control, pipeline selection, statistical testing, and data interpretation—while understanding the limitations of the tools, datasets, and methods used.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A bioinformatician demonstrated competence by running the Exemplar sequencing pipeline, reviewing results QC in the QC release database and recording clear reasons for every failed sample.”</p></div></div></div><div class="gl-confusion"><span class="gl-label">Common confusion</span><p>Sometimes reduced to “qualifications” or “training completed” → but ISO requires evidence of performance (observation, proficiency testing, peer review).</p><p>Distinct from “technical knowledge” (what you know) and “skill” (ability to do) — competence is the integrated proof you can deliver valid results.</p></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-secondary sd-text-white" href="http://purl.obolibrary.org/obo/OCCO_00000121" title="A disposition borne by an organism in virtue of training such that, if realized, is realized in the successful performance of a skilled task for which that training was pursued">OCCO:00000121</a></div><button type="button" class="gl-copy" data-target="competence" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (competence_record)=
 
-::::{dropdown} Competence record
-
-Demonstrated ability to apply knowledge, skills, and experience to achieve intended results (ISO/IEC 17025:2017; ISO 15189:2022). Includes performing assays, maintaining instruments, following SOPs and safety/QC protocols, and executing analyses with awareness of limitations. Competence must be documented and maintained, e.g., through training records, competency assessments, direct observation of procedures (DOPs), and competency profiles.
-
-**Example usage:**  
-*“Laboratory staff competence was demonstrated through DOPs and competency profiles, showing accurate execution of laboratory procedures—including extraction, library preparation, and assay setup—proper instrument maintenance, adherence to SOPs, and compliance with safety and QC protocols.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, competence is the demonstrated ability to apply knowledge, skills, and experience to achieve intended results in computational analyses. This includes designing and executing analyses, developing and running pipelines, managing software, reference datasets, and computing infrastructure (hardware and storage), performing quality control checks, and interpreting results with awareness of the limitations of tools, methods, and datasets. Competence must be documented and maintained, e.g., through training records, competency assessments, direct observation of procedures (DOPs), and competency profiles.
-
-**Example usage:**  
-*“Competence in bioinformatics was demonstrated by the ability to perform routine computational tasks—including pipeline execution, data preprocessing, QC checks, and result interpretation—while managing software, reference datasets, and computing infrastructure, as assessed through documented observation of procedures (DOPs), competency profiles, and formal training records.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="competence_record" data-id="competence_record" data-search="competence record demonstrated ability to apply knowledge, skills, and experience to achieve intended results (iso/iec 17025:2017; iso 15189:2022). includes performing assays, maintaining instruments, following sops and safety/qc protocols, and executing analyses with awareness of limitations. competence must be documented and maintained, e.g., through training records, competency assessments, direct observation of procedures (dops), and competency profiles. each biomedical scientist&#x27;s competence record for exemplar sequencing held their completed library preparation competency assessments, training records and authorisation to work independently. in bioinformatics, competence is the demonstrated ability to apply knowledge, skills, and experience to achieve intended results in computational analyses. this includes designing and executing analyses, developing and running pipelines, managing software, reference datasets, and computing infrastructure (hardware and storage), performing quality control checks, and interpreting results with awareness of the limitations of tools, methods, and datasets. competence must be documented and maintained, e.g., through training records, competency assessments, direct observation of procedures (dops), and competency profiles. each bioinformatician&#x27;s competence record was held in the competency database, showing their signed-off level in each framework sub-area, its expiry date, and the sops they were authorised to perform under bio-sop-009."><summary><span class="gl-term">Competence record</span><span class="gl-badges"></span><span class="gl-summary">Demonstrated ability to apply knowledge, skills, and experience to achieve intended results (ISO/IEC 17025:2017; ISO 15189:2022).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Demonstrated ability to apply knowledge, skills, and experience to achieve intended results (ISO/IEC 17025:2017; ISO 15189:2022). Includes performing assays, maintaining instruments, following SOPs and safety/QC protocols, and executing analyses with awareness of limitations. Competence must be documented and maintained, e.g., through training records, competency assessments, direct observation of procedures (DOPs), and competency profiles.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Each biomedical scientist&#x27;s competence record for Exemplar sequencing held their completed library preparation competency assessments, training records and authorisation to work independently.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, competence is the demonstrated ability to apply knowledge, skills, and experience to achieve intended results in computational analyses. This includes designing and executing analyses, developing and running pipelines, managing software, reference datasets, and computing infrastructure (hardware and storage), performing quality control checks, and interpreting results with awareness of the limitations of tools, methods, and datasets. Competence must be documented and maintained, e.g., through training records, competency assessments, direct observation of procedures (DOPs), and competency profiles.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Each bioinformatician&#x27;s competence record was held in the competency database, showing their signed-off level in each framework sub-area, its expiry date, and the SOPs they were authorised to perform under BIO-SOP-009.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="competence_record" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (consensus_data)=
 
-::::{dropdown} Consensus data
-
-Results agreed upon by multiple experts, methods, or laboratories, often serving as a benchmark. In ISO, consensus data underpin reference values or validation and must be determined systematically.
-
-**Example usage:**  
-*“Consensus data from three independent laboratories were used to establish the reference range for viral load measurements.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, consensus data can be a gold-standard variant set derived from multiple pipelines or jointly curated annotations, used to validate new methods or resolve ambiguous results. For example, the Genome in a Bottle (GIAB) variant set serves as consensus data for benchmarking human variant-calling pipelines.
-
-**Example usage:**  
-*“The TB variant-calling pipeline was benchmarked against a consensus dataset compiled from multiple sequencing centers to ensure accuracy and reproducibility of detected resistance mutations.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="consensus_data" data-id="consensus_data" data-search="consensus data results agreed upon by multiple experts, methods, or laboratories, often serving as a benchmark. in iso, consensus data underpin reference values or validation and must be determined systematically. consensus results from three laboratories that sequenced the same pathogen exemplar reference strains were used to set the expected lineage and resistance profile of the positive control. in bioinformatics, consensus data can be a gold-standard variant set derived from multiple pipelines or jointly curated annotations, used to validate new methods or resolve ambiguous results. for example, the genome in a bottle (giab) variant set serves as consensus data for benchmarking human variant-calling pipelines. the exemplar sequencing pipeline was validated against consensus variant calls agreed by three independent pipelines, so that each expected resistance marker was supported by more than one method."><summary><span class="gl-term">Consensus data</span><span class="gl-badges"></span><span class="gl-summary">Results agreed upon by multiple experts, methods, or laboratories, often serving as a benchmark.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Results agreed upon by multiple experts, methods, or laboratories, often serving as a benchmark. In ISO, consensus data underpin reference values or validation and must be determined systematically.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Consensus results from three laboratories that sequenced the same Pathogen Exemplar reference strains were used to set the expected lineage and resistance profile of the positive control.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, consensus data can be a gold-standard variant set derived from multiple pipelines or jointly curated annotations, used to validate new methods or resolve ambiguous results. For example, the Genome in a Bottle (GIAB) variant set serves as consensus data for benchmarking human variant-calling pipelines.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The Exemplar sequencing pipeline was validated against consensus variant calls agreed by three independent pipelines, so that each expected resistance marker was supported by more than one method.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="consensus_data" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (contamination)=
 
-::::{dropdown} Contamination
-
-Unintended presence of material, organism, or signal that compromises results.
-
-**Example usage:**  
-*“Contamination was detected when non-template controls showed higher-than-expected read counts, indicating cross-sample contamination during nucleic acid extraction.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, contamination refers to unwanted reads, cross-sample index misassignments, or sequences from off-target organisms that can affect analysis.
-
-**Example usage:**  
-*“Contamination was detected when off-target pathogen reads, such as influenza sequences, appeared in SARS-CoV-2 samples, indicating cross-sample contamination.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-secondary sd-text-white" href="http://purl.obolibrary.org/obo/PATO_0015031" title="The presence of a constituent, impurity, or some other undesirable element that spoils, corrupts, infects, makes unfit, or makes inferior a material, physical body, natural environment, place of human occupancy, or other material entity">PATO:0015031</a> 
+<details class="gl-entry" id="contamination" data-id="contamination" data-search="contamination unintended presence of material, organism, or signal that compromises results. contamination was suspected when the no-template control in an exemplar sequencing library preparation run produced a library, so the run was not sequenced and was repeated. in bioinformatics, contamination refers to unwanted reads, cross-sample index misassignments, or sequences from off-target organisms that can affect analysis. contamination was suspected when an exemplar sequencing sample had a high proportion of human reads and only 41% of reads assigned to the pathogen, below the 80% threshold, so the sample was failed and returned to the wet laboratory."><summary><span class="gl-term">Contamination</span><span class="gl-badges"></span><span class="gl-summary">Unintended presence of material, organism, or signal that compromises results.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Unintended presence of material, organism, or signal that compromises results.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Contamination was suspected when the no-template control in an Exemplar sequencing library preparation run produced a library, so the run was not sequenced and was repeated.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, contamination refers to unwanted reads, cross-sample index misassignments, or sequences from off-target organisms that can affect analysis.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Contamination was suspected when an Exemplar sequencing sample had a high proportion of human reads and only 41% of reads assigned to the pathogen, below the 80% threshold, so the sample was failed and returned to the wet laboratory.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-secondary sd-text-white" href="http://purl.obolibrary.org/obo/PATO_0015031" title="The presence of a constituent, impurity, or some other undesirable element that spoils, corrupts, infects, makes unfit, or makes inferior a material, physical body, natural environment, place of human occupancy, or other material entity">PATO:0015031</a></div><button type="button" class="gl-copy" data-target="contamination" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (controls_positivenegative)=
 
-::::{dropdown} Controls (positive/negative)
-
-Specimens with known characteristics used to verify that a test, assay, or procedure is performing correctly. Positive controls contain the target analyte and should yield a positive result, while negative controls lack the analyte and should yield a negative result. Controls help identify assay failures, contamination, or procedural errors.
-
-**Example usage:**  
-*“Positive and negative controls were included in each DNA extraction run to verify extraction efficiency and ensure the absence of contamination.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, controls are datasets used to verify pipeline performance and detect errors. Positive controls include datasets with expected variants or signals, which can be real experimental data or in silico–generated datasets simulating expected features. Negative controls, such as empty libraries, no-template runs, or in silico blanks, are used to detect contamination or spurious results.
-
-**Example usage:**  
-*“Positive control datasets containing known SNVs were used to confirm variant calling accuracy, while no-template runs served as negative controls to detect contamination.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="controls_positivenegative" data-id="controls_positivenegative" data-search="controls (positive/negative) specimens with known characteristics used to verify that a test, assay, or procedure is performing correctly. positive controls contain the target analyte and should yield a positive result, while negative controls lack the analyte and should yield a negative result. controls help identify assay failures, contamination, or procedural errors. every exemplar sequencing library preparation run included a positive control of known sequence and a no-template control, and a run whose controls failed was not sequenced. in bioinformatics, controls are datasets used to verify pipeline performance and detect errors. positive controls include datasets with expected variants or signals, which can be real experimental data or in silico–generated datasets simulating expected features. negative controls, such as empty libraries, no-template runs, or in silico blanks, are used to detect contamination or spurious results. a negative control should produce no result, or cause the pipeline to stop safely, rather than report a spurious result. controls are not built in by default: they need to be designed into the analysis, with acceptance criteria. in the exemplar sequencing pipeline, the positive control had to give lineage ex.2.1 and resistance marker r1, and the no-template control had to fail on depth; if either control failed, no sample on the run was released. bioinformatics translation extended with contributions from the adviso october 2026 pilot site workshop."><summary><span class="gl-term">Controls (positive/negative)</span><span class="gl-badges"><span class="gl-badge gl-badge-ws">Pilot Site Workshop</span></span><span class="gl-summary">Specimens with known characteristics used to verify that a test, assay, or procedure is performing correctly.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Specimens with known characteristics used to verify that a test, assay, or procedure is performing correctly. Positive controls contain the target analyte and should yield a positive result, while negative controls lack the analyte and should yield a negative result. Controls help identify assay failures, contamination, or procedural errors.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Every Exemplar sequencing library preparation run included a positive control of known sequence and a no-template control, and a run whose controls failed was not sequenced.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, controls are datasets used to verify pipeline performance and detect errors. Positive controls include datasets with expected variants or signals, which can be real experimental data or in silico–generated datasets simulating expected features. Negative controls, such as empty libraries, no-template runs, or in silico blanks, are used to detect contamination or spurious results. A negative control should produce no result, or cause the pipeline to stop safely, rather than report a spurious result. Controls are not built in by default: they need to be designed into the analysis, with acceptance criteria.</p><div class="gl-example"><span class="gl-label">Example</span><p>“In the Exemplar sequencing pipeline, the positive control had to give lineage EX.2.1 and resistance marker R1, and the no-template control had to fail on depth; if either control failed, no sample on the run was released.”</p></div></div></div><p class="gl-source">Bioinformatics translation extended with contributions from the advISO October 2026 Pilot Site Workshop.</p><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="controls_positivenegative" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (correction_factors)=
 
-::::{dropdown} Correction factors
-
-Factors applied to correct for known systematic biases or effects in measurements, ensuring that reported values more accurately reflect the true quantity or state.
-
-**Example usage:**  
-*“Correction factors were applied to qPCR results to adjust for variations in viral load measurements due to instrument drift and sample dilution.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“Correction factors were applied to sequencing data to normalize read counts (e.g., TPM/RPKM), adjust for batch effects, and correct error rates in variant calling.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="correction_factors" data-id="correction_factors" data-search="correction factors factors applied to correct for known systematic biases or effects in measurements, ensuring that reported values more accurately reflect the true quantity or state. when quantifying exemplar sequencing libraries, a dilution factor was applied to convert the measured concentration of the diluted library back to that of the original library. exemplar sequencing reports variant frequencies as raw read percentages without correction factors, because validation showed no systematic bias that needed correcting."><summary><span class="gl-term">Correction factors</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Factors applied to correct for known systematic biases or effects in measurements, ensuring that reported values more accurately reflect the true…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Factors applied to correct for known systematic biases or effects in measurements, ensuring that reported values more accurately reflect the true quantity or state.</p><div class="gl-example"><span class="gl-label">Example</span><p>“When quantifying Exemplar sequencing libraries, a dilution factor was applied to convert the measured concentration of the diluted library back to that of the original library.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Exemplar sequencing reports variant frequencies as raw read percentages without correction factors, because validation showed no systematic bias that needed correcting.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="correction_factors" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (corrective_action)=
 
-::::{dropdown} Corrective action
-
-Action taken to eliminate the cause of a detected non-conformance or other undesirable situation. The aim is to prevent recurrence rather than simply address the immediate issue.
-
-**Example usage:**  
-*“Corrective actions address the root cause of failed QC results, contamination events, or SOP deviations — for example, retraining staff or revising procedures after a control failure.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, corrective actions may be triggered by pipeline failures, untraceable results, or deviations from documented workflows. They go beyond fixing the symptom — addressing the underlying cause through procedural updates, training, or improved documentation.
-
-**Example usage:**  
-*“A corrective action was implemented by updating the SOP to require version-controlled reference genomes to ensure traceability and reproducibility.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="corrective_action" data-id="corrective_action" data-search="corrective action action taken to eliminate the cause of a detected non-conformance or other undesirable situation. the aim is to prevent recurrence rather than simply address the immediate issue. after two exemplar sequencing no-template controls produced libraries in the same month, the corrective action was to move library set-up into a separate pre-pcr room and retrain staff. in bioinformatics, corrective actions may be triggered by pipeline failures, untraceable results, or deviations from documented workflows. they go beyond fixing the symptom — addressing the underlying cause through procedural updates, training, or improved documentation. after an exemplar sequencing run was analysed with an out-of-date lineage scheme, the corrective action was to add an automated check that compares every resource version with the resource version log before the pipeline starts."><summary><span class="gl-term">Corrective action</span><span class="gl-badges"></span><span class="gl-summary">Action taken to eliminate the cause of a detected non-conformance or other undesirable situation.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Action taken to eliminate the cause of a detected non-conformance or other undesirable situation. The aim is to prevent recurrence rather than simply address the immediate issue.</p><div class="gl-example"><span class="gl-label">Example</span><p>“After two Exemplar sequencing no-template controls produced libraries in the same month, the corrective action was to move library set-up into a separate pre-PCR room and retrain staff.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, corrective actions may be triggered by pipeline failures, untraceable results, or deviations from documented workflows. They go beyond fixing the symptom — addressing the underlying cause through procedural updates, training, or improved documentation.</p><div class="gl-example"><span class="gl-label">Example</span><p>“After an Exemplar sequencing run was analysed with an out-of-date lineage scheme, the corrective action was to add an automated check that compares every resource version with the resource version log before the pipeline starts.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="corrective_action" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (cross_audit)=
 
-::::{dropdown} Cross audit
+```{raw} html
+<details class="gl-entry" id="cross_audit" data-id="cross_audit" data-search="cross audit a peer-to-peer audit carried out between collaborating organisations or departments to ensure consistent application of quality standards and identify areas for improvement. in a cross audit, staff from the partner laboratory audited exemplar sequencing sample reception against ex-pre-sop-001, and the laboratory audited theirs in return. in a cross audit, a bioinformatician from the partner laboratory reviewed how exemplar sequencing pipeline changes were code reviewed and verified under bio-sop-004 and bio-sop-006."><summary><span class="gl-term">Cross audit</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">A peer-to-peer audit carried out between collaborating organisations or departments to ensure consistent application of quality standards and…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A peer-to-peer audit carried out between collaborating organisations or departments to ensure consistent application of quality standards and identify areas for improvement.</p><div class="gl-example"><span class="gl-label">Example</span><p>“In a cross audit, staff from the partner laboratory audited Exemplar sequencing sample reception against EX-PRE-SOP-001, and the laboratory audited theirs in return.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“In a cross audit, a bioinformatician from the partner laboratory reviewed how Exemplar sequencing pipeline changes were code reviewed and verified under BIO-SOP-004 and BIO-SOP-006.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="cross_audit" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-A peer-to-peer audit carried out between collaborating organisations or departments to ensure consistent application of quality standards and identify areas for improvement.
+```{raw} html
+</section>
+```
 
-**Example usage:**  
-*“A cross audit between two hospital laboratories compared sample handling and reporting procedures to align best practices.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“A cross audit between two genomic centres reviewed variant-calling pipelines to ensure consistent validation and traceability across sites.”*
-
-:::
-
-::::
+```{raw} html
+<section class="gl-group" data-letter="D"><h2 class="gl-letter" id="gl-letter-D">D</h2>
+```
 
 (development)=
 
-::::{dropdown} Development
-
-A structured process of designing, creating, and refining new methods, assays, systems, or workflows. Under ISO 15189, development must follow controlled and documented stages — including design input, design output, verification, validation, and implementation — to ensure the final product or method meets defined performance specifications and intended use.
-
-**Example usage:**  
-*“Development of a new RNA extraction protocol was carried out under design control, with verification against existing methods and validation using clinical samples to confirm performance suitability.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-A structured process of designing, creating, and refining new methods, assays, systems, or workflows. Under ISO 15189, development must follow controlled and documented stages — including design input, design output, verification, validation, and implementation — to ensure the final product or method meets defined performance specifications and intended use. In bioinformatics, development often follows agile software development principles.
-
-**Example usage:**  
-*“Development of the HIV bioinformatics pipeline was performed under design control, with verification using synthetic datasets and validation against reference genomes to ensure accurate detection of known resistance variants and reliable prediction of their clinical impact.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="development" data-id="development" data-search="development a structured process of designing, creating, and refining new methods, assays, systems, or workflows. under iso 15189, development must follow controlled and documented stages — including design input, design output, verification, validation, and implementation — to ensure the final product or method meets defined performance specifications and intended use. development of the exemplar sequencing wet laboratory workflow included trialling two library preparation kits on reference strains before illumina dna prep was chosen and validated. a structured process of designing, creating, and refining new methods, assays, systems, or workflows. under iso 15189, development must follow controlled and documented stages — including design input, design output, verification, validation, and implementation — to ensure the final product or method meets defined performance specifications and intended use. in bioinformatics, development often follows agile software development principles. development of the exemplar sequencing pipeline followed a defined plan: each component was written as a nextflow module, tested on synthetic datasets, code reviewed, and then validated as a whole in ex-bio-val-001."><summary><span class="gl-term">Development</span><span class="gl-badges"></span><span class="gl-summary">A structured process of designing, creating, and refining new methods, assays, systems, or workflows.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A structured process of designing, creating, and refining new methods, assays, systems, or workflows. Under ISO 15189, development must follow controlled and documented stages — including design input, design output, verification, validation, and implementation — to ensure the final product or method meets defined performance specifications and intended use.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Development of the Exemplar sequencing wet laboratory workflow included trialling two library preparation kits on reference strains before Illumina DNA Prep was chosen and validated.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>A structured process of designing, creating, and refining new methods, assays, systems, or workflows. Under ISO 15189, development must follow controlled and documented stages — including design input, design output, verification, validation, and implementation — to ensure the final product or method meets defined performance specifications and intended use. In bioinformatics, development often follows agile software development principles.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Development of the Exemplar sequencing pipeline followed a defined plan: each component was written as a Nextflow module, tested on synthetic datasets, code reviewed, and then validated as a whole in EX-BIO-VAL-001.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="development" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (deviations)=
 
-::::{dropdown} Deviations
+```{raw} html
+<details class="gl-entry" id="deviations" data-id="deviations" data-search="deviations a documented departure from an approved laboratory procedure, specification, or expected result. deviations may arise from skipped steps, use of incorrect reagents, instrument malfunction, or environmental control failures. all deviations must be recorded in the qms, investigated for root cause, and addressed through corrective or preventive actions (capa). a deviation was recorded when an exemplar sequencing sample was accepted 80 hours after collection, outside the 72-hour stability period, on the agreement of the laboratory section lead. a documented departure from an approved computational procedure, specification, or expected outcome. examples include use of unvalidated software versions, incorrect reference genomes, or failure to follow the defined pipeline workflow. deviations must be recorded, investigated, and resolved through capa to maintain reproducibility, traceability, and compliance. a deviation was recorded when an exemplar sequencing run was relaunched with a non-default setting to work around a cluster failure, and the analysis was checked by the lead bioinformatician before release. confused with “error” (mistake), but a deviation may be intentional (with justification) or unintentional.
 
-A documented departure from an approved laboratory procedure, specification, or expected result. Deviations may arise from skipped steps, use of incorrect reagents, instrument malfunction, or environmental control failures. All deviations must be recorded in the QMS, investigated for root cause, and addressed through corrective or preventive actions (CAPA).
-
-**Example usage:**  
-*“A deviation was recorded when an extraction was performed using a reagent lot that had not been approved under the current SOP.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-A documented departure from an approved computational procedure, specification, or expected outcome. Examples include use of unvalidated software versions, incorrect reference genomes, or failure to follow the defined pipeline workflow. Deviations must be recorded, investigated, and resolved through CAPA to maintain reproducibility, traceability, and compliance.
-
-**Example usage:**  
-*“A deviation was recorded when the analyst used a reference genome build that was not specified in the validated pipeline SOP.”*
-
-:::
-
-::::
+requires formal documentation in iso contexts, even if results are not compromised."><summary><span class="gl-term">Deviations</span><span class="gl-badges"></span><span class="gl-summary">A documented departure from an approved laboratory procedure, specification, or expected result.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A documented departure from an approved laboratory procedure, specification, or expected result. Deviations may arise from skipped steps, use of incorrect reagents, instrument malfunction, or environmental control failures. All deviations must be recorded in the QMS, investigated for root cause, and addressed through corrective or preventive actions (CAPA).</p><div class="gl-example"><span class="gl-label">Example</span><p>“A deviation was recorded when an Exemplar sequencing sample was accepted 80 hours after collection, outside the 72-hour stability period, on the agreement of the laboratory section lead.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>A documented departure from an approved computational procedure, specification, or expected outcome. Examples include use of unvalidated software versions, incorrect reference genomes, or failure to follow the defined pipeline workflow. Deviations must be recorded, investigated, and resolved through CAPA to maintain reproducibility, traceability, and compliance.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A deviation was recorded when an Exemplar sequencing run was relaunched with a non-default setting to work around a cluster failure, and the analysis was checked by the Lead Bioinformatician before release.”</p></div></div></div><div class="gl-confusion"><span class="gl-label">Common confusion</span><p>Confused with “error” (mistake), but a deviation may be intentional (with justification) or unintentional.</p><p>Requires formal documentation in ISO contexts, even if results are not compromised.</p></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="deviations" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (discrepancy)=
 
-::::{dropdown} Discrepancy
-
-Documented difference between observed and expected results, processes, or records.
-
-**Example usage:**  
-*“The measured DNA concentration of a sample differed from the value recorded during initial quantification, triggering a review of sample handling and pipetting”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-A documented difference between expected and observed results, workflows, or data. This includes mismatches between SOP instructions and actual pipeline parameters, between expected QC values and observed results, or between repeated pipeline runs.
-
-**Example usage:**  
-*“Pipeline parameters did not match SOP instructions, QC metrics fell outside expected thresholds, or reruns of the same analysis produced differing variant counts.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="discrepancy" data-id="discrepancy" data-search="discrepancy documented difference between observed and expected results, processes, or records. a discrepancy was found when the date of birth on an exemplar sequencing request form did not match the sample label, so the sample was put on hold in lims. a documented difference between expected and observed results, workflows, or data. this includes mismatches between sop instructions and actual pipeline parameters, between expected qc values and observed results, or between repeated pipeline runs. a discrepancy was found when the laboratory number in an exemplar sequencing analytical report did not match the entry in the qc release database, so the sample was failed and the cause investigated."><summary><span class="gl-term">Discrepancy</span><span class="gl-badges"></span><span class="gl-summary">Documented difference between observed and expected results, processes, or records.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Documented difference between observed and expected results, processes, or records.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A discrepancy was found when the date of birth on an Exemplar sequencing request form did not match the sample label, so the sample was put on hold in LIMS.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>A documented difference between expected and observed results, workflows, or data. This includes mismatches between SOP instructions and actual pipeline parameters, between expected QC values and observed results, or between repeated pipeline runs.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A discrepancy was found when the laboratory number in an Exemplar sequencing analytical report did not match the entry in the QC release database, so the sample was failed and the cause investigated.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="discrepancy" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (document_control)=
 
-::::{dropdown} Document control
+```{raw} html
+<details class="gl-entry" id="document_control" data-id="document_control" data-search="document control a formal process to ensure documents are reviewed, approved, distributed, updated, and archived within a quality management system (qms). document control ensured that only the current version of ex-lab-sop-003 and the illumina dna prep worksheet were available in the laboratory, and that superseded versions were withdrawn and archived. a formal process to manage and track pipeline documentation, including sops, scripts, and configuration files, ensuring only approved and current versions are used. document control ensured that ex-bio-sop-002 was updated, reviewed and authorised at the same time as the pipeline release it describes was deployed."><summary><span class="gl-term">Document control</span><span class="gl-badges"></span><span class="gl-summary">A formal process to ensure documents are reviewed, approved, distributed, updated, and archived within a quality management system (QMS).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A formal process to ensure documents are reviewed, approved, distributed, updated, and archived within a quality management system (QMS).</p><div class="gl-example"><span class="gl-label">Example</span><p>“Document control ensured that only the current version of EX-LAB-SOP-003 and the Illumina DNA Prep worksheet were available in the laboratory, and that superseded versions were withdrawn and archived.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>A formal process to manage and track pipeline documentation, including SOPs, scripts, and configuration files, ensuring only approved and current versions are used.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Document control ensured that EX-BIO-SOP-002 was updated, reviewed and authorised at the same time as the pipeline release it describes was deployed.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="document_control" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-A formal process to ensure documents are reviewed, approved, distributed, updated, and archived within a quality management system (QMS).
+```{raw} html
+</section>
+```
 
-**Example usage:**  
-*“Document control procedures ensured obsolete DNA extraction SOPs were archived and only current versions were used.”*
+```{raw} html
+<section class="gl-group" data-letter="E"><h2 class="gl-letter" id="gl-letter-E">E</h2>
+```
 
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
+(equipment)=
 
-A formal process to manage and track pipeline documentation, including SOPs, scripts, and configuration files, ensuring only approved and current versions are used.
+```{raw} html
+<details class="gl-entry" id="equipment" data-id="equipment" data-search="equipment instruments, apparatus and measuring systems used to carry out examinations, including their hardware, software and accessories. equipment must be suitable for its intended use, recorded, maintained and kept in working order so that it performs to its specification. the sequencer, thermocyclers and pipettes used for exemplar sequencing were listed on the equipment register, each with a maintenance and calibration schedule. the computing infrastructure used to run analyses, such as workstations, servers and high-performance computing (hpc) clusters, together with the software installed on them. like laboratory instruments, it must be fit for purpose, recorded and maintained. for shared infrastructure such as hpc, maintenance is often carried out by an it team, so the laboratory needs to know when it happens and whether it could affect results. the compute cluster used to run the exemplar sequencing pipeline was recorded on the equipment register, with planned maintenance windows agreed with the it team. contributed during the adviso october 2026 pilot site workshop."><summary><span class="gl-term">Equipment</span><span class="gl-badges"><span class="gl-badge gl-badge-ws">Pilot Site Workshop</span></span><span class="gl-summary">Instruments, apparatus and measuring systems used to carry out examinations, including their hardware, software and accessories.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Instruments, apparatus and measuring systems used to carry out examinations, including their hardware, software and accessories. Equipment must be suitable for its intended use, recorded, maintained and kept in working order so that it performs to its specification.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The sequencer, thermocyclers and pipettes used for Exemplar sequencing were listed on the equipment register, each with a maintenance and calibration schedule.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>The computing infrastructure used to run analyses, such as workstations, servers and high-performance computing (HPC) clusters, together with the software installed on them. Like laboratory instruments, it must be fit for purpose, recorded and maintained. For shared infrastructure such as HPC, maintenance is often carried out by an IT team, so the laboratory needs to know when it happens and whether it could affect results.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The compute cluster used to run the Exemplar sequencing pipeline was recorded on the equipment register, with planned maintenance windows agreed with the IT team.”</p></div></div></div><p class="gl-source">Contributed during the advISO October 2026 Pilot Site Workshop.</p><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="equipment" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-**Example usage:**  
-*“Document control procedures ensured the SOP was updated to include the latest validated version of a specific pipeline.”*
+(expiry_date)=
 
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="expiry_date" data-id="expiry_date" data-search="expiry date the date after which a reagent, consumable or reference material should no longer be used, because it can no longer be relied on to perform to its specification. illumina dna prep reagents past their expiry date were removed from the exemplar sequencing reagent store and discarded. there is no direct equivalent, as software does not degrade over time. the nearest equivalent is the end-of-life or end-of-support date of a software version, operating system or reference resource, after which its developer no longer fixes problems or security issues. software approaching end of life should be replaced through change control. when the python runtime used by the exemplar sequencing pipeline reached end of support, an upgrade was planned and verified under change control. not a direct 1:1: software does not stop working on its expiry date, but it stops receiving fixes and security updates. contributed during the adviso october 2026 pilot site workshop."><summary><span class="gl-term">Expiry date</span><span class="gl-badges"><span class="gl-badge gl-badge-ws">Pilot Site Workshop</span></span><span class="gl-summary">The date after which a reagent, consumable or reference material should no longer be used, because it can no longer be relied on to perform to its…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>The date after which a reagent, consumable or reference material should no longer be used, because it can no longer be relied on to perform to its specification.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Illumina DNA Prep reagents past their expiry date were removed from the Exemplar sequencing reagent store and discarded.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>There is no direct equivalent, as software does not degrade over time. The nearest equivalent is the end-of-life or end-of-support date of a software version, operating system or reference resource, after which its developer no longer fixes problems or security issues. Software approaching end of life should be replaced through change control.</p><div class="gl-example"><span class="gl-label">Example</span><p>“When the Python runtime used by the Exemplar sequencing pipeline reached end of support, an upgrade was planned and verified under change control.”</p></div></div></div><div class="gl-confusion"><span class="gl-label">Common confusion</span><p>Not a direct 1:1: software does not stop working on its expiry date, but it stops receiving fixes and security updates.</p></div><p class="gl-source">Contributed during the advISO October 2026 Pilot Site Workshop.</p><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="expiry_date" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (external_audit)=
 
-::::{dropdown} External audit
-
-An audit conducted by an independent organisation, such as an accreditation body or regulatory authority, to verify compliance with standards (e.g., ISO 15189, ISO 17025).
-
-**Example usage:**  
-*“An external audit by UKAS assessors confirmed that all testing processes met ISO 15189 requirements.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“An external ISO audit included review of computational processes, confirming that data handling, validation, and documentation met accreditation standards.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="external_audit" data-id="external_audit" data-search="external audit an audit conducted by an independent organisation, such as an accreditation body or regulatory authority, to verify compliance with standards (e.g., iso 15189, iso 17025). during the ukas assessment, the assessors observed exemplar sequencing samples being received, registered and placed on the extraction worklist. during the ukas assessment, the assessors traced an exemplar sequencing result back through the qc release database to the pipeline release and reference resource versions used."><summary><span class="gl-term">External audit</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">An audit conducted by an independent organisation, such as an accreditation body or regulatory authority, to verify compliance with standards (e.g.…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>An audit conducted by an independent organisation, such as an accreditation body or regulatory authority, to verify compliance with standards (e.g., ISO 15189, ISO 17025).</p><div class="gl-example"><span class="gl-label">Example</span><p>“During the UKAS assessment, the assessors observed Exemplar sequencing samples being received, registered and placed on the extraction worklist.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“During the UKAS assessment, the assessors traced an Exemplar sequencing result back through the QC release database to the pipeline release and reference resource versions used.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="external_audit" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (external_quality_assessment_eqa)=
 
-::::{dropdown} External Quality Assessment (EQA)
+```{raw} html
+<details class="gl-entry" id="external_quality_assessment_eqa" data-id="external_quality_assessment_eqa" data-search="external quality assessment (eqa) formal evaluation of a laboratory’s or analytical service’s performance through participation in external comparison programmes such as uk neqas or equivalent schemes. eqa verifies that internal quality control procedures, methods, and analytical outputs remain accurate, reliable, and consistent with external benchmarks. the laboratory took part in an eqa scheme for pathogen exemplar sequencing, processing the scheme&#x27;s samples alongside routine exemplar sequencing samples. evaluation of a bioinformatics pipeline or analysis by comparing outputs with external datasets, peer labs, benchmarking challenges, or gold-standard datasets. for each eqa round, the bioinformatics team compared the exemplar sequencing pipeline&#x27;s lineage and resistance calls for the scheme samples with the expected results, and the lead clinical scientist reviewed performance."><summary><span class="gl-term">External Quality Assessment (EQA)</span><span class="gl-badges"></span><span class="gl-summary">Formal evaluation of a laboratory’s or analytical service’s performance through participation in external comparison programmes such as UK NEQAS or…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Formal evaluation of a laboratory’s or analytical service’s performance through participation in external comparison programmes such as UK NEQAS or equivalent schemes. EQA verifies that internal quality control procedures, methods, and analytical outputs remain accurate, reliable, and consistent with external benchmarks.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The laboratory took part in an EQA scheme for Pathogen Exemplar sequencing, processing the scheme&#x27;s samples alongside routine Exemplar sequencing samples.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Evaluation of a bioinformatics pipeline or analysis by comparing outputs with external datasets, peer labs, benchmarking challenges, or gold-standard datasets.</p><div class="gl-example"><span class="gl-label">Example</span><p>“For each EQA round, the bioinformatics team compared the Exemplar sequencing pipeline&#x27;s lineage and resistance calls for the scheme samples with the expected results, and the Lead Clinical Scientist reviewed performance.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="external_quality_assessment_eqa" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-Formal evaluation of a laboratory’s or analytical service’s performance through participation in external comparison programmes such as UK NEQAS or equivalent schemes. EQA verifies that internal quality control procedures, methods, and analytical outputs remain accurate, reliable, and consistent with external benchmarks.
+```{raw} html
+</section>
+```
 
-**Example usage:**  
-*“The laboratory participated in a UK NEQAS Molecular EQA scheme for Mycobacteria molecular detection and resistance testing, processing simulated sputum samples to assess detection accuracy and rifampicin resistance prediction. Participation verified the lab’s performance against national benchmarks.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Evaluation of a bioinformatics pipeline or analysis by comparing outputs with external datasets, peer labs, benchmarking challenges, or gold-standard datasets.
-
-**Example usage:**  
-*“The bioinformatics team participated in an inter-laboratory EQA exercise by re-analyzing datasets from the UK NEQAS Molecular SARS-CoV-2 variant typing scheme and comparing variant calls against gold-standard references. This confirmed pipeline accuracy for variant identification.”*
-
-:::
-
-::::
+```{raw} html
+<section class="gl-group" data-letter="F"><h2 class="gl-letter" id="gl-letter-F">F</h2>
+```
 
 (finding)=
 
-::::{dropdown} Finding
-
-Result of an evaluation against requirements, identifying conformity, non-conformity, or opportunities for improvement.
-
-**Example usage:**  
-*“An audit finding noted that sample storage temperatures were not consistently recorded.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“An audit finding noted that pipeline versions were not recorded in the report.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C61036" title="The result of an examination or inquiry">NCIT:C61036</a> 
+<details class="gl-entry" id="finding" data-id="finding" data-search="finding result of an evaluation against requirements, identifying conformity, non-conformity, or opportunities for improvement. an audit finding noted that exemplar sequencing refrigerator temperatures had not been recorded on two weekends. an audit finding noted that two failed exemplar sequencing samples had no reason recorded in the qc release database."><summary><span class="gl-term">Finding</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Result of an evaluation against requirements, identifying conformity, non-conformity, or opportunities for improvement.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Result of an evaluation against requirements, identifying conformity, non-conformity, or opportunities for improvement.</p><div class="gl-example"><span class="gl-label">Example</span><p>“An audit finding noted that Exemplar sequencing refrigerator temperatures had not been recorded on two weekends.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“An audit finding noted that two failed Exemplar sequencing samples had no reason recorded in the QC release database.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C61036" title="The result of an examination or inquiry">NCIT:C61036</a></div><button type="button" class="gl-copy" data-target="finding" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (functional_specification)=
 
-::::{dropdown} Functional specification
+```{raw} html
+<details class="gl-entry" id="functional_specification" data-id="functional_specification" data-search="functional specification a document detailing what a system, process, or component must achieve, without prescribing how it should be done. the functional specification for exemplar sequencing sample reception required every accepted sample to receive a unique laboratory number and be traceable to its request form. a document specifying the expected inputs, outputs, performance, and features of a pipeline or software tool, without dictating implementation. the functional specification for the exemplar sequencing pipeline required it to take paired-end fastq files and produce a consensus sequence, a lineage, a resistance profile and a results qc summary for each sample."><summary><span class="gl-term">Functional specification</span><span class="gl-badges"></span><span class="gl-summary">A document detailing what a system, process, or component must achieve, without prescribing how it should be done.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A document detailing what a system, process, or component must achieve, without prescribing how it should be done.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The functional specification for Exemplar sequencing sample reception required every accepted sample to receive a unique laboratory number and be traceable to its request form.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>A document specifying the expected inputs, outputs, performance, and features of a pipeline or software tool, without dictating implementation.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The functional specification for the Exemplar sequencing pipeline required it to take paired-end FASTQ files and produce a consensus sequence, a lineage, a resistance profile and a results QC summary for each sample.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="functional_specification" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-A document detailing what a system, process, or component must achieve, without prescribing how it should be done.
+```{raw} html
+</section>
+```
 
-**Example usage:**  
-*“The functional specification for a DNA extraction process required consistent yield and purity across sample types.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-A document specifying the expected inputs, outputs, performance, and features of a pipeline or software tool, without dictating implementation.
-
-**Example usage:**  
-*“The functional specification for the pipeline required it to accept FASTQ input and produce annotated VCF output within defined runtime parameters.”*
-
-:::
-
-::::
+```{raw} html
+<section class="gl-group" data-letter="I"><h2 class="gl-letter" id="gl-letter-I">I</h2>
+```
 
 (improved_performance)=
 
-::::{dropdown} Improved performance
-
-Demonstrated enhancement in the efficiency, effectiveness, or reliability of a process following a change. Improvement must be measured against predefined indicators.
-
-**Example usage:**  
-*“Improved performance was demonstrated by shorter turnaround times and reduced sample handling errors after workflow optimization.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Demonstrated enhancement in the efficiency, accuracy, or reliability of a bioinformatics pipeline or analysis following a change. Improvement must be measured against predefined metrics.
-
-**Example usage:**  
-*“Improved performance was demonstrated by reducing false positive variant calls by 20% and adding new functionality for structural variant detection after pipeline optimization.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="improved_performance" data-id="improved_performance" data-search="improved performance demonstrated enhancement in the efficiency, effectiveness, or reliability of a process following a change. improvement must be measured against predefined indicators. improved performance was shown when moving exemplar sequencing library preparation to a 96-well plate format cut hands-on time per run by a third. demonstrated enhancement in the efficiency, accuracy, or reliability of a bioinformatics pipeline or analysis following a change. improvement must be measured against predefined metrics. improved performance was shown when a new pipeline release cut exemplar sequencing analysis time from 9 hours to 5 hours per run, with lineage and resistance calls unchanged on the verification dataset."><summary><span class="gl-term">Improved performance</span><span class="gl-badges"></span><span class="gl-summary">Demonstrated enhancement in the efficiency, effectiveness, or reliability of a process following a change.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Demonstrated enhancement in the efficiency, effectiveness, or reliability of a process following a change. Improvement must be measured against predefined indicators.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Improved performance was shown when moving Exemplar sequencing library preparation to a 96-well plate format cut hands-on time per run by a third.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Demonstrated enhancement in the efficiency, accuracy, or reliability of a bioinformatics pipeline or analysis following a change. Improvement must be measured against predefined metrics.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Improved performance was shown when a new pipeline release cut Exemplar sequencing analysis time from 9 hours to 5 hours per run, with lineage and resistance calls unchanged on the verification dataset.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="improved_performance" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (incident)=
 
-::::{dropdown} Incident
-
-An occurrence that led or could lead to non-conformance, error, or deviation from expected results.
-
-**Example usage:**  
-*“An incident occurred when a sample was mislabeled, resulting in an incorrect test assignment and an out-of-TAT result.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“An incident occurred when a misconfigured pipeline parameter caused incorrect variant calls across multiple samples.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="incident" data-id="incident" data-search="incident an occurrence that led or could lead to non-conformance, error, or deviation from expected results. an incident was raised under qms-pol-005 when an exemplar sequencing report that had already been issued was found to give the wrong resistance result. an incident was raised when an exemplar sequencing run was analysed with a superseded resistance mutation catalogue and the error was found after the reports had been released."><summary><span class="gl-term">Incident</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">An occurrence that led or could lead to non-conformance, error, or deviation from expected results.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>An occurrence that led or could lead to non-conformance, error, or deviation from expected results.</p><div class="gl-example"><span class="gl-label">Example</span><p>“An incident was raised under QMS-POL-005 when an Exemplar sequencing report that had already been issued was found to give the wrong resistance result.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“An incident was raised when an Exemplar sequencing run was analysed with a superseded resistance mutation catalogue and the error was found after the reports had been released.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="incident" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (inconsistencies)=
 
-::::{dropdown} Inconsistencies
-
-Lack of uniformity or agreement in data, documents, or results. ISO expects identification and resolution of inconsistencies.
-
-**Example usage:**  
-*“Inconsistencies were found between duplicate PCR reactions, prompting a review of sample handling procedures.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“Inconsistencies were identified between pipeline documentation and the parameters actually applied.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="inconsistencies" data-id="inconsistencies" data-search="inconsistencies lack of uniformity or agreement in data, documents, or results. iso expects identification and resolution of inconsistencies. inconsistencies were found between the run id on the illumina dna prep worksheet and the udi indexing log, prompting a check of the plate map before sequencing. inconsistencies were found between the catalogue version listed in ex-bio-sop-002 and the version recorded in the pipeline&#x27;s run records."><summary><span class="gl-term">Inconsistencies</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Lack of uniformity or agreement in data, documents, or results.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Lack of uniformity or agreement in data, documents, or results. ISO expects identification and resolution of inconsistencies.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Inconsistencies were found between the Run ID on the Illumina DNA Prep worksheet and the UDI indexing log, prompting a check of the plate map before sequencing.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Inconsistencies were found between the catalogue version listed in EX-BIO-SOP-002 and the version recorded in the pipeline&#x27;s run records.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="inconsistencies" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (installation_qualification_iq)=
 
-::::{dropdown} Installation Qualification (IQ)
-
-Documented verification that equipment is installed correctly and meets the manufacturer’s specifications. Part of the validation process (IQ/OQ/PQ).
-
-**Example usage:**  
-*“Installation qualification confirmed that a new PCR machine was set up according to the manufacturer’s instructions.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Documented verification that software, pipelines, and supporting compute infrastructure are installed correctly and meet expected specifications. Part of the validation process (IQ/OQ/PQ).
-
-**Example usage:**  
-*“Installation qualification confirmed that the pipeline and HPC environment, including all dependencies and compute nodes, were correctly configured.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="installation_qualification_iq" data-id="installation_qualification_iq" data-search="installation qualification (iq) documented verification that equipment is installed correctly and meets the manufacturer’s specifications. part of the validation process (iq/oq/pq). installation qualification confirmed that the new illumina miseq i100 used for exemplar sequencing was installed and connected to the network as the manufacturer specified. documented verification that software, pipelines, and supporting compute infrastructure are installed correctly and meet expected specifications. part of the validation process (iq/oq/pq). installation qualification confirmed that the exemplar sequencing pipeline, its containers and reference resources were installed correctly on the compute cluster before verification began."><summary><span class="gl-term">Installation Qualification (IQ)</span><span class="gl-badges"></span><span class="gl-summary">Documented verification that equipment is installed correctly and meets the manufacturer’s specifications.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Documented verification that equipment is installed correctly and meets the manufacturer’s specifications. Part of the validation process (IQ/OQ/PQ).</p><div class="gl-example"><span class="gl-label">Example</span><p>“Installation qualification confirmed that the new Illumina MiSeq i100 used for Exemplar sequencing was installed and connected to the network as the manufacturer specified.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Documented verification that software, pipelines, and supporting compute infrastructure are installed correctly and meet expected specifications. Part of the validation process (IQ/OQ/PQ).</p><div class="gl-example"><span class="gl-label">Example</span><p>“Installation qualification confirmed that the Exemplar sequencing pipeline, its containers and reference resources were installed correctly on the compute cluster before verification began.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="installation_qualification_iq" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (interferences)=
 
-::::{dropdown} Interferences
-
-Influence from a substance, signal, or condition that alters the true measurement.
-
-**Example usage:**  
-*“Interferences from primer-dimers or nonspecific amplification affected qPCR quantification accuracy.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Influence from contaminating sequences, technical artefacts, cross-talk, or algorithmic bias that distorts analysis results.
-
-**Example usage:**  
-*“Interferences from index hopping introduced artefactual reads into the dataset.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="interferences" data-id="interferences" data-search="interferences influence from a substance, signal, or condition that alters the true measurement. human dna in exemplar sequencing samples interferes with sequencing, because human reads take up sequencing capacity and reduce the depth achieved on the pathogen genome. influence from contaminating sequences, technical artefacts, cross-talk, or algorithmic bias that distorts analysis results. index misassignment between exemplar sequencing samples on the same run can produce low-level reads from another sample, which is one reason variants below 5% are not reported."><summary><span class="gl-term">Interferences</span><span class="gl-badges"></span><span class="gl-summary">Influence from a substance, signal, or condition that alters the true measurement.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Influence from a substance, signal, or condition that alters the true measurement.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Human DNA in Exemplar sequencing samples interferes with sequencing, because human reads take up sequencing capacity and reduce the depth achieved on the pathogen genome.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Influence from contaminating sequences, technical artefacts, cross-talk, or algorithmic bias that distorts analysis results.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Index misassignment between Exemplar sequencing samples on the same run can produce low-level reads from another sample, which is one reason variants below 5% are not reported.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="interferences" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (internal_audit)=
 
-::::{dropdown} Internal audit
-
-A systematic, independent evaluation conducted within an organisation to determine whether activities and related results comply with planned arrangements and meet quality management system (QMS) requirements.
-
-**Example usage:**  
-*“An internal audit reviewed sample tracking and equipment calibration logs to confirm compliance with the laboratory’s quality procedures.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“An internal audit reviewed pipeline traceability, code version control, and validation records to ensure compliance with documented SOPs.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="internal_audit" data-id="internal_audit" data-search="internal audit a systematic, independent evaluation conducted within an organisation to determine whether activities and related results comply with planned arrangements and meet quality management system (qms) requirements. an internal audit of exemplar sequencing library preparation checked that each run&#x27;s worksheet, plate map and index log entry were complete and linked to the reagent lots used. an internal audit of exemplar sequencing bioinformatics checked that every authorised run had its controls reviewed and a reason recorded for each failed sample in the qc release database."><summary><span class="gl-term">Internal audit</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">A systematic, independent evaluation conducted within an organisation to determine whether activities and related results comply with planned…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A systematic, independent evaluation conducted within an organisation to determine whether activities and related results comply with planned arrangements and meet quality management system (QMS) requirements.</p><div class="gl-example"><span class="gl-label">Example</span><p>“An internal audit of Exemplar sequencing library preparation checked that each run&#x27;s worksheet, plate map and index log entry were complete and linked to the reagent lots used.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“An internal audit of Exemplar sequencing bioinformatics checked that every authorised run had its controls reviewed and a reason recorded for each failed sample in the QC release database.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="internal_audit" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (internal_quality_control_iqc)=
 
-::::{dropdown} Internal Quality Control (IQC)
+```{raw} html
+<details class="gl-entry" id="internal_quality_control_iqc" data-id="internal_quality_control_iqc" data-search="internal quality control (iqc) procedures performed within the laboratory’s routine operations to monitor ongoing performance and detect errors in real time. often involves control samples run alongside test samples. each exemplar sequencing library preparation run included a positive control and a no-template control as internal quality control. procedures within routine data analysis to monitor pipeline performance and detect errors or anomalies in real time. the positive control and no-template control on every exemplar sequencing run were checked in the qc release database before any sample results were reviewed. confused with eqa (external quality assessment) or proficiency testing, which are external comparisons.
 
-Procedures performed within the laboratory’s routine operations to monitor ongoing performance and detect errors in real time. Often involves control samples run alongside test samples.
+in bioinformatics, often mistaken for a one-time validation dataset rather than ongoing monitoring."><summary><span class="gl-term">Internal Quality Control (IQC)</span><span class="gl-badges"></span><span class="gl-summary">Procedures performed within the laboratory’s routine operations to monitor ongoing performance and detect errors in real time.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Procedures performed within the laboratory’s routine operations to monitor ongoing performance and detect errors in real time. Often involves control samples run alongside test samples.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Each Exemplar sequencing library preparation run included a positive control and a no-template control as internal quality control.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Procedures within routine data analysis to monitor pipeline performance and detect errors or anomalies in real time.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The positive control and no-template control on every Exemplar sequencing run were checked in the QC release database before any sample results were reviewed.”</p></div></div></div><div class="gl-confusion"><span class="gl-label">Common confusion</span><p>Confused with EQA (External Quality Assessment) or proficiency testing, which are external comparisons.</p><p>In bioinformatics, often mistaken for a one-time validation dataset rather than ongoing monitoring.</p></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="internal_quality_control_iqc" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-**Example usage:**  
-*“Daily instrument controls, reagent blanks, and positive/negative controls were included in each qPCR run.”*
+```{raw} html
+</section>
+```
 
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Procedures within routine data analysis to monitor pipeline performance and detect errors or anomalies in real time.
-
-**Example usage:**  
-*“QC metrics and control datasets were analyzed alongside sample data to identify unexpected coverage drops or variant calling errors.”*
-
-:::
-
-::::
+```{raw} html
+<section class="gl-group" data-letter="L"><h2 class="gl-letter" id="gl-letter-L">L</h2>
+```
 
 (language)=
 
-::::{dropdown} Language
+```{raw} html
+<details class="gl-entry" id="language" data-id="language" data-search="language system of terms, symbols, or structured vocabulary used for communication. in iso contexts, clarity and consistency of language is critical for compliance. the exemplar sequencing sops used &quot;no-template control&quot; consistently across library preparation, sequencing and analysis, so every team meant the same thing by it. in bioinformatics, language has dual meaning: human language (terminology in sops, ontologies) and programming language (r, python). iso focus is on controlled terminology, so “language” here means ensuring words are used consistently across sops and data dictionaries."><summary><span class="gl-term">Language</span><span class="gl-badges"></span><span class="gl-summary">System of terms, symbols, or structured vocabulary used for communication.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>System of terms, symbols, or structured vocabulary used for communication. In ISO contexts, clarity and consistency of language is critical for compliance.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The Exemplar sequencing SOPs used &quot;no-template control&quot; consistently across library preparation, sequencing and analysis, so every team meant the same thing by it.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, language has dual meaning: human language (terminology in SOPs, ontologies) and programming language (R, Python). ISO focus is on controlled terminology, so “language” here means ensuring words are used consistently across SOPs and data dictionaries.</p></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="language" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-System of terms, symbols, or structured vocabulary used for communication. In ISO contexts, clarity and consistency of language is critical for compliance.
+```{raw} html
+</section>
+```
 
-**Example usage:**  
-*“The laboratory ensured that terms like “validation” and “verification” were used consistently across SOPs and reports, maintaining clarity and traceability.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, language has dual meaning: human language (terminology in SOPs, ontologies) and programming language (R, Python). ISO focus is on controlled terminology, so “language” here means ensuring words are used consistently across SOPs and data dictionaries.
-
-:::
-
-::::
+```{raw} html
+<section class="gl-group" data-letter="M"><h2 class="gl-letter" id="gl-letter-M">M</h2>
+```
 
 (management_system)=
 
-::::{dropdown} Management system
+```{raw} html
+<details class="gl-entry" id="management_system" data-id="management_system" data-search="management system a set of interrelated or interacting elements used to establish policies, objectives, and processes to achieve them. in laboratories, this typically includes the quality management system (qms) and can extend to cover data analysis, documentation, software versioning, traceability, and validation/verification of pipelines. exemplar sequencing was brought into the laboratory&#x27;s management system, with its sops, forms and records controlled in the same way as every other examination. the bioinformatics procedures for exemplar sequencing, such as pipeline code review and change control, were brought into the laboratory&#x27;s management system alongside the wet laboratory procedures. mistaken as it systems or workflow managers only.
 
-A set of interrelated or interacting elements used to establish policies, objectives, and processes to achieve them. In laboratories, this typically includes the Quality Management System (QMS) and can extend to cover data analysis, documentation, software versioning, traceability, and validation/verification of pipelines.
+in iso, it’s an organizational framework, not just a technical tool."><summary><span class="gl-term">Management system</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">A set of interrelated or interacting elements used to establish policies, objectives, and processes to achieve them.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A set of interrelated or interacting elements used to establish policies, objectives, and processes to achieve them. In laboratories, this typically includes the Quality Management System (QMS) and can extend to cover data analysis, documentation, software versioning, traceability, and validation/verification of pipelines.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Exemplar sequencing was brought into the laboratory&#x27;s management system, with its SOPs, forms and records controlled in the same way as every other examination.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The bioinformatics procedures for Exemplar sequencing, such as pipeline code review and change control, were brought into the laboratory&#x27;s management system alongside the wet laboratory procedures.”</p></div></div></div><div class="gl-confusion"><span class="gl-label">Common confusion</span><p>Mistaken as IT systems or workflow managers only.</p><p>In ISO, it’s an organizational framework, not just a technical tool.</p></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="management_system" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-**Example usage:**  
-*“The management system was updated to include procedures for sample tracking and instrument calibration.”*
+(measurement_uncertainty)=
 
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“The management system was updated to include documented procedures for software version control and data retention in bioinformatics workflows”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="measurement_uncertainty" data-id="measurement_uncertainty" data-search="measurement uncertainty a parameter describing the dispersion of values that could reasonably be attributed to the quantity being measured, at a stated level of confidence. laboratories evaluate measurement uncertainty for quantitative results and take it into account when interpreting them. the uncertainty in exemplar sequencing library concentrations was estimated from repeat measurements of the positive control, and considered when pooling libraries. the confidence that can be placed in a bioinformatics result. it can arise from stochastic steps in the analysis, and is usually estimated from validation data, for example as sensitivity, specificity, a limit of detection, or the variation in a quantitative output such as variant allele frequency across repeated runs. validation of the exemplar sequencing pipeline showed that variant frequencies varied between repeat runs, so resistance variants close to the 5% reporting threshold are flagged for review. contributed during the adviso october 2026 pilot site workshop."><summary><span class="gl-term">Measurement uncertainty</span><span class="gl-badges"><span class="gl-badge gl-badge-ws">Pilot Site Workshop</span></span><span class="gl-summary">A parameter describing the dispersion of values that could reasonably be attributed to the quantity being measured, at a stated level of confidence.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A parameter describing the dispersion of values that could reasonably be attributed to the quantity being measured, at a stated level of confidence. Laboratories evaluate measurement uncertainty for quantitative results and take it into account when interpreting them.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The uncertainty in Exemplar sequencing library concentrations was estimated from repeat measurements of the positive control, and considered when pooling libraries.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>The confidence that can be placed in a bioinformatics result. It can arise from stochastic steps in the analysis, and is usually estimated from validation data, for example as sensitivity, specificity, a limit of detection, or the variation in a quantitative output such as variant allele frequency across repeated runs.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Validation of the Exemplar sequencing pipeline showed that variant frequencies varied between repeat runs, so resistance variants close to the 5% reporting threshold are flagged for review.”</p></div></div></div><p class="gl-source">Contributed during the advISO October 2026 Pilot Site Workshop.</p><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="measurement_uncertainty" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (method)=
 
-::::{dropdown} Method
-
-A systematic approach or technique used to achieve a specific objective.
-
-**Example usage:**  
-*“The qPCR amplification method was chosen to quantify SARS-CoV-2 viral RNA accurately.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“The read alignment method using bwa mem was applied to map sequencing reads to the reference genome.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C71460" title="A means, manner of procedure, or systematic course of actions that have to be performed in order to accomplish a particular goal">NCIT:C71460</a> 
+<details class="gl-entry" id="method" data-id="method" data-search="method a systematic approach or technique used to achieve a specific objective. exemplar sequencing libraries are prepared using bead-linked transposome chemistry, the method of the illumina dna prep kit. the exemplar sequencing pipeline uses reference-based assembly against the exref-2 reference genome to build each sample&#x27;s consensus sequence."><summary><span class="gl-term">Method</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">A systematic approach or technique used to achieve a specific objective.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A systematic approach or technique used to achieve a specific objective.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Exemplar sequencing libraries are prepared using bead-linked transposome chemistry, the method of the Illumina DNA Prep kit.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The Exemplar sequencing pipeline uses reference-based assembly against the EXREF-2 reference genome to build each sample&#x27;s consensus sequence.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C71460" title="A means, manner of procedure, or systematic course of actions that have to be performed in order to accomplish a particular goal">NCIT:C71460</a></div><button type="button" class="gl-copy" data-target="method" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (metrological_traceability)=
 
-::::{dropdown} Metrological traceability
+```{raw} html
+<details class="gl-entry" id="metrological_traceability" data-id="metrological_traceability" data-search="metrological traceability in wet labs, metrological traceability is the gold standard for linking measurements (e.g., concentration) back to si units through reference materials and calibrated instruments. the pipettes used for exemplar sequencing library preparation were calibrated with balances traceable to national mass standards. in bioinformatics, metrological traceability refers to linking computed or digital results (e.g., expression levels, variant frequencies) back to reference standards, validated datasets, or algorithms, with documented uncertainty, thereby anchoring digital outputs to real-world measurement systems. the resistance calls of the exemplar sequencing pipeline were made traceable by recording the version of the resistance mutation catalogue and reference genome used for every result."><summary><span class="gl-term">Metrological traceability</span><span class="gl-badges"></span><span class="gl-summary">In wet labs, metrological traceability is the gold standard for linking measurements (e.g., concentration) back to SI units through reference…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>In wet labs, metrological traceability is the gold standard for linking measurements (e.g., concentration) back to SI units through reference materials and calibrated instruments.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The pipettes used for Exemplar sequencing library preparation were calibrated with balances traceable to national mass standards.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, metrological traceability refers to linking computed or digital results (e.g., expression levels, variant frequencies) back to reference standards, validated datasets, or algorithms, with documented uncertainty, thereby anchoring digital outputs to real-world measurement systems.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The resistance calls of the Exemplar sequencing pipeline were made traceable by recording the version of the resistance mutation catalogue and reference genome used for every result.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="metrological_traceability" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-In wet labs, metrological traceability is the gold standard for linking measurements (e.g., concentration) back to SI units through reference materials and calibrated instruments.
+```{raw} html
+</section>
+```
 
-**Example usage:**  
-*“Metrological traceability of viral load estimates was established using reference datasets linked to WHO international standards.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, metrological traceability refers to linking computed or digital results (e.g., expression levels, variant frequencies) back to reference standards, validated datasets, or algorithms, with documented uncertainty, thereby anchoring digital outputs to real-world measurement systems.
-
-**Example usage:**  
-*“Variant allele frequencies in pathogen genomics were benchmarked against Genome in a Bottle (GIAB) reference datasets to establish metrological traceability of computational measurements.”*
-
-:::
-
-::::
+```{raw} html
+<section class="gl-group" data-letter="N"><h2 class="gl-letter" id="gl-letter-N">N</h2>
+```
 
 (nearmiss)=
 
-::::{dropdown} Near-miss
-
-An occurrence that could have caused harm or non-conformance but did not.
-
-**Example usage:**  
-*“A near-miss occurred when two samples were swapped, but the error was caught during the procedure.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“A near-miss occurred when an outdated HIV resistance database was nearly used, which would have missed a clinically relevant variant in a sample, but the issue was detected before reporting results.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="nearmiss" data-id="nearmiss" data-search="near-miss an occurrence that could have caused harm or non-conformance but did not. a near-miss occurred when an exemplar sequencing sample was nearly placed on the main rack instead of the quarantine rack, but the hold flag in lims was noticed in time. a near-miss occurred when an exemplar sequencing run was about to be authorised with its no-template control above the depth limit, but the qc release database blocked the authorisation."><summary><span class="gl-term">Near-miss</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">An occurrence that could have caused harm or non-conformance but did not.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>An occurrence that could have caused harm or non-conformance but did not.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A near-miss occurred when an Exemplar sequencing sample was nearly placed on the main rack instead of the quarantine rack, but the Hold flag in LIMS was noticed in time.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A near-miss occurred when an Exemplar sequencing run was about to be authorised with its no-template control above the depth limit, but the QC release database blocked the authorisation.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="nearmiss" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (noise)=
 
-::::{dropdown} Noise
-
-Unwanted variation or disturbance that obscures the measurement of the true signal. Noise can be random or systematic and may arise from instrument background signals, contamination, sample degradation, or environmental fluctuations.
-
-**Example usage:**  
-*“Background fluorescence from the plate reader contributed noise that was accounted for during viral load quantification.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Random sequencing errors or background reads not associated with the true signal (e.g., low-quality base calls, index hopping). Noise can also appear as spurious variation in high-dimensional datasets (e.g., dropout in single-cell RNA-seq).
-
-**Example usage:**  
-*“The signal-to-noise ratio was evaluated in SARS-CoV-2 sequencing data to filter out low-quality reads and minimize spurious variant calls”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C45783" title="Any part of a signal that is not the true or original signal but is introduced by the communication mechanism">NCIT:C45783</a> 
+<details class="gl-entry" id="noise" data-id="noise" data-search="noise unwanted variation or disturbance that obscures the measurement of the true signal. noise can be random or systematic and may arise from instrument background signals, contamination, sample degradation, or environmental fluctuations. low-level background signal in the exemplar sequencing no-template control was treated as noise, provided its mean depth stayed below 10×. random sequencing errors or background reads not associated with the true signal (e.g., low-quality base calls, index hopping). noise can also appear as spurious variation in high-dimensional datasets (e.g., dropout in single-cell rna-seq). sequencing errors create low-level noise at every position, so the exemplar sequencing pipeline only reports resistance variants present in at least 5% of reads."><summary><span class="gl-term">Noise</span><span class="gl-badges"></span><span class="gl-summary">Unwanted variation or disturbance that obscures the measurement of the true signal.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Unwanted variation or disturbance that obscures the measurement of the true signal. Noise can be random or systematic and may arise from instrument background signals, contamination, sample degradation, or environmental fluctuations.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Low-level background signal in the Exemplar sequencing no-template control was treated as noise, provided its mean depth stayed below 10×.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Random sequencing errors or background reads not associated with the true signal (e.g., low-quality base calls, index hopping). Noise can also appear as spurious variation in high-dimensional datasets (e.g., dropout in single-cell RNA-seq).</p><div class="gl-example"><span class="gl-label">Example</span><p>“Sequencing errors create low-level noise at every position, so the Exemplar sequencing pipeline only reports resistance variants present in at least 5% of reads.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C45783" title="Any part of a signal that is not the true or original signal but is introduced by the communication mechanism">NCIT:C45783</a></div><button type="button" class="gl-copy" data-target="noise" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (nonconformance)=
 
-::::{dropdown} Non-conformance
+```{raw} html
+<details class="gl-entry" id="nonconformance" data-id="nonconformance" data-search="non-conformance non-fulfilment of a requirement. may arise from deviations, errors, or failures to meet specifications. a non-conformance was recorded under qms-sop-004 when an exemplar sequencing sample was delayed in sample reception and arrived at the laboratory outside its stability period. a non-conformance was recorded under qms-sop-004 when an exemplar sequencing run was analysed with a pipeline release that had not been verified for clinical use."><summary><span class="gl-term">Non-conformance</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Non-fulfilment of a requirement.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Non-fulfilment of a requirement. May arise from deviations, errors, or failures to meet specifications.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A non-conformance was recorded under QMS-SOP-004 when an Exemplar sequencing sample was delayed in sample reception and arrived at the laboratory outside its stability period.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A non-conformance was recorded under QMS-SOP-004 when an Exemplar sequencing run was analysed with a pipeline release that had not been verified for clinical use.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="nonconformance" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-Non-fulfilment of a requirement. May arise from deviations, errors, or failures to meet specifications.
+```{raw} html
+</section>
+```
 
-**Example usage:**  
-*“A non-conformance was recorded when the laboratory technician deviated from the SOP during RNA extraction, potentially affecting downstream sequencing results.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“A non-conformance was identified when a non-validated reference database was used for pathogen genome annotation.”*
-
-:::
-
-::::
+```{raw} html
+<section class="gl-group" data-letter="P"><h2 class="gl-letter" id="gl-letter-P">P</h2>
+```
 
 (patient_safety)=
 
-::::{dropdown} Patient safety
-
-Reduction of risk of unnecessary harm to patients to an acceptable minimum (ISO 15189).
-
-**Example usage:**  
-*“Patient safety is maintained by following validated protocols, including proper labeling and handling, and using appropriate controls to prevent incorrect results or sample mix-ups that could lead to misdiagnosis.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“In clinical bioinformatics, patient safety involves ensuring that analyses and reports do not cause harm through misclassification, delays, or unclear communication, such as false negatives in pathogen detection.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="patient_safety" data-id="patient_safety" data-search="patient safety reduction of risk of unnecessary harm to patients to an acceptable minimum (iso 15189). to protect patient safety, exemplar sequencing samples with fewer than two matching patient identifiers were rejected, and the requester was asked for a repeat sample. to protect patient safety, the exemplar sequencing pipeline reports a drug as &quot;unable to determine&quot; when depth at its resistance positions is below 1,000×, rather than reporting no resistance."><summary><span class="gl-term">Patient safety</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Reduction of risk of unnecessary harm to patients to an acceptable minimum (ISO 15189).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Reduction of risk of unnecessary harm to patients to an acceptable minimum (ISO 15189).</p><div class="gl-example"><span class="gl-label">Example</span><p>“To protect patient safety, Exemplar sequencing samples with fewer than two matching patient identifiers were rejected, and the requester was asked for a repeat sample.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“To protect patient safety, the Exemplar sequencing pipeline reports a drug as &quot;unable to determine&quot; when depth at its resistance positions is below 1,000×, rather than reporting no resistance.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="patient_safety" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (performance_qualification_pq)=
 
-::::{dropdown} Performance Qualification (PQ)
-
-Evidence that systems/processes perform as intended under routine (real-world) conditions.
-
-**Example usage:**  
-*“Performance qualification demonstrated that the sequencing pipeline maintained processing of ≥100 samples per day with stable accuracy and no missed service-level agreements (SLAs) over 30 consecutive days.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“For computational workflows, PQ demonstrates that a pipeline and infrastructure deliver consistent accuracy and throughput under production load with monitored stability. While the term “PQ” is rarely used outside regulated settings, the principle ensures reliable bioinformatics performance in routine use.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="performance_qualification_pq" data-id="performance_qualification_pq" data-search="performance qualification (pq) evidence that systems/processes perform as intended under routine (real-world) conditions. performance qualification of the new sequencer showed that it ran the expected number of exemplar sequencing runs each week for a month with all controls passing. performance qualification showed that the exemplar sequencing pipeline completed every run within six hours on the compute cluster during the first month of routine use."><summary><span class="gl-term">Performance Qualification (PQ)</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Evidence that systems/processes perform as intended under routine (real-world) conditions.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Evidence that systems/processes perform as intended under routine (real-world) conditions.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Performance qualification of the new sequencer showed that it ran the expected number of Exemplar sequencing runs each week for a month with all controls passing.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Performance qualification showed that the Exemplar sequencing pipeline completed every run within six hours on the compute cluster during the first month of routine use.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="performance_qualification_pq" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (performance_reporting)=
 
-::::{dropdown} Performance reporting
-
-Structured communication of performance against defined objectives or indicators, often using agreed metrics to track quality, efficiency, and reliability.
-
-**Example usage:**  
-*“Quarterly performance reporting summarized contamination rates, turnaround times, and repeat extraction frequencies against established targets.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Performance reporting in bioinformatics may take the form of periodic dashboards or reports summarizing key performance indicators such as mapping rate, turnaround time, re-analysis rate, pipeline failure rates, and variant calling accuracy, with trends highlighted and corrective actions documented.
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="performance_reporting" data-id="performance_reporting" data-search="performance reporting structured communication of performance against defined objectives or indicators, often using agreed metrics to track quality, efficiency, and reliability. each quarter, exemplar sequencing performance was reported against targets for sample rejection rates, library preparation failures and turnaround time. performance reporting in bioinformatics may take the form of periodic dashboards or reports summarizing key performance indicators such as mapping rate, turnaround time, re-analysis rate, pipeline failure rates, and variant calling accuracy, with trends highlighted and corrective actions documented."><summary><span class="gl-term">Performance reporting</span><span class="gl-badges"></span><span class="gl-summary">Structured communication of performance against defined objectives or indicators, often using agreed metrics to track quality, efficiency, and…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Structured communication of performance against defined objectives or indicators, often using agreed metrics to track quality, efficiency, and reliability.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Each quarter, Exemplar sequencing performance was reported against targets for sample rejection rates, library preparation failures and turnaround time.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Performance reporting in bioinformatics may take the form of periodic dashboards or reports summarizing key performance indicators such as mapping rate, turnaround time, re-analysis rate, pipeline failure rates, and variant calling accuracy, with trends highlighted and corrective actions documented.</p></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="performance_reporting" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (performance_review)=
 
-::::{dropdown} Performance review
-
-Formal evaluation of performance against predefined objectives, standards, or indicators, used to identify areas for improvement and ensure ongoing compliance with quality requirements
-
-**Example usage:**  
-*“The semi-annual performance review identified missed turnaround time (TAT) targets and triggered a capacity upgrade.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“A performance review of the pathogen genomics pipeline identified recurring pipeline failures and suboptimal mapping rates, leading to revalidation and infrastructure improvements as part of CAPA.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="performance_review" data-id="performance_review" data-search="performance review formal evaluation of performance against predefined objectives, standards, or indicators, used to identify areas for improvement and ensure ongoing compliance with quality requirements the annual performance review of exemplar sequencing looked at turnaround times, eqa results and the number of repeat samples requested. the performance review of the exemplar sequencing pipeline looked at failed runs, relaunches and the proportion of samples failing results qc over the year."><summary><span class="gl-term">Performance review</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Formal evaluation of performance against predefined objectives, standards, or indicators, used to identify areas for improvement and ensure ongoing…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Formal evaluation of performance against predefined objectives, standards, or indicators, used to identify areas for improvement and ensure ongoing compliance with quality requirements</p><div class="gl-example"><span class="gl-label">Example</span><p>“The annual performance review of Exemplar sequencing looked at turnaround times, EQA results and the number of repeat samples requested.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The performance review of the Exemplar sequencing pipeline looked at failed runs, relaunches and the proportion of samples failing results QC over the year.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="performance_review" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (performance_verification)=
 
-::::{dropdown} Performance verification
-
-Confirmation that a system, method, or pipeline performs according to predefined requirements or specifications. Verification demonstrates that stated performance characteristics are achieved, but is narrower in scope than full validation (which assesses overall suitability for intended use).
-
-**Example usage:**  
-*“Performance verification confirmed that the PCR assay consistently detected target pathogens at the predefined limit of detection.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“Performance verification demonstrated that the pathogen genomics pipeline achieved the stated runtime and reproducibility, with sensitivity ≥95% and specificity ≥99% based on the Genome in a bottle (GIAB) test set.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="performance_verification" data-id="performance_verification" data-search="performance verification confirmation that a system, method, or pipeline performs according to predefined requirements or specifications. verification demonstrates that stated performance characteristics are achieved, but is narrower in scope than full validation (which assesses overall suitability for intended use). performance verification confirmed that a new lot of illumina dna prep reagents gave the expected results for the exemplar sequencing positive control before it was used for patient samples. performance verification confirmed that a new exemplar sequencing pipeline release gave the expected lineage and resistance results on the verification dataset before it was released for clinical use."><summary><span class="gl-term">Performance verification</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Confirmation that a system, method, or pipeline performs according to predefined requirements or specifications.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Confirmation that a system, method, or pipeline performs according to predefined requirements or specifications. Verification demonstrates that stated performance characteristics are achieved, but is narrower in scope than full validation (which assesses overall suitability for intended use).</p><div class="gl-example"><span class="gl-label">Example</span><p>“Performance verification confirmed that a new lot of Illumina DNA Prep reagents gave the expected results for the Exemplar sequencing positive control before it was used for patient samples.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Performance verification confirmed that a new Exemplar sequencing pipeline release gave the expected lineage and resistance results on the verification dataset before it was released for clinical use.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="performance_verification" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (preparation)=
 
-::::{dropdown} Preparation
-
-Process of making something ready for use, often referring to specimens, reagents, or documents. Steps are controlled and documented to ensure reproducibility and traceability.
-
-**Example usage:**  
-*“Preparation involved creating reagent aliquots, labeling samples, and setting up specimens according to SOPs.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Process of making data ready for analysis, including file formatting, quality control filtering, adapter trimming, and metadata curation. Steps must be controlled and documented to ensure reproducibility.
-
-**Example usage:**  
-*“Preparation of the sequencing dataset included adapter trimming, QC filtering, file formatting, and metadata standardization before downstream analysis.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="preparation" data-id="preparation" data-search="preparation process of making something ready for use, often referring to specimens, reagents, or documents. steps are controlled and documented to ensure reproducibility and traceability. preparation for an exemplar sequencing library run included bringing the illumina dna prep reagents to room temperature and completing the plate map. process of making data ready for analysis, including file formatting, quality control filtering, adapter trimming, and metadata curation. steps must be controlled and documented to ensure reproducibility. preparation of an exemplar sequencing run for analysis included transferring its fastq files to the production server and checking that they were complete."><summary><span class="gl-term">Preparation</span><span class="gl-badges"></span><span class="gl-summary">Process of making something ready for use, often referring to specimens, reagents, or documents.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Process of making something ready for use, often referring to specimens, reagents, or documents. Steps are controlled and documented to ensure reproducibility and traceability.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Preparation for an Exemplar sequencing library run included bringing the Illumina DNA Prep reagents to room temperature and completing the plate map.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Process of making data ready for analysis, including file formatting, quality control filtering, adapter trimming, and metadata curation. Steps must be controlled and documented to ensure reproducibility.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Preparation of an Exemplar sequencing run for analysis included transferring its FASTQ files to the production server and checking that they were complete.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="preparation" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (preventive_actions)=
 
-::::{dropdown} Preventive actions
+```{raw} html
+<details class="gl-entry" id="preventive_actions" data-id="preventive_actions" data-search="preventive actions actions taken to eliminate the cause of a potential non-conformance, before it occurs. preventive actions are proactive measures designed to reduce risk and improve system robustness. as a preventive action, the laboratory introduced a second-person check of the exemplar sequencing plate map before library preparation, to avoid sample mix-ups. as a preventive action, automated tests were added to the exemplar sequencing pipeline repository, so that every merge request is tested before it is reviewed."><summary><span class="gl-term">Preventive actions</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Actions taken to eliminate the cause of a potential non-conformance, before it occurs.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Actions taken to eliminate the cause of a potential non-conformance, before it occurs. Preventive actions are proactive measures designed to reduce risk and improve system robustness.</p><div class="gl-example"><span class="gl-label">Example</span><p>“As a preventive action, the laboratory introduced a second-person check of the Exemplar sequencing plate map before library preparation, to avoid sample mix-ups.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“As a preventive action, automated tests were added to the Exemplar sequencing pipeline repository, so that every merge request is tested before it is reviewed.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="preventive_actions" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-Actions taken to eliminate the cause of a potential non-conformance, before it occurs. Preventive actions are proactive measures designed to reduce risk and improve system robustness.
+(preventive_maintenance)=
 
-**Example usage:**  
-*“As a preventive action, the laboratory introduced dual sample labeling and independent verification steps to avoid potential mix-ups during DNA extraction.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“As a preventive action, we added pre-release smoke tests and immutable reference files to avoid silent regressions in the pathogen genomics pipeline. Other examples include enforcing version pinning, implementing storage redundancy, and using continuous integration (CI) checks to prevent configuration drift or silent failures.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="preventive_maintenance" data-id="preventive_maintenance" data-search="preventive maintenance planned, scheduled maintenance of equipment, carried out to prevent failures and keep it performing to its specification. preventive maintenance of the exemplar sequencing thermocyclers was carried out under lab-sop-007 and recorded in the equipment log. scheduled updating and patching of computing systems and software, such as operating system security patches, to keep them supported and secure. because an update can change results, preventive maintenance of bioinformatics systems should go through change control, with verification where needed. after monthly security patching of the compute cluster, the exemplar sequencing positive control was rerun to confirm that results were unchanged. not to be confused with preventive actions, which address potential nonconformities rather than equipment upkeep. contributed during the adviso october 2026 pilot site workshop."><summary><span class="gl-term">Preventive maintenance</span><span class="gl-badges"><span class="gl-badge gl-badge-ws">Pilot Site Workshop</span></span><span class="gl-summary">Planned, scheduled maintenance of equipment, carried out to prevent failures and keep it performing to its specification.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Planned, scheduled maintenance of equipment, carried out to prevent failures and keep it performing to its specification.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Preventive maintenance of the Exemplar sequencing thermocyclers was carried out under LAB-SOP-007 and recorded in the equipment log.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Scheduled updating and patching of computing systems and software, such as operating system security patches, to keep them supported and secure. Because an update can change results, preventive maintenance of bioinformatics systems should go through change control, with verification where needed.</p><div class="gl-example"><span class="gl-label">Example</span><p>“After monthly security patching of the compute cluster, the Exemplar sequencing positive control was rerun to confirm that results were unchanged.”</p></div></div></div><div class="gl-confusion"><span class="gl-label">Common confusion</span><p>Not to be confused with preventive actions, which address potential nonconformities rather than equipment upkeep.</p></div><p class="gl-source">Contributed during the advISO October 2026 Pilot Site Workshop.</p><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="preventive_maintenance" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (procedure)=
 
-::::{dropdown} Procedure
-
-A defined series of steps to implement a method, usually documented in a Standard Operating Procedure (SOP).
-
-**Example usage:**  
-*“The SOP outlined the RNA extraction and cDNA synthesis procedure for all clinical samples.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Step-by-step instructions for performing a specific aspect of a bioinformatics workflow, with defined inputs, parameters, expected outputs, and traceable records.
-
-**Example usage:**  
-*“The QC procedure details how raw sequencing reads are checked for quality metrics, trimmed, adapters removed, deduplicated, and filtered before downstream analysis, with all steps and parameters documented to ensure reproducibility and traceability.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-warning sd-text-white" href="http://semanticscience.org/resource/SIO_000999" title="A procedure is a process that attempts to achieve one or more objectives by following an established set of actions">SIO:000999</a> <a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C79751" title="Any stepwise set of actions">NCIT:C79751</a> 
+<details class="gl-entry" id="procedure" data-id="procedure" data-search="procedure a defined series of steps to implement a method, usually documented in a standard operating procedure (sop). ex-lab-sop-003 sets out the procedure for preparing exemplar sequencing libraries with the illumina dna prep kit. step-by-step instructions for performing a specific aspect of a bioinformatics workflow, with defined inputs, parameters, expected outputs, and traceable records. ex-bio-sop-002 sets out the procedure for running the exemplar sequencing pipeline, reviewing results qc and authorising runs for the clinical scientists."><summary><span class="gl-term">Procedure</span><span class="gl-badges"></span><span class="gl-summary">A defined series of steps to implement a method, usually documented in a Standard Operating Procedure (SOP).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A defined series of steps to implement a method, usually documented in a Standard Operating Procedure (SOP).</p><div class="gl-example"><span class="gl-label">Example</span><p>“EX-LAB-SOP-003 sets out the procedure for preparing Exemplar sequencing libraries with the Illumina DNA Prep kit.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Step-by-step instructions for performing a specific aspect of a bioinformatics workflow, with defined inputs, parameters, expected outputs, and traceable records.</p><div class="gl-example"><span class="gl-label">Example</span><p>“EX-BIO-SOP-002 sets out the procedure for running the Exemplar sequencing pipeline, reviewing results QC and authorising runs for the clinical scientists.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-warning sd-text-white" href="http://semanticscience.org/resource/SIO_000999" title="A procedure is a process that attempts to achieve one or more objectives by following an established set of actions">SIO:000999</a> <a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C79751" title="Any stepwise set of actions">NCIT:C79751</a></div><button type="button" class="gl-copy" data-target="procedure" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (process)=
 
-::::{dropdown} Process
-
-Series of interrelated or interacting activities that transform inputs into outputs.
-
-**Example usage:**  
-*“The DNA extraction and library preparation process converts tissue or blood samples into purified, sequencer-ready DNA libraries.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“The variant analysis process converts raw FASTQ reads into annotated VCF files through sequential steps including mapping, deduplication, variant calling, and variant interpretation.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C29862" title="A sequence of events which produces some outcome">NCIT:C29862</a> 
+<details class="gl-entry" id="process" data-id="process" data-search="process series of interrelated or interacting activities that transform inputs into outputs. the exemplar sequencing process turns a clinical sample into a clinical report in ten steps, from request and sample receipt to storage and archival. the exemplar sequencing analysis process turns fastq files into an analytical report through read qc, assembly, variant calling, annotation, lineage assignment and results qc."><summary><span class="gl-term">Process</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Series of interrelated or interacting activities that transform inputs into outputs.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Series of interrelated or interacting activities that transform inputs into outputs.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The Exemplar sequencing process turns a clinical sample into a clinical report in ten steps, from request and sample receipt to storage and archival.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The Exemplar sequencing analysis process turns FASTQ files into an analytical report through read QC, assembly, variant calling, annotation, lineage assignment and results QC.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C29862" title="A sequence of events which produces some outcome">NCIT:C29862</a></div><button type="button" class="gl-copy" data-target="process" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
 
-::::
+```{raw} html
+</section>
+```
+
+```{raw} html
+<section class="gl-group" data-letter="Q"><h2 class="gl-letter" id="gl-letter-Q">Q</h2>
+```
 
 (quality)=
 
-::::{dropdown} Quality
-
-Degree to which a set of inherent characteristics of an object fulfills requirements. It reflects fitness for intended use under a Quality Management System (QMS).
-
-**Example usage:**  
-*“The quality of the RNA extraction was assessed by measuring yield, purity, and integrity against predefined acceptance criteria.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Degree to which a computational analysis or dataset meets defined criteria for accuracy, reliability, and reproducibility under a QMS.
-
-**Example usage:**  
-*“The quality of the sequencing analysis was evaluated by comparing read depth, base quality scores, duplication rates, and alignment metrics to predefined acceptance thresholds.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C25283" title="An essential and distinguishing attribute of something or someone; a degree or grade of excellence or worth">NCIT:C25283</a> 
+<details class="gl-entry" id="quality" data-id="quality" data-search="quality degree to which a set of inherent characteristics of an object fulfills requirements. it reflects fitness for intended use under a quality management system (qms). the quality of exemplar sequencing libraries was judged against the expected yield and fragment size before they were pooled for sequencing. degree to which a computational analysis or dataset meets defined criteria for accuracy, reliability, and reproducibility under a qms. the quality of each exemplar sequencing sample&#x27;s results was judged against the results qc thresholds for coverage, depth and reads assigned to the pathogen. mistaken as “performance” (runtime, accuracy)"><summary><span class="gl-term">Quality</span><span class="gl-badges"></span><span class="gl-summary">Degree to which a set of inherent characteristics of an object fulfills requirements.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Degree to which a set of inherent characteristics of an object fulfills requirements. It reflects fitness for intended use under a Quality Management System (QMS).</p><div class="gl-example"><span class="gl-label">Example</span><p>“The quality of Exemplar sequencing libraries was judged against the expected yield and fragment size before they were pooled for sequencing.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Degree to which a computational analysis or dataset meets defined criteria for accuracy, reliability, and reproducibility under a QMS.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The quality of each Exemplar sequencing sample&#x27;s results was judged against the results QC thresholds for coverage, depth and reads assigned to the pathogen.”</p></div></div></div><div class="gl-confusion"><span class="gl-label">Common confusion</span><p>Mistaken as “performance” (runtime, accuracy)</p></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C25283" title="An essential and distinguishing attribute of something or someone; a degree or grade of excellence or worth">NCIT:C25283</a></div><button type="button" class="gl-copy" data-target="quality" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (quality_control)=
 
-::::{dropdown} Quality control
-
-Operational techniques and activities used to fulfil quality requirements, ensuring results are consistent, valid, and reliable. Includes checks on reagents, instruments, calibration, and control samples, performed according to documented procedures and predefined thresholds.
-
-**Example usage:**  
-*“QC of RNA extraction included monitoring reagent performance, running positive and negative controls, and checking instrument calibration.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Operational checks applied to sequencing or analysis data to ensure accuracy and reliability, anchored to predefined, measurable criteria rather than informal filtering. May include adapter trimming, base-quality filtering, duplicate removal, and assessment of mapping rates.
-
-**Example usage:**  
-*“QC of RNA-seq reads included trimming adapters, filtering low-quality bases, removing duplicates, and evaluating mapping rates to confirm data suitability for downstream analysis.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-primary sd-text-white" href="http://id.nlm.nih.gov/mesh/D011786" title="A system for verifying and maintaining a desired level of quality in a product or process by careful planning, use of proper equipment, continued inspection, and corrective action as required">mesh:D011786</a> <a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C15311" title="Set of measurements and inspections taken to verify that performance of equipment and procedures remains within specified limits">NCIT:C15311</a> 
+<details class="gl-entry" id="quality_control" data-id="quality_control" data-search="quality control operational techniques and activities used to fulfil quality requirements, ensuring results are consistent, valid, and reliable. includes checks on reagents, instruments, calibration, and control samples, performed according to documented procedures and predefined thresholds. quality control in exemplar sequencing library preparation included a positive control, a no-template control and a check of each library&#x27;s concentration. operational checks applied to sequencing or analysis data to ensure accuracy and reliability, anchored to predefined, measurable criteria rather than informal filtering. may include adapter trimming, base-quality filtering, duplicate removal, and assessment of mapping rates. results qc in the exemplar sequencing pipeline checks each sample&#x27;s genome coverage, mean depth, depth at resistance positions and the proportion of reads assigned to the pathogen. in labs, qc is often tied to documented procedures and thresholds.
+in bioinformatics, “qc” is sometimes used informally for any filtering; needs anchoring to iso meaning (predefined, measurable checks)."><summary><span class="gl-term">Quality control</span><span class="gl-badges"></span><span class="gl-summary">Operational techniques and activities used to fulfil quality requirements, ensuring results are consistent, valid, and reliable.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Operational techniques and activities used to fulfil quality requirements, ensuring results are consistent, valid, and reliable. Includes checks on reagents, instruments, calibration, and control samples, performed according to documented procedures and predefined thresholds.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Quality control in Exemplar sequencing library preparation included a positive control, a no-template control and a check of each library&#x27;s concentration.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Operational checks applied to sequencing or analysis data to ensure accuracy and reliability, anchored to predefined, measurable criteria rather than informal filtering. May include adapter trimming, base-quality filtering, duplicate removal, and assessment of mapping rates.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Results QC in the Exemplar sequencing pipeline checks each sample&#x27;s genome coverage, mean depth, depth at resistance positions and the proportion of reads assigned to the pathogen.”</p></div></div></div><div class="gl-confusion"><span class="gl-label">Common confusion</span><p>In labs, QC is often tied to documented procedures and thresholds.<br>In bioinformatics, “QC” is sometimes used informally for any filtering; needs anchoring to ISO meaning (predefined, measurable checks).</p></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-primary sd-text-white" href="http://id.nlm.nih.gov/mesh/D011786" title="A system for verifying and maintaining a desired level of quality in a product or process by careful planning, use of proper equipment, continued inspection, and corrective action as required">mesh:D011786</a> <a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C15311" title="Set of measurements and inspections taken to verify that performance of equipment and procedures remains within specified limits">NCIT:C15311</a></div><button type="button" class="gl-copy" data-target="quality_control" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (quality_indicators)=
 
-::::{dropdown} Quality indicators
-
-Quantitative measures used to monitor and evaluate how well a process meets predefined quality objectives. Indicators should be measurable, predefined, and regularly reviewed to support continuous improvement.
-
-**Example usage:**  
-*“Quality indicators in the laboratory included turnaround times, error rates, and frequency of repeat testing.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“In bioinformatics, quality indicators may include read mapping rates, error rates in variant calls, reproducibility scores, and user satisfaction with reports. These indicators should be predefined, measurable, and regularly reviewed to ensure pipeline performance and reliability.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="quality_indicators" data-id="quality_indicators" data-search="quality indicators quantitative measures used to monitor and evaluate how well a process meets predefined quality objectives. indicators should be measurable, predefined, and regularly reviewed to support continuous improvement. quality indicators for exemplar sequencing included the proportion of samples rejected at receipt and the turnaround time from receipt to authorisation. quality indicators for exemplar sequencing bioinformatics included the proportion of runs needing relaunch and the proportion of samples failing results qc."><summary><span class="gl-term">Quality indicators</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Quantitative measures used to monitor and evaluate how well a process meets predefined quality objectives.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Quantitative measures used to monitor and evaluate how well a process meets predefined quality objectives. Indicators should be measurable, predefined, and regularly reviewed to support continuous improvement.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Quality indicators for Exemplar sequencing included the proportion of samples rejected at receipt and the turnaround time from receipt to authorisation.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Quality indicators for Exemplar sequencing bioinformatics included the proportion of runs needing relaunch and the proportion of samples failing results QC.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="quality_indicators" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (quality_management_system_qms)=
 
-::::{dropdown} Quality Management System (QMS)
+```{raw} html
+<details class="gl-entry" id="quality_management_system_qms" data-id="quality_management_system_qms" data-search="quality management system (qms) a structured set of policies, processes, procedures, and responsibilities used by an organization to ensure quality objectives are achieved, risks are managed, and compliance with applicable standards is maintained (iso 9000/iso 15189). the laboratory&#x27;s qms covered every exemplar sequencing procedure, from sample receipt (ex-pre-sop-001) to the management of nonconforming work (qms-sop-004)."><summary><span class="gl-term">Quality Management System (QMS)</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">A structured set of policies, processes, procedures, and responsibilities used by an organization to ensure quality objectives are achieved, risks…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A structured set of policies, processes, procedures, and responsibilities used by an organization to ensure quality objectives are achieved, risks are managed, and compliance with applicable standards is maintained (ISO 9000/ISO 15189).</p><div class="gl-example"><span class="gl-label">Example</span><p>“The laboratory&#x27;s QMS covered every Exemplar sequencing procedure, from sample receipt (EX-PRE-SOP-001) to the management of nonconforming work (QMS-SOP-004).”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="quality_management_system_qms" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-A structured set of policies, processes, procedures, and responsibilities used by an organization to ensure quality objectives are achieved, risks are managed, and compliance with applicable standards is maintained (ISO 9000/ISO 15189).
+```{raw} html
+</section>
+```
 
-**Example usage:**  
-*“The laboratory implemented a QMS encompassing SOPs, document control, internal audits, equipment calibration, and staff training to ensure reliable and reproducible molecular test results.”*
+```{raw} html
+<section class="gl-group" data-letter="R"><h2 class="gl-letter" id="gl-letter-R">R</h2>
+```
 
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
+(reagent_lot)=
 
-As above
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="reagent_lot" data-id="reagent_lot" data-search="reagent lot a quantity of reagent manufactured in a single batch, identified by the manufacturer&#x27;s lot (batch) number. recording lot numbers allows results to be traced to the materials used, and new lots are often checked before they are put into use. each illumina dna prep reagent lot was recorded on the exemplar sequencing worksheet and linked to the run id, so any run could be traced to the reagents used. the nearest equivalent is the exact software and execution environment used for a run: the pipeline release, container images, dependency versions and reference databases. a software version stays the same across many runs, so is closer to an instrument platform; the execution environment recorded for each run, for example by a workflow manager such as nextflow, is the closer match to a lot, because it allows a result to be traced to exactly what produced it. each exemplar sequencing run record captured the pipeline release, container versions and reference resource versions, so every result could be traced to the environment that produced it. partial analogy: a software version changes less often than a reagent lot. contributed during the adviso october 2026 pilot site workshop."><summary><span class="gl-term">Reagent lot</span><span class="gl-badges"><span class="gl-badge gl-badge-ws">Pilot Site Workshop</span></span><span class="gl-summary">A quantity of reagent manufactured in a single batch, identified by the manufacturer&#x27;s lot (batch) number.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A quantity of reagent manufactured in a single batch, identified by the manufacturer&#x27;s lot (batch) number. Recording lot numbers allows results to be traced to the materials used, and new lots are often checked before they are put into use.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Each Illumina DNA Prep reagent lot was recorded on the Exemplar sequencing worksheet and linked to the Run ID, so any run could be traced to the reagents used.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>The nearest equivalent is the exact software and execution environment used for a run: the pipeline release, container images, dependency versions and reference databases. A software version stays the same across many runs, so is closer to an instrument platform; the execution environment recorded for each run, for example by a workflow manager such as Nextflow, is the closer match to a lot, because it allows a result to be traced to exactly what produced it.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Each Exemplar sequencing run record captured the pipeline release, container versions and reference resource versions, so every result could be traced to the environment that produced it.”</p></div></div></div><div class="gl-confusion"><span class="gl-label">Common confusion</span><p>Partial analogy: a software version changes less often than a reagent lot.</p></div><p class="gl-source">Contributed during the advISO October 2026 Pilot Site Workshop.</p><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="reagent_lot" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (reference)=
 
-::::{dropdown} Reference
-
-A source that provides evidence or context for a decision, requirement, or comparison. In ISO, often refers to authoritative standards or datasets.
-
-**Example usage:**  
-*“Wet-lab references include international standards, reference ranges, or cited procedures used to interpret test results.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, reference materials include reference genomes, databases, or curated datasets used as benchmarks.
-
-**Example usage:**  
-*“Variant calls were compared against HIV references and HIV variant databases to detect known resistance mutations and validate accuracy.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="reference" data-id="reference" data-search="reference a source that provides evidence or context for a decision, requirement, or comparison. in iso, often refers to authoritative standards or datasets. the illumina dna prep reference guide is listed as an external reference in ex-lab-sop-003. in bioinformatics, reference materials include reference genomes, databases, or curated datasets used as benchmarks. exemplar sequencing reads are assembled against the exref-2 reference genome, whose version is recorded in the resource version log."><summary><span class="gl-term">Reference</span><span class="gl-badges"></span><span class="gl-summary">A source that provides evidence or context for a decision, requirement, or comparison.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A source that provides evidence or context for a decision, requirement, or comparison. In ISO, often refers to authoritative standards or datasets.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The Illumina DNA Prep Reference Guide is listed as an external reference in EX-LAB-SOP-003.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, reference materials include reference genomes, databases, or curated datasets used as benchmarks.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Exemplar sequencing reads are assembled against the EXREF-2 reference genome, whose version is recorded in the resource version log.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="reference" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (reference_material)=
 
-::::{dropdown} Reference material
-
-Material that is sufficiently homogeneous and stable with respect to specified properties, established to be fit for its intended use in measurement. Certified Reference Materials (CRMs) have documented property values with stated uncertainty. Controls run within an experiment are not reference materials; only external standards with traceable properties qualify.
-
-**Example usage:**  
-*“A certified reference DNA sample was used to verify assay accuracy across multiple qPCR runs.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Material or datasets used to validate and verify bioinformatics pipelines, providing a known baseline for comparison. This includes gold-standard datasets (e.g., NA12878 genome from GIAB), well-characterized cell lines, or spike-in controls.
-
-**Example usage:**  
-*“The sequencing pipeline was verified using a Genome in a Bottle GIAB reference genome to confirm variant calling accuracy.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-secondary sd-text-white" href="http://purl.obolibrary.org/obo/CHMO_0002913" title="A substance or mixture of substances, the composition of which is known within specified limits, and one or more of the properties of which is sufficiently well established to be used for the calibration of an apparatus, the assessment of a measuring method or for assigning values to materials">CHMO:0002913</a> 
-```
+<details class="gl-entry" id="reference_material" data-id="reference_material" data-search="reference material material that is sufficiently homogeneous and stable with respect to specified properties, established to be fit for its intended use in measurement. certified reference materials (crms) have documented property values with stated uncertainty. controls run within an experiment are not reference materials; only external standards with traceable properties qualify. a characterised pathogen exemplar reference strain was used as the positive control in every exemplar sequencing library preparation run. material or datasets used to validate and verify bioinformatics pipelines, providing a known baseline for comparison. this includes gold-standard datasets (e.g., na12878 genome from giab), well-characterized cell lines, or spike-in controls. the exemplar sequencing pipeline was verified using sequence data from characterised reference strains with known lineages and resistance markers. mistaken for control sample — but controls may be in-run checks, while reference materials are external standards with traceable properties.
 
-::::
+not all “public datasets” qualify; only those with known stability, provenance, and uncertainty estimates."><summary><span class="gl-term">Reference material</span><span class="gl-badges"></span><span class="gl-summary">Material that is sufficiently homogeneous and stable with respect to specified properties, established to be fit for its intended use in measurement.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Material that is sufficiently homogeneous and stable with respect to specified properties, established to be fit for its intended use in measurement. Certified Reference Materials (CRMs) have documented property values with stated uncertainty. Controls run within an experiment are not reference materials; only external standards with traceable properties qualify.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A characterised Pathogen Exemplar reference strain was used as the positive control in every Exemplar sequencing library preparation run.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Material or datasets used to validate and verify bioinformatics pipelines, providing a known baseline for comparison. This includes gold-standard datasets (e.g., NA12878 genome from GIAB), well-characterized cell lines, or spike-in controls.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The Exemplar sequencing pipeline was verified using sequence data from characterised reference strains with known lineages and resistance markers.”</p></div></div></div><div class="gl-confusion"><span class="gl-label">Common confusion</span><p>Mistaken for control sample — but controls may be in-run checks, while reference materials are external standards with traceable properties.</p><p>Not all “public datasets” qualify; only those with known stability, provenance, and uncertainty estimates.</p></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-secondary sd-text-white" href="http://purl.obolibrary.org/obo/CHMO_0002913" title="A substance or mixture of substances, the composition of which is known within specified limits, and one or more of the properties of which is sufficiently well established to be used for the calibration of an apparatus, the assessment of a measuring method or for assigning values to materials">CHMO:0002913</a></div><button type="button" class="gl-copy" data-target="reference_material" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (reporting)=
 
-::::{dropdown} Reporting
-
-Formal communication of laboratory test results in a controlled and traceable format, ensuring clarity, accuracy, and compliance with the Quality Management System (QMS).
-
-**Example usage:**  
-*“Reporting included generating a PDF report for clinicians summarizing HIV viral load, QC metrics, and validated assay results for resistance testing, enabling informed treatment decisions.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Controlled communication of analysis results in a reproducible and traceable format. Includes QC summaries, variant calls, predicted phenotypes, and structured outputs for stakeholders. May involve submission of variants to international databases. Ensures results are interpretable, accurate, and auditable within the QMS.
-
-**Example usage:**  
-*“Reporting of HIV sequencing data included resistance variants and predicted susceptibility to antiretroviral therapies, delivered as structured outputs (e.g., JSON for databases, PDF for clinicians), and included submission of variants to international databases such as HIVdb (Stanford HIV Drug Resistance Database).”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="reporting" data-id="reporting" data-search="reporting formal communication of laboratory test results in a controlled and traceable format, ensuring clarity, accuracy, and compliance with the quality management system (qms). authorised exemplar sequencing reports were released electronically from lims to the requesting clinician. controlled communication of analysis results in a reproducible and traceable format. includes qc summaries, variant calls, predicted phenotypes, and structured outputs for stakeholders. may involve submission of variants to international databases. ensures results are interpretable, accurate, and auditable within the qms. the exemplar sequencing pipeline produces an analytical report for the clinical scientists, which is released only when the duty bioinformatician authorises the run in the qc release database."><summary><span class="gl-term">Reporting</span><span class="gl-badges"></span><span class="gl-summary">Formal communication of laboratory test results in a controlled and traceable format, ensuring clarity, accuracy, and compliance with the Quality…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Formal communication of laboratory test results in a controlled and traceable format, ensuring clarity, accuracy, and compliance with the Quality Management System (QMS).</p><div class="gl-example"><span class="gl-label">Example</span><p>“Authorised Exemplar sequencing reports were released electronically from LIMS to the requesting clinician.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Controlled communication of analysis results in a reproducible and traceable format. Includes QC summaries, variant calls, predicted phenotypes, and structured outputs for stakeholders. May involve submission of variants to international databases. Ensures results are interpretable, accurate, and auditable within the QMS.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The Exemplar sequencing pipeline produces an analytical report for the clinical scientists, which is released only when the duty bioinformatician authorises the run in the QC release database.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="reporting" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (requirement_for_reports)=
 
-::::{dropdown} Requirement for reports
-
-ISO requires that reports include minimum information to ensure traceability and interpretability, such as sample/patient identification, methods, results, interpretations, and signatures.
-
-**Example usage:**  
-*“The requirement for reports mandated inclusion of sample identification, assay method, QC control results, measured viral load, and signature of the clinical scientist, ensuring results were traceable, verified, and suitable for clinical decision-making.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-ISO requires that computational analysis reports include minimum information such as software version, reference genome, pipeline parameters, QC metrics, and results interpretations to ensure reproducibility and compliance with the QMS.
-
-**Example usage:**  
-*“The requirement for reports mandated inclusion of software version and reference genome used, along with QC metrics, in the sequencing report.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="requirement_for_reports" data-id="requirement_for_reports" data-search="requirement for reports iso requires that reports include minimum information to ensure traceability and interpretability, such as sample/patient identification, methods, results, interpretations, and signatures. every exemplar sequencing report had to include the patient identifiers, laboratory number, sample type, date of collection, results and the name of the authorised signatory. iso requires that computational analysis reports include minimum information such as software version, reference genome, pipeline parameters, qc metrics, and results interpretations to ensure reproducibility and compliance with the qms. each exemplar sequencing analytical report had to state the pipeline release, resistance mutation catalogue version and lineage scheme version used."><summary><span class="gl-term">Requirement for reports</span><span class="gl-badges"></span><span class="gl-summary">ISO requires that reports include minimum information to ensure traceability and interpretability, such as sample/patient identification, methods…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>ISO requires that reports include minimum information to ensure traceability and interpretability, such as sample/patient identification, methods, results, interpretations, and signatures.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Every Exemplar sequencing report had to include the patient identifiers, laboratory number, sample type, date of collection, results and the name of the Authorised Signatory.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>ISO requires that computational analysis reports include minimum information such as software version, reference genome, pipeline parameters, QC metrics, and results interpretations to ensure reproducibility and compliance with the QMS.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Each Exemplar sequencing analytical report had to state the pipeline release, resistance mutation catalogue version and lineage scheme version used.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="requirement_for_reports" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (result_validity)=
 
-::::{dropdown} Result validity
-
-Extent to which a result can be considered sound, accurate, and supported by evidence. In ISO, validity is linked to adherence to validated methods, QC, and traceability.
-
-**Example usage:**  
-*“Result validity was ensured by verifying assay outputs against a certified reference material and confirming QC metrics were within acceptable ranges.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“Result validity is demonstrated when all computational analyses produce consistent, accurate, and reproducible outputs, using validated pipelines, appropriate reference data, and quality-controlled input, so that the results can be confidently used for clinical or public health decisions.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="result_validity" data-id="result_validity" data-search="result validity extent to which a result can be considered sound, accurate, and supported by evidence. in iso, validity is linked to adherence to validated methods, qc, and traceability. the validity of results on an exemplar sequencing run depended on its positive control giving the expected result and its no-template control giving none. an exemplar sequencing result was valid for release only if the sample passed results qc, both run controls passed, and the analysis used the current production release and reference resources."><summary><span class="gl-term">Result validity</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Extent to which a result can be considered sound, accurate, and supported by evidence.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Extent to which a result can be considered sound, accurate, and supported by evidence. In ISO, validity is linked to adherence to validated methods, QC, and traceability.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The validity of results on an Exemplar sequencing run depended on its positive control giving the expected result and its no-template control giving none.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“An Exemplar sequencing result was valid for release only if the sample passed results QC, both run controls passed, and the analysis used the current production release and reference resources.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="result_validity" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (review)=
 
-::::{dropdown} Review
-
-Systematic examination of activities, results, or documents against requirements. In ISO, a review means a documented, traceable sign-off that ensures accuracy, completeness, and compliance.
-
-**Example usage:**  
-*“All sequencing reports underwent independent review, with a second clinical scientist performing a counter-sign check to confirm the analysis before release.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, review applies to SOPs, pipeline code, and analysis reports, including code reviews and validation of outputs. Traceability is maintained via review logs, approvals, and audit trails to demonstrate compliance with validated standards and reproducibility.
-
-**Example usage:**  
-*“The updated influenza pipeline underwent code review by a second bioinformatician before deploying the updated pipeline.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="review" data-id="review" data-search="review systematic examination of activities, results, or documents against requirements. in iso, a review means a documented, traceable sign-off that ensures accuracy, completeness, and compliance. each exemplar sequencing report was reviewed by an authorised signatory, who checked the patient identity, analytical basis and interpretation before authorising it. in bioinformatics, review applies to sops, pipeline code, and analysis reports, including code reviews and validation of outputs. traceability is maintained via review logs, approvals, and audit trails to demonstrate compliance with validated standards and reproducibility. every change to the exemplar sequencing pipeline was reviewed by a second bioinformatician through a merge request under bio-sop-004 before it was merged."><summary><span class="gl-term">Review</span><span class="gl-badges"></span><span class="gl-summary">Systematic examination of activities, results, or documents against requirements.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Systematic examination of activities, results, or documents against requirements. In ISO, a review means a documented, traceable sign-off that ensures accuracy, completeness, and compliance.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Each Exemplar sequencing report was reviewed by an Authorised Signatory, who checked the patient identity, analytical basis and interpretation before authorising it.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, review applies to SOPs, pipeline code, and analysis reports, including code reviews and validation of outputs. Traceability is maintained via review logs, approvals, and audit trails to demonstrate compliance with validated standards and reproducibility.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Every change to the Exemplar sequencing pipeline was reviewed by a second bioinformatician through a merge request under BIO-SOP-004 before it was merged.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="review" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (risk_analysis)=
 
-::::{dropdown} Risk analysis
-
-Systematic use of information to identify sources of risk and estimate their likelihood and impact (ISO 14971, ISO 31000).
-
-**Example usage:**  
-*“Risk analysis identified hazards in sample handling, including potential contamination during extraction, mislabeling of samples, degradation during transport, and improper storage conditions, allowing the laboratory to implement mitigation measures.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Risk analysis assesses risks in computational workflows, including pipeline failures, data loss, unauthorized access, misinterpretation of results, and algorithmic biases. It guides the implementation of risk controls and informs decision-making.
-
-**Example usage:**  
-*“Risk analysis identified the possibility of pipeline failure or data loss due to insufficient storage redundancy, leading to backup systems and version-controlled pipelines.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-primary sd-text-white" href="https://meshb.nlm.nih.gov/record/ui?ui=D018570" title="The qualitative or quantitative estimation of the likelihood of adverse effects that may result from exposure to specified health hazards or from the absence of beneficial influences">mesh:D018570</a> 
+<details class="gl-entry" id="risk_analysis" data-id="risk_analysis" data-search="risk analysis systematic use of information to identify sources of risk and estimate their likelihood and impact (iso 14971, iso 31000). a risk analysis of exemplar sequencing sample reception identified sample mislabelling and delays in transport as the highest risks. risk analysis assesses risks in computational workflows, including pipeline failures, data loss, unauthorized access, misinterpretation of results, and algorithmic biases. it guides the implementation of risk controls and informs decision-making. a risk analysis of the exemplar sequencing pipeline identified using an out-of-date resistance mutation catalogue as a high risk, leading to an automated check of resource versions."><summary><span class="gl-term">Risk analysis</span><span class="gl-badges"></span><span class="gl-summary">Systematic use of information to identify sources of risk and estimate their likelihood and impact (ISO 14971, ISO 31000).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Systematic use of information to identify sources of risk and estimate their likelihood and impact (ISO 14971, ISO 31000).</p><div class="gl-example"><span class="gl-label">Example</span><p>“A risk analysis of Exemplar sequencing sample reception identified sample mislabelling and delays in transport as the highest risks.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Risk analysis assesses risks in computational workflows, including pipeline failures, data loss, unauthorized access, misinterpretation of results, and algorithmic biases. It guides the implementation of risk controls and informs decision-making.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A risk analysis of the Exemplar sequencing pipeline identified using an out-of-date resistance mutation catalogue as a high risk, leading to an automated check of resource versions.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-primary sd-text-white" href="https://meshb.nlm.nih.gov/record/ui?ui=D018570" title="The qualitative or quantitative estimation of the likelihood of adverse effects that may result from exposure to specified health hazards or from the absence of beneficial influences">mesh:D018570</a></div><button type="button" class="gl-copy" data-target="risk_analysis" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (risk_management)=
 
-::::{dropdown} Risk management
-
-Risk management involves identifying, evaluating, and mitigating hazards in laboratory processes, including sample handling errors, contamination, instrument failure, and assay deviations. Controls may include standardized SOPs, staff training, QC procedures, and maintenance schedules.
-
-**Example usage:**  
-*“Risk management in the laboratory included second-person checks to reduce the risk of sample mix-ups during lab procedures.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Risk management covers pipeline errors, software bugs, incorrect reference databases, misannotation, or reproducibility failures, and extends to data security and patient confidentiality when handling clinical data. Controls include version-controlled pipelines, automated QC checks, backups, and access restrictions.
-
-**Example usage:**  
-*“Risk management for the updated influenza pipeline included version-controlled code review and automated unit testing/continuous integration (CI) testing to reduce the risk of negative impact on results, such as producing erroneous or misleading outputs once deployed.”*
-
-:::
-
-::::
-
-(samplespecimen)=
-
-::::{dropdown} Sample/specimen
-
-One or more items taken from a population or individual and intended to provide information about that population or individual (ISO 15189 / ISO 17025). In wet labs, this is usually the patient specimen or aliquot under test, such as whole blood, tissue biopsy, swab, urine, stool, or other biological material.
-
-**Example usage:**  
-*“Each sample was assigned a unique identifier before sequencing to ensure traceability between the physical specimen and associated laboratory records.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, sample can also refer to a dataset derived from a single biological specimen, such as FASTQ files, BAM files, or cell counts. In multi-omics studies, one specimen may generate multiple data types (DNA, RNA, protein), and careful tracking is needed to maintain traceability.
-
-**Example usage:**  
-*“For HIV resistance analysis, each sample dataset—including FASTQ and BAM files derived from a patient’s blood specimen—was tracked with a unique identifier, ensuring traceability and reproducibility across the pipeline, even when multiple data types (DNA, RNA) were generated from the same specimen.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C19157" title="A part of a thing, or of several things, taken to demonstrate or to determine the character of the whole, e.g. a substance, or portion of material obtained for use in testing, examination, or study; particularly, a preparation of tissue or bodily fluid taken for examination or diagnosis">NCIT:C19157</a> <a class="sd-badge sd-bg-warning sd-text-white" href="http://semanticscience.org/resource/SIO_001050" title="A sample is a limited quantity of something (e.g. an individual or set of individuals from a population, or a portion of a substance) to be used for testing, analysis, inspection, investigation, demonstration, or trial use">SIO:001050</a> 
+<details class="gl-entry" id="risk_management" data-id="risk_management" data-search="risk management risk management involves identifying, evaluating, and mitigating hazards in laboratory processes, including sample handling errors, contamination, instrument failure, and assay deviations. controls may include standardized sops, staff training, qc procedures, and maintenance schedules. risk management for exemplar sequencing included a second-person check of the plate map to reduce the risk of samples being swapped during library preparation. risk management covers pipeline errors, software bugs, incorrect reference databases, misannotation, or reproducibility failures, and extends to data security and patient confidentiality when handling clinical data. controls include version-controlled pipelines, automated qc checks, backups, and access restrictions. risk management for the exemplar sequencing pipeline included code review, automated tests on every merge request and verification of every major or minor release before clinical use."><summary><span class="gl-term">Risk management</span><span class="gl-badges"></span><span class="gl-summary">Risk management involves identifying, evaluating, and mitigating hazards in laboratory processes, including sample handling errors, contamination…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Risk management involves identifying, evaluating, and mitigating hazards in laboratory processes, including sample handling errors, contamination, instrument failure, and assay deviations. Controls may include standardized SOPs, staff training, QC procedures, and maintenance schedules.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Risk management for Exemplar sequencing included a second-person check of the plate map to reduce the risk of samples being swapped during library preparation.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Risk management covers pipeline errors, software bugs, incorrect reference databases, misannotation, or reproducibility failures, and extends to data security and patient confidentiality when handling clinical data. Controls include version-controlled pipelines, automated QC checks, backups, and access restrictions.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Risk management for the Exemplar sequencing pipeline included code review, automated tests on every merge request and verification of every MAJOR or MINOR release before clinical use.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="risk_management" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
 
-::::
+```{raw} html
+</section>
+```
+
+```{raw} html
+<section class="gl-group" data-letter="S"><h2 class="gl-letter" id="gl-letter-S">S</h2>
+```
 
 (sample_quality)=
 
-::::{dropdown} Sample quality
-
-Degree to which a sample is suitable for intended testing, including integrity, stability, and absence of contamination.
-
-**Example usage:**  
-*“Sample quality was assessed by measuring RNA integrity numbers (RIN) and total concentration to confirm suitability for sequencing.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Sample quality reflects whether sequencing data derived from a specimen is reliable. Metrics include read length, duplication rate, adapter contamination, and overall sequence integrity, guiding decisions for downstream analysis and reporting.
-
-**Example usage:**  
-*“Sample quality was evaluated by examining read length, duplication rate, adapter contamination, and overall sequence integrity to ensure reliable input for variant calling.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-warning sd-text-white" href="http://semanticscience.org/resource/SIO_001411" title="sample quality is the quality of an object that is drawn from a larger population">SIO:001411</a> 
+<details class="gl-entry" id="sample_quality" data-id="sample_quality" data-search="sample quality degree to which a sample is suitable for intended testing, including integrity, stability, and absence of contamination. exemplar sequencing samples received more than 72 hours after collection were rejected with code r04, as their quality could no longer be relied on. sample quality reflects whether sequencing data derived from a specimen is reliable. metrics include read length, duplication rate, adapter contamination, and overall sequence integrity, guiding decisions for downstream analysis and reporting. sample quality in exemplar sequencing is judged from the sequence data, for example a sample with a high proportion of human reads fails results qc and is returned to the wet laboratory."><summary><span class="gl-term">Sample quality</span><span class="gl-badges"></span><span class="gl-summary">Degree to which a sample is suitable for intended testing, including integrity, stability, and absence of contamination.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Degree to which a sample is suitable for intended testing, including integrity, stability, and absence of contamination.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Exemplar sequencing samples received more than 72 hours after collection were rejected with code R04, as their quality could no longer be relied on.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Sample quality reflects whether sequencing data derived from a specimen is reliable. Metrics include read length, duplication rate, adapter contamination, and overall sequence integrity, guiding decisions for downstream analysis and reporting.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Sample quality in Exemplar sequencing is judged from the sequence data, for example a sample with a high proportion of human reads fails results QC and is returned to the wet laboratory.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-warning sd-text-white" href="http://semanticscience.org/resource/SIO_001411" title="sample quality is the quality of an object that is drawn from a larger population">SIO:001411</a></div><button type="button" class="gl-copy" data-target="sample_quality" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
 
-::::
+(samplespecimen)=
+
+```{raw} html
+<details class="gl-entry" id="samplespecimen" data-id="samplespecimen" data-search="sample/specimen one or more items taken from a population or individual and intended to provide information about that population or individual (iso 15189 / iso 17025). in wet labs, this is usually the patient specimen or aliquot under test, such as whole blood, tissue biopsy, swab, urine, stool, or other biological material. each exemplar sequencing sample was given a unique laboratory number in lims when it was registered at sample reception. in bioinformatics, sample can also refer to a dataset derived from a single biological specimen, such as fastq files, bam files, or cell counts. in multi-omics studies, one specimen may generate multiple data types (dna, rna, protein), and careful tracking is needed to maintain traceability. in the exemplar sequencing pipeline, each sample&#x27;s fastq files, consensus sequence and results are identified by its laboratory number and the run id. used interchangeably with specimen, aliquot, or dataset.
+
+in iso, specimen = physical material, sample = selected portion tested, dataset = derived digital data"><summary><span class="gl-term">Sample/specimen</span><span class="gl-badges"></span><span class="gl-summary">One or more items taken from a population or individual and intended to provide information about that population or individual (ISO 15189 / ISO…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>One or more items taken from a population or individual and intended to provide information about that population or individual (ISO 15189 / ISO 17025). In wet labs, this is usually the patient specimen or aliquot under test, such as whole blood, tissue biopsy, swab, urine, stool, or other biological material.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Each Exemplar sequencing sample was given a unique laboratory number in LIMS when it was registered at sample reception.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, sample can also refer to a dataset derived from a single biological specimen, such as FASTQ files, BAM files, or cell counts. In multi-omics studies, one specimen may generate multiple data types (DNA, RNA, protein), and careful tracking is needed to maintain traceability.</p><div class="gl-example"><span class="gl-label">Example</span><p>“In the Exemplar sequencing pipeline, each sample&#x27;s FASTQ files, consensus sequence and results are identified by its laboratory number and the Run ID.”</p></div></div></div><div class="gl-confusion"><span class="gl-label">Common confusion</span><p>Used interchangeably with specimen, aliquot, or dataset.</p><p>In ISO, specimen = physical material, sample = selected portion tested, dataset = derived digital data</p></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C19157" title="A part of a thing, or of several things, taken to demonstrate or to determine the character of the whole, e.g. a substance, or portion of material obtained for use in testing, examination, or study; particularly, a preparation of tissue or bodily fluid taken for examination or diagnosis">NCIT:C19157</a> <a class="sd-badge sd-bg-warning sd-text-white" href="http://semanticscience.org/resource/SIO_001050" title="A sample is a limited quantity of something (e.g. an individual or set of individuals from a population, or a portion of a substance) to be used for testing, analysis, inspection, investigation, demonstration, or trial use">SIO:001050</a></div><button type="button" class="gl-copy" data-target="samplespecimen" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (scope)=
 
-::::{dropdown} Scope
-
-Extent and boundaries of activities, analyses, or services covered by a document, SOP, or accreditation.
-
-**Example usage:**  
-*“The scope of this SOP covers DNA sequencing workflows using Illumina platforms only.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-As above
-
-**Example usage:**  
-*“The scope of this SOP covers analysis of Illumina DNA sequencing data, including quality control, alignment, and variant calling.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="scope" data-id="scope" data-search="scope extent and boundaries of activities, analyses, or services covered by a document, sop, or accreditation. the scope of ex-lab-sop-003 covers exemplar sequencing library preparation with the illumina dna prep kit only, and excludes nucleic acid extraction. the scope of ex-bio-sop-002 covers analysis of exemplar sequencing runs with the production release of the pipeline, and excludes interpretation and changes to the pipeline."><summary><span class="gl-term">Scope</span><span class="gl-badges"><span class="gl-badge gl-badge-same" title="The ISO definition applies to bioinformatics as written">Same meaning in bioinformatics</span></span><span class="gl-summary">Extent and boundaries of activities, analyses, or services covered by a document, SOP, or accreditation.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Extent and boundaries of activities, analyses, or services covered by a document, SOP, or accreditation.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The scope of EX-LAB-SOP-003 covers Exemplar sequencing library preparation with the Illumina DNA Prep kit only, and excludes nucleic acid extraction.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p class="gl-same">The laboratory definition applies to bioinformatics as written.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The scope of EX-BIO-SOP-002 covers analysis of Exemplar sequencing runs with the production release of the pipeline, and excludes interpretation and changes to the pipeline.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="scope" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (selection)=
 
-::::{dropdown} Selection
-
-Choosing appropriate methods, materials, or procedures to meet requirements.
-
-**Example usage:**  
-*“The laboratory documented the selection of an RNA extraction kit suitable for blood and tissue samples, with justification based on yield and purity requirements.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, selection means choosing reference genomes, algorithms, or parameters appropriate for the intended use. Often tied to justification of why a method was chosen.
-
-**Example usage:**  
-*“The selection of the GRCh38 reference genome was documented, including rationale for clinical suitability and compatibility with existing pipelines.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="selection" data-id="selection" data-search="selection choosing appropriate methods, materials, or procedures to meet requirements. illumina dna prep was selected for exemplar sequencing because it gave even coverage of the pathogen genome from low-input extracts. in bioinformatics, selection means choosing reference genomes, algorithms, or parameters appropriate for the intended use. often tied to justification of why a method was chosen. the exref-2 reference genome was selected for the exemplar sequencing pipeline because it was closely related to the circulating lineages, and the rationale was recorded in the validation report."><summary><span class="gl-term">Selection</span><span class="gl-badges"></span><span class="gl-summary">Choosing appropriate methods, materials, or procedures to meet requirements.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Choosing appropriate methods, materials, or procedures to meet requirements.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Illumina DNA Prep was selected for Exemplar sequencing because it gave even coverage of the pathogen genome from low-input extracts.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, selection means choosing reference genomes, algorithms, or parameters appropriate for the intended use. Often tied to justification of why a method was chosen.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The EXREF-2 reference genome was selected for the Exemplar sequencing pipeline because it was closely related to the circulating lineages, and the rationale was recorded in the validation report.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="selection" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (selectivity)=
 
-::::{dropdown} Selectivity
-
-Ability of a method to distinguish the analyte of interest from other components.
-
-**Example usage:**  
-*“The assay showed high selectivity by correctly distinguishing SARS-CoV-2 reads from background human RNA.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Ability of an analysis pipeline to detect the true signal in the presence of confounders, such as identifying a pathogen without false signals from host DNA.
-
-**Example usage:**  
-*“The bioinformatics pipeline demonstrated high selectivity by correctly identifying viral reads while excluding host and environmental sequences.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="selectivity" data-id="selectivity" data-search="selectivity ability of a method to distinguish the analyte of interest from other components. exemplar sequencing extraction was shown to be selective by recovering pathogen nucleic acid from samples with a high background of human cells. ability of an analysis pipeline to detect the true signal in the presence of confounders, such as identifying a pathogen without false signals from host dna. the exemplar sequencing pipeline showed high selectivity by assigning pathogen reads correctly while excluding human reads before assembly."><summary><span class="gl-term">Selectivity</span><span class="gl-badges"></span><span class="gl-summary">Ability of a method to distinguish the analyte of interest from other components.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Ability of a method to distinguish the analyte of interest from other components.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Exemplar sequencing extraction was shown to be selective by recovering pathogen nucleic acid from samples with a high background of human cells.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Ability of an analysis pipeline to detect the true signal in the presence of confounders, such as identifying a pathogen without false signals from host DNA.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The Exemplar sequencing pipeline showed high selectivity by assigning pathogen reads correctly while excluding human reads before assembly.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="selectivity" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (sensitivity)=
 
-::::{dropdown} Sensitivity
-
-Ability of a method to correctly identify positives (true positive rate).
-
-**Example usage:**  
-*“The qPCR assay achieved a sensitivity of 98% for detecting the target gene”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Ability of a pipeline or algorithm to correctly identify true positives, expressed as the proportion of true variants or targets detected.
-
-**Example usage:**  
-*“The sequencing pipeline achieved a sensitivity of 98% for SNP detection in the GIAB dataset.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-info sd-text-white" href="http://purl.obolibrary.org/obo/OBCS_0000058" title="A data item that measures the proportion of actual positives which are correctly identified as such">OBCS:0000058</a> 
+<details class="gl-entry" id="sensitivity" data-id="sensitivity" data-search="sensitivity ability of a method to correctly identify positives (true positive rate). during validation, exemplar sequencing detected all samples containing the pathogen above the stated limit of detection. ability of a pipeline or algorithm to correctly identify true positives, expressed as the proportion of true variants or targets detected. during validation, the exemplar sequencing pipeline detected 98% of known resistance variants present in at least 5% of reads."><summary><span class="gl-term">Sensitivity</span><span class="gl-badges"></span><span class="gl-summary">Ability of a method to correctly identify positives (true positive rate).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Ability of a method to correctly identify positives (true positive rate).</p><div class="gl-example"><span class="gl-label">Example</span><p>“During validation, Exemplar sequencing detected all samples containing the pathogen above the stated limit of detection.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Ability of a pipeline or algorithm to correctly identify true positives, expressed as the proportion of true variants or targets detected.</p><div class="gl-example"><span class="gl-label">Example</span><p>“During validation, the Exemplar sequencing pipeline detected 98% of known resistance variants present in at least 5% of reads.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-info sd-text-white" href="http://purl.obolibrary.org/obo/OBCS_0000058" title="A data item that measures the proportion of actual positives which are correctly identified as such">OBCS:0000058</a></div><button type="button" class="gl-copy" data-target="sensitivity" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (si_units)=
 
-::::{dropdown} SI units
-
-International System of Units — globally agreed reference units for measurement (ISO/IEC 80000).
-
-**Example usage:**  
-*“RNA concentration was measured as 50 ng/µL”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-SI units are used when linking digital results back to physical measurements, e.g., read depth reported as coverage per base pair, genome size in base pairs (bp), RNA yield in ng, or runtimes in seconds. Using SI units ensures interoperability and standardization across laboratories and pipelines.
-
-**Example usage:**  
-*“Sequencing read depth was reported as coverage per base pair.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-primary sd-text-white" href="http://id.nlm.nih.gov/mesh/D007394" title="A system of physical units in which the fundamental quantities are length, time, mass, electric current, temperature, luminous intensity, and amount of substance, and the corresponding units are the meter, second, kilogram, ampere, kelvin, candela, and mole.">mesh:D007394</a> 
+<details class="gl-entry" id="si_units" data-id="si_units" data-search="si units international system of units — globally agreed reference units for measurement (iso/iec 80000). exemplar sequencing library concentrations were recorded in ng/µl and library fragment sizes in base pairs. si units are used when linking digital results back to physical measurements, e.g., read depth reported as coverage per base pair, genome size in base pairs (bp), rna yield in ng, or runtimes in seconds. using si units ensures interoperability and standardization across laboratories and pipelines. depth in the exemplar sequencing pipeline is reported as the number of reads covering each base of the genome, written for example as 1,000×."><summary><span class="gl-term">SI units</span><span class="gl-badges"></span><span class="gl-summary">International System of Units — globally agreed reference units for measurement (ISO/IEC 80000).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>International System of Units — globally agreed reference units for measurement (ISO/IEC 80000).</p><div class="gl-example"><span class="gl-label">Example</span><p>“Exemplar sequencing library concentrations were recorded in ng/µL and library fragment sizes in base pairs.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>SI units are used when linking digital results back to physical measurements, e.g., read depth reported as coverage per base pair, genome size in base pairs (bp), RNA yield in ng, or runtimes in seconds. Using SI units ensures interoperability and standardization across laboratories and pipelines.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Depth in the Exemplar sequencing pipeline is reported as the number of reads covering each base of the genome, written for example as 1,000×.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-primary sd-text-white" href="http://id.nlm.nih.gov/mesh/D007394" title="A system of physical units in which the fundamental quantities are length, time, mass, electric current, temperature, luminous intensity, and amount of substance, and the corresponding units are the meter, second, kilogram, ampere, kelvin, candela, and mole.">mesh:D007394</a></div><button type="button" class="gl-copy" data-target="si_units" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (specificity)=
 
-::::{dropdown} Specificity
-
-Ability of a method to correctly identify negative results (true negative rate).
-
-**Example usage:**  
-*“The qPCR assay demonstrated 99% specificity, showing minimal cross-reactivity with non-target sequences.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Ability of a pipeline or algorithm to avoid false positives, correctly identifying true negatives. Applied in variant calling, classification, and pathogen screening.
-
-**Example usage:**  
-*“The sequencing pipeline demonstrated 99% specificity for SNP detection in the GIAB dataset.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C41395" title="The probability that a test will produce a true negative result when used on non-effected subjects as compared to a reference or "gold standard". The specificity of a test can be determined by calculating: number of true negative results divided by the sum of true negative results plus number of false positive results">NCIT:C41395</a> <a class="sd-badge sd-bg-info sd-text-white" href="http://purl.obolibrary.org/obo/OBCS_0000059" title="A data item that refers to the proportion of negatives in a binary classification test which are correctly identified">OBCS:0000059</a> 
+<details class="gl-entry" id="specificity" data-id="specificity" data-search="specificity ability of a method to correctly identify negative results (true negative rate). during validation, exemplar sequencing gave no false positives in samples that did not contain the pathogen. ability of a pipeline or algorithm to avoid false positives, correctly identifying true negatives. applied in variant calling, classification, and pathogen screening. during validation, the exemplar sequencing pipeline called no resistance variants in samples known to be fully susceptible, showing high specificity."><summary><span class="gl-term">Specificity</span><span class="gl-badges"></span><span class="gl-summary">Ability of a method to correctly identify negative results (true negative rate).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Ability of a method to correctly identify negative results (true negative rate).</p><div class="gl-example"><span class="gl-label">Example</span><p>“During validation, Exemplar sequencing gave no false positives in samples that did not contain the pathogen.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Ability of a pipeline or algorithm to avoid false positives, correctly identifying true negatives. Applied in variant calling, classification, and pathogen screening.</p><div class="gl-example"><span class="gl-label">Example</span><p>“During validation, the Exemplar sequencing pipeline called no resistance variants in samples known to be fully susceptible, showing high specificity.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C41395" title="The probability that a test will produce a true negative result when used on non-effected subjects as compared to a reference or &quot;gold standard&quot;. The specificity of a test can be determined by calculating: number of true negative results divided by the sum of true negative results plus number of false positive results">NCIT:C41395</a> <a class="sd-badge sd-bg-info sd-text-white" href="http://purl.obolibrary.org/obo/OBCS_0000059" title="A data item that refers to the proportion of negatives in a binary classification test which are correctly identified">OBCS:0000059</a></div><button type="button" class="gl-copy" data-target="specificity" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (standard_operating_procedure_sop)=
 
-::::{dropdown} Standard Operating Procedure (SOP)
-
-Controlled document describing the approved way to perform a specific activity (ISO 9000).
-
-**Example usage:**  
-*“The SOP for RNA extraction defines the protocol for isolating RNA from specific sample types, including reagents, incubation times, and yield assessment. The SOP was reviewed, approved, and version-controlled under document control.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, SOPs govern data handling, QC, analysis, reporting, and archiving. Falls under document control: must be versioned, reviewed, approved, and archived.
-
-**Example usage:**  
-*“The SOP for weekly system health checks defines procedures for monitoring software versions, disk usage, pipeline runtimes, and backup status. It is reviewed, approved, and version-controlled to ensure traceability and compliance with the QMS.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C48443" title="An established procedure to be followed in carrying out a given operation or in a given situation">NCIT:C48443</a> 
+<details class="gl-entry" id="standard_operating_procedure_sop" data-id="standard_operating_procedure_sop" data-search="standard operating procedure (sop) controlled document describing the approved way to perform a specific activity (iso 9000). ex-pre-sop-001 is the sop for receiving exemplar sequencing requests and samples, checking them against the acceptance criteria and registering them in lims. in bioinformatics, sops govern data handling, qc, analysis, reporting, and archiving. falls under document control: must be versioned, reviewed, approved, and archived. ex-bio-sop-002 is the sop for exemplar sequencing bioinformatics analysis, results qc and release, and is reviewed and authorised under document control like any other sop."><summary><span class="gl-term">Standard Operating Procedure (SOP)</span><span class="gl-badges"></span><span class="gl-summary">Controlled document describing the approved way to perform a specific activity (ISO 9000).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Controlled document describing the approved way to perform a specific activity (ISO 9000).</p><div class="gl-example"><span class="gl-label">Example</span><p>“EX-PRE-SOP-001 is the SOP for receiving Exemplar sequencing requests and samples, checking them against the acceptance criteria and registering them in LIMS.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, SOPs govern data handling, QC, analysis, reporting, and archiving. Falls under document control: must be versioned, reviewed, approved, and archived.</p><div class="gl-example"><span class="gl-label">Example</span><p>“EX-BIO-SOP-002 is the SOP for Exemplar sequencing bioinformatics analysis, results QC and release, and is reviewed and authorised under document control like any other SOP.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C48443" title="An established procedure to be followed in carrying out a given operation or in a given situation">NCIT:C48443</a></div><button type="button" class="gl-copy" data-target="standard_operating_procedure_sop" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (storage_space)=
 
-::::{dropdown} Storage space
-
-Resources for preserving samples, records, or data safely and accessibly.
-
-**Example usage:**  
-*“Freezer storage space and conditions were monitored regularly to ensure sufficient capacity and that samples were maintained under appropriate conditions.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, storage space refers to digital storage for raw sequencing data, intermediate files, and results. ISO requires documented monitoring, capacity planning, and protection against data loss, such as regular backups and controlled access.
-
-**Example usage:**  
-*“Storage space for sequencing data was monitored monthly to ensure compliance with retention and data integrity policies.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="storage_space" data-id="storage_space" data-search="storage space resources for preserving samples, records, or data safely and accessibly. refrigerator space for exemplar sequencing samples was monitored so that samples could be kept for the stored sample retention period before discard. in bioinformatics, storage space refers to digital storage for raw sequencing data, intermediate files, and results. iso requires documented monitoring, capacity planning, and protection against data loss, such as regular backups and controlled access. storage space for exemplar sequencing data was planned so that raw reads and reports could be kept in hot storage for 3 months, medium storage for up to 1 year and then the long-term archive."><summary><span class="gl-term">Storage space</span><span class="gl-badges"></span><span class="gl-summary">Resources for preserving samples, records, or data safely and accessibly.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Resources for preserving samples, records, or data safely and accessibly.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Refrigerator space for Exemplar sequencing samples was monitored so that samples could be kept for the stored sample retention period before discard.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, storage space refers to digital storage for raw sequencing data, intermediate files, and results. ISO requires documented monitoring, capacity planning, and protection against data loss, such as regular backups and controlled access.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Storage space for Exemplar sequencing data was planned so that raw reads and reports could be kept in hot storage for 3 months, medium storage for up to 1 year and then the long-term archive.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="storage_space" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (suitability)=
 
-::::{dropdown} Suitability
+```{raw} html
+<details class="gl-entry" id="suitability" data-id="suitability" data-search="suitability extent to which something is appropriate for its intended purpose. in iso, suitability is often assessed during validation or verification, and in wet labs refers to whether materials, reagents, or reference standards are appropriate for their intended use. the suitability of each exemplar sequencing sample was checked at receipt against the acceptance criteria in ex-pre-sop-001. suitability refers to whether a pipeline, dataset, or reference genome is appropriate for the intended computational analysis. the suitability of the resistance mutation catalogue was reviewed whenever a new version was released, before it was used in the exemplar sequencing pipeline."><summary><span class="gl-term">Suitability</span><span class="gl-badges"></span><span class="gl-summary">Extent to which something is appropriate for its intended purpose.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Extent to which something is appropriate for its intended purpose. In ISO, suitability is often assessed during validation or verification, and in wet labs refers to whether materials, reagents, or reference standards are appropriate for their intended use.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The suitability of each Exemplar sequencing sample was checked at receipt against the acceptance criteria in EX-PRE-SOP-001.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Suitability refers to whether a pipeline, dataset, or reference genome is appropriate for the intended computational analysis.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The suitability of the resistance mutation catalogue was reviewed whenever a new version was released, before it was used in the Exemplar sequencing pipeline.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="suitability" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-Extent to which something is appropriate for its intended purpose. In ISO, suitability is often assessed during validation or verification, and in wet labs refers to whether materials, reagents, or reference standards are appropriate for their intended use.
+```{raw} html
+</section>
+```
 
-**Example usage:**  
-*“The RNA extraction kit was evaluated for suitability with blood and tissue samples to ensure efficient recovery and integrity of RNA.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Suitability refers to whether a pipeline, dataset, or reference genome is appropriate for the intended computational analysis.
-
-**Example usage:**  
-*“Suitability was ensured by choosing the appropriate reference genome based on the virus of interest and selecting a reference that met a closeness threshold relative to the sample sequence to maximize accuracy of variant calling.”*
-
-:::
-
-::::
+```{raw} html
+<section class="gl-group" data-letter="T"><h2 class="gl-letter" id="gl-letter-T">T</h2>
+```
 
 (technical_knowledge)=
 
-::::{dropdown} Technical knowledge
-
-Evidence-based understanding of principles, methods, and standards required to perform a task competently.
-
-**Example usage:**  
-*“Lab personnel performing next-generation sequencing must demonstrate technical knowledge of library preparation, sequencing assays, instrumentation, and associated quality control metrics to ensure reliable and reproducible results.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, technical knowledge includes understanding algorithms, data formats, QC principles, software development practices, programming languages (e.g., Python, R), workflow management systems, and compute infrastructure.
-
-**Example usage:**  
-*“During the development of a new analytical pipeline for SARS-CoV-2, the bioinformatician drew on their technical knowledge when selecting appropriate bioinformatics tools and reference genomes, implementing workflow management with Git, coding reproducible modules, and testing the pipeline using datasets representing both standard and edge cases to ensure reliability and reproducibility.”*
-
-:::
-
-::::
-
-(traceability)=
-
-::::{dropdown} Traceability
-
-Ability to trace the history, application, or location of an object or activity (ISO 9000). In metrology, often linked to the chain of calibrations to standards.
-
-**Example usage:**  
-*“Traceability was maintained by logging each RNA sample’s extraction batch, operator, and reagent lot number, ensuring that any downstream result could be fully audited.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, traceability refers to linking results back to raw data, pipeline versions, parameters, reference files, and analysts, enabling reproducibility and auditability.
-
-**Example usage:**  
-*“Traceability of the variant call was maintained by linking the result to raw FASTQ files, pipeline version 3.2, and the reference genome build.”*
-
-:::
-
-::::
-
-(training__retraining)=
-
-::::{dropdown} Training / re-training
-
-Process of developing (training) or updating (re-training) knowledge, skills, and behaviours to ensure competence. In ISO contexts, training applies to personnel — ensuring staff are competent to perform assigned tasks according to current procedures. Re-training occurs following updates to SOPs, new technology implementation, or identification of nonconformances.
-
-**Example usage:**  
-*“Staff were re-trained on the updated DNA extraction SOP following a change in reagent supplier to ensure consistent performance.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In ISO, training is for staff. In bioinformatics, “training” can also mean model training. Disambiguation is critical: training staff ensures competence in pipelines, while training models refers to machine learning. Re-training is triggered by SOP changes or nonconformance.
-
-**Example usage:**  
-*“Analysts were re-trained following the introduction of a new variant calling pipeline to ensure consistent and correct usage across the team.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="technical_knowledge" data-id="technical_knowledge" data-search="technical knowledge evidence-based understanding of principles, methods, and standards required to perform a task competently. staff preparing exemplar sequencing libraries needed technical knowledge of tagmentation and limited-cycle pcr to recognise when a run had failed. in bioinformatics, technical knowledge includes understanding algorithms, data formats, qc principles, software development practices, programming languages (e.g., python, r), workflow management systems, and compute infrastructure. bioinformaticians maintaining the exemplar sequencing pipeline needed technical knowledge of nextflow, containers and variant calling to make and review changes safely."><summary><span class="gl-term">Technical knowledge</span><span class="gl-badges"></span><span class="gl-summary">Evidence-based understanding of principles, methods, and standards required to perform a task competently.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Evidence-based understanding of principles, methods, and standards required to perform a task competently.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Staff preparing Exemplar sequencing libraries needed technical knowledge of tagmentation and limited-cycle PCR to recognise when a run had failed.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, technical knowledge includes understanding algorithms, data formats, QC principles, software development practices, programming languages (e.g., Python, R), workflow management systems, and compute infrastructure.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Bioinformaticians maintaining the Exemplar sequencing pipeline needed technical knowledge of Nextflow, containers and variant calling to make and review changes safely.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="technical_knowledge" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (test)=
 
-::::{dropdown} Test
-
-A test (or examination, per ISO 15189) is the set of controlled operations that apply a defined method to a sample to generate a measurable result. In ISO terms, it represents the act of measurement or analysis performed under specified and validated conditions.
-
-**Example usage:**  
-*“A PCR assay is a test that amplifies and detects target DNA sequences to confirm the presence of a pathogen in a patient sample.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, a test refers to the analytical process that transforms raw sequencing or molecular data into interpretable results using defined computational methods.
-
-**Example usage:**  
-*“Variant calling is a bioinformatics test that identifies genomic variants from aligned sequencing data using a validated algorithm and parameters.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="test" data-id="test" data-search="test a test (or examination, per iso 15189) is the set of controlled operations that apply a defined method to a sample to generate a measurable result. in iso terms, it represents the act of measurement or analysis performed under specified and validated conditions. exemplar sequencing is the test requested by clinicians to predict resistance and assign a lineage for pathogen exemplar. in bioinformatics, a test refers to the analytical process that transforms raw sequencing or molecular data into interpretable results using defined computational methods. within exemplar sequencing, the bioinformatics analysis is the part of the test that turns sequence data into a consensus sequence, a lineage and a resistance profile."><summary><span class="gl-term">Test</span><span class="gl-badges"></span><span class="gl-summary">A test (or examination, per ISO 15189) is the set of controlled operations that apply a defined method to a sample to generate a measurable result.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A test (or examination, per ISO 15189) is the set of controlled operations that apply a defined method to a sample to generate a measurable result. In ISO terms, it represents the act of measurement or analysis performed under specified and validated conditions.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Exemplar sequencing is the test requested by clinicians to predict resistance and assign a lineage for Pathogen Exemplar.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, a test refers to the analytical process that transforms raw sequencing or molecular data into interpretable results using defined computational methods.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Within Exemplar sequencing, the bioinformatics analysis is the part of the test that turns sequence data into a consensus sequence, a lineage and a resistance profile.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="test" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (tolerance)=
 
-::::{dropdown} Tolerance
-
-Permissible range of variation in a measurement, value, or condition without invalidating the result (ISO VIM). Tolerance refers to acceptable deviations in experimental measurements or conditions that do not compromise the validity of results.
-
-**Example usage:**  
-*“A tolerance of ±5% in pipetted reagent volumes was allowed to account for minor variations without affecting assay performance.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, tolerance applies to predefined thresholds that results must stay within. Examples: acceptable mismatch rates in alignments, allowable run-time variance, or thresholds for QC metrics. It ensures outputs are still valid despite small variations.
-
-**Example usage:**  
-*“A tolerance of ±5% in mapping rate was allowed between replicate sequencing runs, and QC thresholds defined acceptable mismatch rates in alignments or allowable run-time variance.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-secondary sd-text-white" href="http://purl.obolibrary.org/obo/GSSO_009002" title="The allowable deviation from a standard; a permissible difference">GSSO:009002</a> 
+<details class="gl-entry" id="tolerance" data-id="tolerance" data-search="tolerance permissible range of variation in a measurement, value, or condition without invalidating the result (iso vim). tolerance refers to acceptable deviations in experimental measurements or conditions that do not compromise the validity of results. the thermocycler block temperature for exemplar sequencing library preparation was allowed a tolerance of ±0.5 °c at maintenance checks. in bioinformatics, tolerance applies to predefined thresholds that results must stay within. examples: acceptable mismatch rates in alignments, allowable run-time variance, or thresholds for qc metrics. it ensures outputs are still valid despite small variations. when a new pipeline release was verified, variant frequencies for the positive control were allowed a tolerance of ±1 percentage point compared with the previous release."><summary><span class="gl-term">Tolerance</span><span class="gl-badges"></span><span class="gl-summary">Permissible range of variation in a measurement, value, or condition without invalidating the result (ISO VIM).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Permissible range of variation in a measurement, value, or condition without invalidating the result (ISO VIM). Tolerance refers to acceptable deviations in experimental measurements or conditions that do not compromise the validity of results.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The thermocycler block temperature for Exemplar sequencing library preparation was allowed a tolerance of ±0.5 °C at maintenance checks.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, tolerance applies to predefined thresholds that results must stay within. Examples: acceptable mismatch rates in alignments, allowable run-time variance, or thresholds for QC metrics. It ensures outputs are still valid despite small variations.</p><div class="gl-example"><span class="gl-label">Example</span><p>“When a new pipeline release was verified, variant frequencies for the positive control were allowed a tolerance of ±1 percentage point compared with the previous release.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-secondary sd-text-white" href="http://purl.obolibrary.org/obo/GSSO_009002" title="The allowable deviation from a standard; a permissible difference">GSSO:009002</a></div><button type="button" class="gl-copy" data-target="tolerance" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
 
-::::
+(traceability)=
+
+```{raw} html
+<details class="gl-entry" id="traceability" data-id="traceability" data-search="traceability ability to trace the history, application, or location of an object or activity (iso 9000). in metrology, often linked to the chain of calibrations to standards. each exemplar sequencing library could be traced to the sample, operator, reagent lots and index set used, through the worksheet and udi indexing log. in bioinformatics, traceability refers to linking results back to raw data, pipeline versions, parameters, reference files, and analysts, enabling reproducibility and auditability. each exemplar sequencing result could be traced back through the qc release database to the run&#x27;s fastq files, the pipeline release and the reference resource versions used."><summary><span class="gl-term">Traceability</span><span class="gl-badges"></span><span class="gl-summary">Ability to trace the history, application, or location of an object or activity (ISO 9000).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Ability to trace the history, application, or location of an object or activity (ISO 9000). In metrology, often linked to the chain of calibrations to standards.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Each Exemplar sequencing library could be traced to the sample, operator, reagent lots and index set used, through the worksheet and UDI indexing log.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, traceability refers to linking results back to raw data, pipeline versions, parameters, reference files, and analysts, enabling reproducibility and auditability.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Each Exemplar sequencing result could be traced back through the QC release database to the run&#x27;s FASTQ files, the pipeline release and the reference resource versions used.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="traceability" title="Copy a link to this term">Copy link</button></div></div></details>
+```
+
+(training__retraining)=
+
+```{raw} html
+<details class="gl-entry" id="training__retraining" data-id="training__retraining" data-search="training / re-training process of developing (training) or updating (re-training) knowledge, skills, and behaviours to ensure competence. in iso contexts, training applies to personnel — ensuring staff are competent to perform assigned tasks according to current procedures. re-training occurs following updates to sops, new technology implementation, or identification of nonconformances. staff were retrained on ex-lab-sop-003 when the udi indexing log was introduced, and the training was recorded before they prepared libraries again. in iso, training is for staff. in bioinformatics, “training” can also mean model training. disambiguation is critical: training staff ensures competence in pipelines, while training models refers to machine learning. re-training is triggered by sop changes or nonconformance. bioinformaticians were retrained when a new version of the qc release database changed how failed samples were recorded."><summary><span class="gl-term">Training / re-training</span><span class="gl-badges"></span><span class="gl-summary">Process of developing (training) or updating (re-training) knowledge, skills, and behaviours to ensure competence.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Process of developing (training) or updating (re-training) knowledge, skills, and behaviours to ensure competence. In ISO contexts, training applies to personnel — ensuring staff are competent to perform assigned tasks according to current procedures. Re-training occurs following updates to SOPs, new technology implementation, or identification of nonconformances.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Staff were retrained on EX-LAB-SOP-003 when the UDI indexing log was introduced, and the training was recorded before they prepared libraries again.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In ISO, training is for staff. In bioinformatics, “training” can also mean model training. Disambiguation is critical: training staff ensures competence in pipelines, while training models refers to machine learning. Re-training is triggered by SOP changes or nonconformance.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Bioinformaticians were retrained when a new version of the QC release database changed how failed samples were recorded.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="training__retraining" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (trueness)=
 
-::::{dropdown} Trueness
+```{raw} html
+<details class="gl-entry" id="trueness" data-id="trueness" data-search="trueness closeness of agreement between the average of a large number of test results and a reference (true) value (iso 5725). it reflects systematic error, not random error. the trueness of exemplar sequencing library quantification was checked by measuring a standard of known concentration with each batch. closeness of agreement between the average result produced by a bioinformatics pipeline and a reference (true) value (iso 5725). trueness reflects systematic error rather than random variation and is closely linked to bias. the trueness of the exemplar sequencing pipeline&#x27;s variant frequencies was checked against reference strains mixed in known proportions, which showed no systematic bias. often used interchangeably with accuracy in everyday speech.iso distinguishes:
+trueness = systematic error.
+precision = random error.
+accuracy = combination of trueness + precision."><summary><span class="gl-term">Trueness</span><span class="gl-badges"></span><span class="gl-summary">Closeness of agreement between the average of a large number of test results and a reference (true) value (ISO 5725).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Closeness of agreement between the average of a large number of test results and a reference (true) value (ISO 5725). It reflects systematic error, not random error.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The trueness of Exemplar sequencing library quantification was checked by measuring a standard of known concentration with each batch.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>Closeness of agreement between the average result produced by a bioinformatics pipeline and a reference (true) value (ISO 5725). Trueness reflects systematic error rather than random variation and is closely linked to bias.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The trueness of the Exemplar sequencing pipeline&#x27;s variant frequencies was checked against reference strains mixed in known proportions, which showed no systematic bias.”</p></div></div></div><div class="gl-confusion"><span class="gl-label">Common confusion</span><p>Often used interchangeably with accuracy in everyday speech.ISO distinguishes:<br>Trueness = systematic error.<br>Precision = random error.<br>Accuracy = combination of trueness + precision.</p></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="trueness" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-Closeness of agreement between the average of a large number of test results and a reference (true) value (ISO 5725). It reflects systematic error, not random error.
+```{raw} html
+</section>
+```
 
-**Example usage:**  
-*“The trueness of a qPCR assay was assessed by comparing measured concentrations of a reference standard to the certified target values.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Closeness of agreement between the average result produced by a bioinformatics pipeline and a reference (true) value (ISO 5725). Trueness reflects systematic error rather than random variation and is closely linked to bias.
-
-**Example usage:**  
-*“The trueness of a variant calling pipeline was assessed by comparing called variants against a gold-standard dataset, such as the Genome in a Bottle reference set, to identify and correct systematic biases in the analysis.”*
-
-:::
-
-::::
+```{raw} html
+<section class="gl-group" data-letter="U"><h2 class="gl-letter" id="gl-letter-U">U</h2>
+```
 
 (user)=
 
-::::{dropdown} User
-
-Individuals or organizations that use a product, service, or system (ISO 15189 / ISO 17025). Users can include patients, clinicians, researchers, or other stakeholders relying on laboratory outputs.
-
-**Example usage:**  
-*“Users of the laboratory include clinicians requesting RNA-seq analysis for patient cancer samples.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-An individual or organization that interacts with or relies on bioinformatics products, services, or systems. Users may include researchers accessing processed datasets, clinicians receiving variant reports, or other stakeholders using pipeline outputs for decision-making. User needs inform the design, documentation, and quality control of pipelines, software, and analysis workflows to ensure outputs are reliable, reproducible, and fit for purpose.
-
-**Example usage:**  
-*“Users of the SARS-CoV-2 analysis pipeline include virologists accessing curated variant datasets and clinicians using reports to inform treatment decisions.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="user" data-id="user" data-search="user individuals or organizations that use a product, service, or system (iso 15189 / iso 17025). users can include patients, clinicians, researchers, or other stakeholders relying on laboratory outputs. the users of exemplar sequencing are the clinicians who request it and receive its reports. an individual or organization that interacts with or relies on bioinformatics products, services, or systems. users may include researchers accessing processed datasets, clinicians receiving variant reports, or other stakeholders using pipeline outputs for decision-making. user needs inform the design, documentation, and quality control of pipelines, software, and analysis workflows to ensure outputs are reliable, reproducible, and fit for purpose. the users of the exemplar sequencing pipeline&#x27;s analytical report are the clinical scientists who interpret the results and draft the clinical report."><summary><span class="gl-term">User</span><span class="gl-badges"></span><span class="gl-summary">Individuals or organizations that use a product, service, or system (ISO 15189 / ISO 17025).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Individuals or organizations that use a product, service, or system (ISO 15189 / ISO 17025). Users can include patients, clinicians, researchers, or other stakeholders relying on laboratory outputs.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The users of Exemplar sequencing are the clinicians who request it and receive its reports.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>An individual or organization that interacts with or relies on bioinformatics products, services, or systems. Users may include researchers accessing processed datasets, clinicians receiving variant reports, or other stakeholders using pipeline outputs for decision-making. User needs inform the design, documentation, and quality control of pipelines, software, and analysis workflows to ensure outputs are reliable, reproducible, and fit for purpose.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The users of the Exemplar sequencing pipeline&#x27;s analytical report are the clinical scientists who interpret the results and draft the clinical report.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="user" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 (user_requirement_specification)=
 
-::::{dropdown} User requirement specification
+```{raw} html
+<details class="gl-entry" id="user_requirement_specification" data-id="user_requirement_specification" data-search="user requirement specification a document that defines what the user needs from a system, device, or process, expressed in functional or performance terms (per iso/iec and software validation guidance). the urs forms the foundation for design, verification, and validation activities. the user requirement specification for exemplar sequencing stated that clinicians needed a resistance prediction within five working days of sample receipt. in bioinformatics, a urs defines what analysts, clinicians, or researchers require from a computational system — such as accepted input formats, expected outputs, performance targets, or reporting needs. it ensures pipelines are designed and validated to meet end-user expectations. the user requirement specification for the exemplar sequencing pipeline stated that it must report each sample&#x27;s lineage and its resistance to every drug in the resistance mutation catalogue. the user requirement specification stated that the influenza analysis pipeline must accept paired-end fastq files, complete processing within 48 hours, and produce an annotated vcf and summary report suitable for clinical review."><summary><span class="gl-term">User requirement specification</span><span class="gl-badges"></span><span class="gl-summary">A document that defines what the user needs from a system, device, or process, expressed in functional or performance terms (per ISO/IEC and software…</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A document that defines what the user needs from a system, device, or process, expressed in functional or performance terms (per ISO/IEC and software validation guidance). The URS forms the foundation for design, verification, and validation activities.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The user requirement specification for Exemplar sequencing stated that clinicians needed a resistance prediction within five working days of sample receipt.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, a URS defines what analysts, clinicians, or researchers require from a computational system — such as accepted input formats, expected outputs, performance targets, or reporting needs. It ensures pipelines are designed and validated to meet end-user expectations.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The user requirement specification for the Exemplar sequencing pipeline stated that it must report each sample&#x27;s lineage and its resistance to every drug in the resistance mutation catalogue.”</p></div></div></div><div class="gl-confusion"><span class="gl-label">Common confusion</span><p>The user requirement specification stated that the influenza analysis pipeline must accept paired-end FASTQ files, complete processing within 48 hours, and produce an annotated VCF and summary report suitable for clinical review.</p></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="user_requirement_specification" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
-A document that defines what the user needs from a system, device, or process, expressed in functional or performance terms (per ISO/IEC and software validation guidance). The URS forms the foundation for design, verification, and validation activities.
+```{raw} html
+</section>
+```
 
-**Example usage:**  
-*“The user requirement specification stated the pipeline must process FASTQ files and produce annotated VCFs within 48 hours.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, a URS defines what analysts, clinicians, or researchers require from a computational system — such as accepted input formats, expected outputs, performance targets, or reporting needs. It ensures pipelines are designed and validated to meet end-user expectations.
-
-**Example usage:**  
-*“The user requirement specification stated that the LIMS must track sample barcodes, record reagent batches, and generate audit reports accessible within 24 hours.”*
-
-:::
-
-::::
+```{raw} html
+<section class="gl-group" data-letter="V"><h2 class="gl-letter" id="gl-letter-V">V</h2>
+```
 
 (validation)=
 
-::::{dropdown} Validation
-
-Confirmation, through objective evidence, that requirements for a specific intended use are fulfilled (ISO 9000, VIM). Validation ensures that a method, assay, or procedure produces accurate, reliable, and reproducible results for its intended purpose.
-
-**Example usage:**  
-*“Validation of the RNA-seq pipeline confirmed it was suitable for accurately quantifying gene expression in FFPE cancer samples, supporting clinical decision-making by identifying the most appropriate therapy for individual patients.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-In bioinformatics, validation demonstrates that a pipeline, tool, or dataset is fit for purpose. It goes beyond technical correctness to confirm suitability for the stated analysis.
-
-**Example usage:**  
-*“A variant calling pipeline was validated by demonstrating sensitivity and specificity on gold-standard datasets, ensuring it is appropriate for clinical use.”*
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C16237" title="The act of validating; finding or testing the truth of something">NCIT:C16237</a> <a class="sd-badge sd-bg-success sd-text-white" href="http://purl.obolibrary.org/obo/OBI_0302911" title="a planned process with objective to check that the accuracy or the quality of a claim or prediction satisfies some criteria and which is assessed by comparing with independent results">OBI:0302911</a> 
+<details class="gl-entry" id="validation" data-id="validation" data-search="validation confirmation, through objective evidence, that requirements for a specific intended use are fulfilled (iso 9000, vim). validation ensures that a method, assay, or procedure produces accurate, reliable, and reproducible results for its intended purpose. validation of illumina dna prep for exemplar sequencing (ex-lab-val-003) showed that the kit gave suitable libraries from all accepted sample types. in bioinformatics, validation demonstrates that a pipeline, tool, or dataset is fit for purpose. it goes beyond technical correctness to confirm suitability for the stated analysis. validation of the exemplar sequencing pipeline (ex-bio-val-001) set the results qc thresholds and showed that resistance variants at 5% or more were detected reliably."><summary><span class="gl-term">Validation</span><span class="gl-badges"></span><span class="gl-summary">Confirmation, through objective evidence, that requirements for a specific intended use are fulfilled (ISO 9000, VIM).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Confirmation, through objective evidence, that requirements for a specific intended use are fulfilled (ISO 9000, VIM). Validation ensures that a method, assay, or procedure produces accurate, reliable, and reproducible results for its intended purpose.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Validation of Illumina DNA Prep for Exemplar sequencing (EX-LAB-VAL-003) showed that the kit gave suitable libraries from all accepted sample types.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, validation demonstrates that a pipeline, tool, or dataset is fit for purpose. It goes beyond technical correctness to confirm suitability for the stated analysis.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Validation of the Exemplar sequencing pipeline (EX-BIO-VAL-001) set the results QC thresholds and showed that resistance variants at 5% or more were detected reliably.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C16237" title="The act of validating; finding or testing the truth of something">NCIT:C16237</a> <a class="sd-badge sd-bg-success sd-text-white" href="http://purl.obolibrary.org/obo/OBI_0302911" title="a planned process with objective to check that the accuracy or the quality of a claim or prediction satisfies some criteria and which is assessed by comparing with independent results">OBI:0302911</a></div><button type="button" class="gl-copy" data-target="validation" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
-
-::::
 
 (verification)=
 
-::::{dropdown} Verification
-
-Confirmation, through evidence, that a method, pipeline, or tool has been implemented correctly according to specifications (ISO 9000). Verification focuses on technical correctness and adherence to SOPs or design, rather than suitability for the broader intended purpose.
-
-**Example usage:**  
-*“The verification plan required re-running a standard dataset quarterly to ensure the assay consistently produced expected results.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-Verification of the updated SARS-CoV-2 pipeline confirmed that the new version still achieved its intended aims, producing expected results, maintaining sensitivity and specificity, and performing consistently on standard and edge-case datasets before deployment.
-
-:::
-
-**Ontological references:**
-
 ```{raw} html
-<a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C45513" title="The act of reviewing, inspecting, testing, checking, auditing, or otherwise establishing and documenting whether items, processes, services, or documents conform to specified requirements. Compare to validation where suitability to purpose is also established">NCIT:C45513</a> 
+<details class="gl-entry" id="verification" data-id="verification" data-search="verification confirmation, through evidence, that a method, pipeline, or tool has been implemented correctly according to specifications (iso 9000). verification focuses on technical correctness and adherence to sops or design, rather than suitability for the broader intended purpose. a new lot of illumina dna prep reagents was verified by preparing the exemplar sequencing positive control and confirming the expected result before patient samples were processed. in bioinformatics, verification confirms that a pipeline, tool or update has been implemented correctly and still meets its stated requirements, for example that a new pipeline release, software version or reference resource still produces the expected results, with sensitivity and specificity maintained. each major or minor release of the exemplar sequencing pipeline was verified under bio-sop-006 by confirming that it gave the expected results on the verification dataset."><summary><span class="gl-term">Verification</span><span class="gl-badges"></span><span class="gl-summary">Confirmation, through evidence, that a method, pipeline, or tool has been implemented correctly according to specifications (ISO 9000).</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>Confirmation, through evidence, that a method, pipeline, or tool has been implemented correctly according to specifications (ISO 9000). Verification focuses on technical correctness and adherence to SOPs or design, rather than suitability for the broader intended purpose.</p><div class="gl-example"><span class="gl-label">Example</span><p>“A new lot of Illumina DNA Prep reagents was verified by preparing the Exemplar sequencing positive control and confirming the expected result before patient samples were processed.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>In bioinformatics, verification confirms that a pipeline, tool or update has been implemented correctly and still meets its stated requirements, for example that a new pipeline release, software version or reference resource still produces the expected results, with sensitivity and specificity maintained.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Each MAJOR or MINOR release of the Exemplar sequencing pipeline was verified under BIO-SOP-006 by confirming that it gave the expected results on the verification dataset.”</p></div></div></div><div class="gl-entry-foot"><div class="gl-refs"><span class="gl-label">Ontology</span><a class="sd-badge sd-bg-danger sd-text-white" href="http://purl.obolibrary.org/obo/NCIT_C45513" title="The act of reviewing, inspecting, testing, checking, auditing, or otherwise establishing and documenting whether items, processes, services, or documents conform to specified requirements. Compare to validation where suitability to purpose is also established">NCIT:C45513</a></div><button type="button" class="gl-copy" data-target="verification" title="Copy a link to this term">Copy link</button></div></div></details>
 ```
 
-::::
+```{raw} html
+</section>
+```
+
+```{raw} html
+<section class="gl-group" data-letter="W"><h2 class="gl-letter" id="gl-letter-W">W</h2>
+```
 
 (workbench)=
 
-::::{dropdown} Workbench
-
-A designated workspace where specific tasks are performed in a controlled way. In ISO/QMS, a workbench is physical or digital, defined by its tools and controls.
-
-**Example usage:**  
-*“The RNA extraction workbench was organized and equipped to ensure consistent sample handling and minimize contamination.”*
-
-:::{admonition} **💻 Bioinformatics translation**
-:class: tip
-
-A workbench can be a software platform (e.g., Galaxy, Chipster) or a compute environment/cluster where analyses are performed in a controlled and reproducible manner.
-
-**Example usage:**  
-*“The Galaxy workbench and HPC cluster were validated as controlled environments for reproducible SARS-CoV-2 data analysis.”*
-
-:::
-
-::::
+```{raw} html
+<details class="gl-entry" id="workbench" data-id="workbench" data-search="workbench a designated workspace where specific tasks are performed in a controlled way. in iso/qms, a workbench is physical or digital, defined by its tools and controls. exemplar sequencing library set-up was carried out on a dedicated pre-pcr workbench, separate from the bench used for amplified libraries. a workbench can be a software platform (e.g., galaxy, chipster) or a compute environment/cluster where analyses are performed in a controlled and reproducible manner. the exemplar sequencing pipeline runs only in the production environment on the compute cluster, never on personal workstations, so every run uses the same controlled set-up."><summary><span class="gl-term">Workbench</span><span class="gl-badges"></span><span class="gl-summary">A designated workspace where specific tasks are performed in a controlled way.</span></summary><div class="gl-body"><div class="gl-cols"><div class="gl-col gl-col-lab"><h3 class="gl-col-title">In the laboratory (ISO)</h3><p>A designated workspace where specific tasks are performed in a controlled way. In ISO/QMS, a workbench is physical or digital, defined by its tools and controls.</p><div class="gl-example"><span class="gl-label">Example</span><p>“Exemplar sequencing library set-up was carried out on a dedicated pre-PCR workbench, separate from the bench used for amplified libraries.”</p></div></div><div class="gl-col gl-col-bio"><h3 class="gl-col-title">In bioinformatics</h3><p>A workbench can be a software platform (e.g., Galaxy, Chipster) or a compute environment/cluster where analyses are performed in a controlled and reproducible manner.</p><div class="gl-example"><span class="gl-label">Example</span><p>“The Exemplar sequencing pipeline runs only in the production environment on the compute cluster, never on personal workstations, so every run uses the same controlled set-up.”</p></div></div></div><div class="gl-entry-foot"><button type="button" class="gl-copy" data-target="workbench" title="Copy a link to this term">Copy link</button></div></div></details>
+```
 
 ```{raw} html
-<script>
-  // Live search filter
-  document.getElementById('glossarySearch').addEventListener('input', function () {
-    const query = this.value.toLowerCase();
-    const dropdowns = document.querySelectorAll('details');
-    dropdowns.forEach(drop => {
-      const summary = drop.querySelector('summary');
-      if (summary && summary.textContent.toLowerCase().includes(query)) {
-        drop.style.display = '';
-      } else {
-        drop.style.display = 'none';
-      }
-    });
-  });
-
-  // Auto-close other dropdowns when one opens
-  document.querySelectorAll('details').forEach((el) => {
-    el.addEventListener('toggle', function () {
-      if (el.open) {
-        document.querySelectorAll('details').forEach((other) => {
-          if (other !== el) {
-            other.removeAttribute('open');
-          }
-        });
-      }
-    });
-  });
-
-  // Auto-open dropdown if linked via anchor
-  window.addEventListener('DOMContentLoaded', () => {
-    const hash = window.location.hash;
-    if (hash) {
-      const anchor = document.querySelector(hash);
-      if (anchor && anchor.nextElementSibling && anchor.nextElementSibling.tagName === 'DETAILS') {
-        anchor.nextElementSibling.setAttribute('open', '');
-        anchor.scrollIntoView({ behavior: 'smooth' });
-      }
-    }
-  });
-</script>
+</section>
 ```
