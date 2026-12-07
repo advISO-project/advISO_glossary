@@ -80,7 +80,7 @@ These are some of the terms that come up at each stage of the journey. Each one 
   <div class="cs-step" style="--c:#1D6492"><div class="cs-sh"><b>EX-05 and EX-06 Data receipt, analysis and QC</b><span>Bioinformatics</span></div><div class="cs-pills"><a class="cs-pill" href="glossary.html#quality_control">Quality control</a><a class="cs-pill" href="glossary.html#result_validity">Result validity</a><a class="cs-pill" href="glossary.html#measurement_uncertainty">Measurement uncertainty</a><a class="cs-pill" href="glossary.html#validation">Validation</a><a class="cs-pill" href="glossary.html#verification">Verification</a><a class="cs-pill" href="glossary.html#change_control">Change control</a></div></div>
   <div class="cs-step" style="--c:#C25A16"><div class="cs-sh"><b>EX-07 and EX-08 Interpretation and authorisation</b><span>Clinical scientists</span></div><div class="cs-pills"><a class="cs-pill" href="glossary.html#clinical_decision_limits">Clinical decision limits</a><a class="cs-pill" href="glossary.html#review">Review</a><a class="cs-pill" href="glossary.html#authorisation">Authorisation</a><a class="cs-pill" href="glossary.html#reporting">Reporting</a></div></div>
   <div class="cs-step" style="--c:#5B6472"><div class="cs-sh"><b>EX-09 and EX-10 Report release, storage and archival</b><span>Sample reception, bioinformatics</span></div><div class="cs-pills"><a class="cs-pill" href="glossary.html#requirement_for_reports">Requirement for reports</a><a class="cs-pill" href="glossary.html#storage_space">Storage space</a><a class="cs-pill" href="glossary.html#traceability">Traceability</a></div></div>
-  <div class="cs-step" style="--c:#5E8E8A"><div class="cs-sh"><b>All steps</b><span>Quality team</span></div><div class="cs-pills"><a class="cs-pill" href="glossary.html#document_control">Document control</a><a class="cs-pill" href="glossary.html#nonconformance">Non-conformance</a><a class="cs-pill" href="glossary.html#internal_audit">Internal audit</a><a class="cs-pill" href="glossary.html#competence_record">Competence record</a></div></div>
+  <div class="cs-step" style="--c:#A9741F"><div class="cs-sh"><b>All steps</b><span>Quality team</span></div><div class="cs-pills"><a class="cs-pill" href="glossary.html#document_control">Document control</a><a class="cs-pill" href="glossary.html#nonconformance">Non-conformance</a><a class="cs-pill" href="glossary.html#internal_audit">Internal audit</a><a class="cs-pill" href="glossary.html#competence_record">Competence record</a></div></div>
 </div>
 ```
 
@@ -105,9 +105,9 @@ Each term in the {ref}`glossary <glossary>` shows its name and a one-line summar
 .in-part b { display:block; color:#14171C; margin-bottom:2px; }
 .in-part span { color:#404040; font-size:95%; }
 .in-lab { background:#F5F7FA; border-left-color:#7A8494; }
-.in-bio { background:#F1F7F6; border-left-color:#5E8E8A; }
+.in-bio { background:#FBF5EA; border-left-color:#A9741F; }
 .in-conf { background:#FFF8EB; border-color:#F1DFB8; border-left-color:#D99A1E; }
-.in-same { font-style:normal; font-size:12px; font-weight:600; padding:1px 7px; border-radius:10px; background:#ECF3F2; color:#476E6A; border:1px solid #CFE0DE; white-space:nowrap; }
+.in-same { font-style:normal; font-size:12px; font-weight:600; padding:1px 7px; border-radius:10px; background:#FBF5EA; color:#7E5615; border:1px solid #EEDDBF; white-space:nowrap; }
 </style>
 ```
 
@@ -117,7 +117,7 @@ The examples in each entry are drawn from the {ref}`Pathogen Exemplar case study
 
 ```{raw} html
 <style>
-.cs-intro { background:#ECF3F2; border-radius:12px; padding:20px 24px; margin:8px 0 20px; }
+.cs-intro { background:#FBF5EA; border-radius:12px; padding:20px 24px; margin:8px 0 20px; }
 .rst-content .cs-intro img.cs-logo, .cs-logo { display:block; width:360px; max-width:85%; height:auto; margin:0 0 14px; }
 .cs-intro p { margin:0 0 10px !important; }
 .cs-note { color:#555D6A; font-style:italic; font-size:95%; margin:0 !important; }
@@ -126,7 +126,7 @@ The examples in each entry are drawn from the {ref}`Pathogen Exemplar case study
 .cs-team b { display:block; color:var(--c); margin-bottom:2px; }
 .cs-team span { color:#404040; font-size:95%; }
 .cs-qs { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0 18px; }
-.cs-q { border:1px solid #E1E4E8; border-left:4px solid #5E8E8A; border-radius:8px; padding:12px 16px; background:#fff; }
+.cs-q { border:1px solid #E1E4E8; border-left:4px solid #A9741F; border-radius:8px; padding:12px 16px; background:#fff; }
 .cs-q p { margin:0 0 8px !important; font-size:95%; }
 .cs-say { font-weight:700; color:#14171C; font-size:105% !important; }
 .cs-see { color:#555D6A; margin:0 !important; font-size:90% !important; }
@@ -136,8 +136,8 @@ The examples in each entry are drawn from the {ref}`Pathogen Exemplar case study
 .cs-sh b { display:block; color:#14171C; font-size:95%; }
 .cs-sh span { color:var(--c); font-size:90%; font-weight:600; }
 .cs-pills { display:flex; flex-wrap:wrap; gap:6px; }
-.rst-content a.cs-pill, a.cs-pill { background:#ECF3F2; color:#2F5B57 !important; border-radius:14px; padding:3px 11px; font-size:90%; text-decoration:none !important; }
-a.cs-pill:hover { background:#5E8E8A; color:#fff !important; }
+.rst-content a.cs-pill, a.cs-pill { background:#FBF5EA; color:#7E5615 !important; border-radius:14px; padding:3px 11px; font-size:90%; text-decoration:none !important; }
+a.cs-pill:hover { background:#A9741F; color:#fff !important; }
 @media (max-width:720px) { .cs-teams, .cs-qs { grid-template-columns:1fr; } .cs-step { flex-direction:column; gap:6px; } .cs-sh { flex:none; } }
 </style>
 ```

@@ -5,7 +5,7 @@
   <p class="lp-head">What's inside</p>
   <ol class="lp-path">
    <li><a href="pages/introduction.html"><span class="lp-num" style="background:#5B6472">1</span><div><strong>Introduction</strong><span class="lp-d">Why bioinformatics needs a shared language for ISO 15189, the Pathogen Exemplar case study the examples are drawn from, and how each entry is laid out.</span></div></a></li>
-   <li><a href="pages/glossary.html"><span class="lp-num" style="background:#5E8E8A">2</span><div><strong>Glossary of ISO terms</strong><span class="lp-d">Searchable definitions, each with a bioinformatics translation and examples of use.</span></div></a></li>
+   <li><a href="pages/glossary.html"><span class="lp-num" style="background:#A9741F">2</span><div><strong>Glossary of ISO terms</strong><span class="lp-d">Searchable definitions, each with a bioinformatics translation and examples of use.</span></div></a></li>
    <li><a href="pages/contributing.html"><span class="lp-num" style="background:#1D6492">3</span><div><strong>Contributing to the Glossary</strong><span class="lp-d">How to suggest a new term or a change to an existing one.</span></div></a></li>
    <li><a href="pages/contributors.html"><span class="lp-num" style="background:#7A3E9D">4</span><div><strong>Contributors</strong><span class="lp-d">The people who have written and reviewed the glossary.</span></div></a></li>
   </ol>
@@ -13,14 +13,14 @@
   <a class="lp-btn lp-btn-alt" href="_static/downloads/advISO_Glossary_of_Terms.pdf" download>Download as PDF</a>
 </div>
 <style>
-.lp-hero { background:#ECF3F2; border-left:6px solid #5E8E8A; border-radius:10px; padding:22px 26px; margin:6px 0 22px; }
+.lp-hero { background:#FBF5EA; border-left:6px solid #A9741F; border-radius:10px; padding:22px 26px; margin:6px 0 22px; }
 .lp-lead { font-size:118%; line-height:1.5; margin:0 0 8px !important; color:#14171C; }
 .lp-sub { margin:0 0 16px !important; color:#555D6A; }
-.lp-head { font-weight:700; color:#476E6A; text-transform:uppercase; letter-spacing:.05em; font-size:85%; margin:6px 0 4px !important; }
-.lp-btn { display:inline-block; margin-top:10px; background:#5E8E8A; color:#fff !important; font-weight:600; padding:8px 16px; border-radius:6px; text-decoration:none !important; }
-.lp-btn:hover { background:#476E6A; }
-.lp-btn-alt { background:#fff; color:#476E6A !important; border:1px solid #5E8E8A; margin-left:8px; }
-.lp-btn-alt:hover { background:#ECF3F2; }
+.lp-head { font-weight:700; color:#7E5615; text-transform:uppercase; letter-spacing:.05em; font-size:85%; margin:6px 0 4px !important; }
+.lp-btn { display:inline-block; margin-top:10px; background:#A9741F; color:#fff !important; font-weight:600; padding:8px 16px; border-radius:6px; text-decoration:none !important; }
+.lp-btn:hover { background:#7E5615; }
+.lp-btn-alt { background:#fff; color:#7E5615 !important; border:1px solid #A9741F; margin-left:8px; }
+.lp-btn-alt:hover { background:#FBF5EA; }
 .rst-content ol.lp-path, .lp-path { list-style:none !important; margin:0 !important; padding:0 !important; }
 .rst-content .lp-path li, .lp-path li { margin:0 !important; list-style:none !important; }
 .lp-path a { display:flex; gap:14px; align-items:flex-start; padding:8px 10px; margin-left:-10px; border-radius:10px; text-decoration:none !important; color:inherit !important; }

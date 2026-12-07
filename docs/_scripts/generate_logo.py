@@ -1,4 +1,11 @@
-"""Compose logo_base.png + subtitle text → logo.png."""
+"""Compose logo_base.png + subtitle text -> logo.png.
+
+The advISO Guide Series uses a shared dark navy sidebar. On it, the logo is
+drawn in white, with the guide's own colour for "ISO" and the helix. Pass
+`accent` (a hex colour) to recolour the logo for a dark sidebar: dark parts
+of the base logo become white and light parts become the accent colour.
+Without `accent` the logo is left as drawn (black and white).
+"""
 
 import os
 from pathlib import Path
@@ -14,6 +21,7 @@ FONT_CANDIDATES = [
 ]
 
 DEFAULT_SUBTITLE_COLOR = (23, 24, 23)
+DARK_SIDEBAR_SUBTITLE_COLOR = (255, 255, 255)
 
 
 def _find_font():
@@ -23,7 +31,27 @@ def _find_font():
     return None
 
 
-def generate_logo(subtitle, docs_dir=None):
+def _hex_to_rgb(hex_color):
+    hex_color = hex_color.lstrip('#')
+    return tuple(int(hex_color[i:i + 2], 16) for i in (0, 2, 4))
+
+
+def _recolour(img, accent_rgb):
+    """Map each pixel by its lightness: black -> white, white -> accent."""
+    img = img.convert('RGBA')
+    px = img.load()
+    ar, ag, ab = accent_rgb
+    for x in range(img.width):
+        for y in range(img.height):
+            r, g, b, a = px[x, y]
+            if a == 0:
+                continue
+            t = (0.299 * r + 0.587 * g + 0.114 * b) / 255.0
+            px[x, y] = (round(255 + (ar - 255) * t), round(255 + (ag - 255) * t), round(255 + (ab - 255) * t), a)
+    return img
+
+
+def generate_logo(subtitle, accent=None, docs_dir=None):
     if docs_dir is None:
         docs_dir = Path(__file__).parent.parent
     else:
@@ -34,11 +62,13 @@ def generate_logo(subtitle, docs_dir=None):
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
     base = Image.open(base_path).convert('RGBA')
+    if accent:
+        base = _recolour(base, _hex_to_rgb(accent))
     base_w, base_h = base.size
 
     font_path = _find_font()
-    max_text_w = base_w - 40
     font_size = int(base_w * 0.13)
+    max_text_w = base_w - 40
 
     if font_path:
         font = ImageFont.truetype(font_path, font_size)
@@ -63,11 +93,12 @@ def generate_logo(subtitle, docs_dir=None):
     draw = ImageDraw.Draw(canvas)
     text_x = (base_w - text_w) // 2
     text_y = base_h + padding - bbox[1]
-    draw.text((text_x, text_y), subtitle, fill=DEFAULT_SUBTITLE_COLOR, font=font)
+    colour = DARK_SIDEBAR_SUBTITLE_COLOR if accent else DEFAULT_SUBTITLE_COLOR
+    draw.text((text_x, text_y), subtitle, fill=colour, font=font)
 
     canvas.save(out_path)
 
 
 if __name__ == '__main__':
-    from conf import guide_subtitle
-    generate_logo(guide_subtitle)
+    from conf import guide_subtitle, guide_color
+    generate_logo(guide_subtitle, guide_color)

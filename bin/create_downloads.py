@@ -29,9 +29,9 @@ SITE = "https://adviso-glossary.readthedocs.io/"
 LOGO = "docs/_static/images/logo.png"
 SAME_MEANING = {"as above", "same as above", "as above."}
 
-TEAL, TEAL_DARK, TEAL_BG = colors.HexColor("#5E8E8A"), colors.HexColor("#476E6A"), colors.HexColor("#ECF3F2")
+TEAL, TEAL_DARK, TEAL_BG = colors.HexColor("#A9741F"), colors.HexColor("#7E5615"), colors.HexColor("#FBF5EA")
 GREY, GREY_BG = colors.HexColor("#7A8494"), colors.HexColor("#F5F7FA")
-BIO_BG = colors.HexColor("#F1F7F6")
+BIO_BG = colors.HexColor("#FBF5EA")
 AMBER, AMBER_BG = colors.HexColor("#D99A1E"), colors.HexColor("#FFF8EB")
 INK, MUTED, RULE = colors.HexColor("#14171C"), colors.HexColor("#5B6270"), colors.HexColor("#E1E4E8")
 
@@ -90,7 +90,7 @@ def write_tables(rows):
             ws.column_dimensions[chr(64 + i)].width = w
         for c in ws[1]:
             c.font = Font(bold=True, color="FFFFFF")
-            c.fill = PatternFill("solid", fgColor="5E8E8A")
+            c.fill = PatternFill("solid", fgColor="A9741F")
             c.alignment = Alignment(vertical="center", wrap_text=True)
         for row in ws.iter_rows(min_row=2):
             for c in row:
@@ -194,8 +194,8 @@ def write_pdf(rows):
         Paragraph("The examples are drawn from Pathogen Exemplar, the fictional case study used across the advISO Guide Series, in which a regional laboratory sets up a whole-genome sequencing service called Exemplar sequencing. Entries marked <b>Pilot Site Workshop</b> include definitions contributed by participants at the advISO October 2026 Pilot Site Workshop.", S["lead"]),
         Spacer(1, 3 * mm),
         Paragraph(f"Release {rel} · {len(rows)} terms · generated {today}", S["small"]),
-        Paragraph(f'This is a snapshot. The current version, and the forms for suggesting a new term or a change, are at <a href="{SITE}" color="#476E6A">{SITE}</a>.', S["small"]),
-        Paragraph('Shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" color="#476E6A">CC BY-SA 4.0</a>. You are free to share and adapt it, with attribution.', S["small"]),
+        Paragraph(f'This is a snapshot. The current version, and the forms for suggesting a new term or a change, are at <a href="{SITE}" color="#7E5615">{SITE}</a>.', S["small"]),
+        Paragraph('Shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" color="#7E5615">CC BY-SA 4.0</a>. You are free to share and adapt it, with attribution.', S["small"]),
         Spacer(1, 6 * mm),
     ]
 
@@ -208,7 +208,7 @@ def write_pdf(rows):
             current = letter
         tags = []
         if r["_same"]:
-            tags.append('<font color="#476E6A" size="8">  SAME MEANING IN BIOINFORMATICS</font>')
+            tags.append('<font color="#7E5615" size="8">  SAME MEANING IN BIOINFORMATICS</font>')
         if r["Source"]:
             tags.append('<font color="#17A2B8" size="8">  PILOT SITE WORKSHOP</font>')
         head = Paragraph(f'<a name="{re.sub(r"[^a-z0-9]+", "-", r["Term"].lower())}"/>{html.escape(r["Term"])}{"".join(tags)}', S["term"])
@@ -221,7 +221,7 @@ def write_pdf(rows):
         if r["Source"]:
             meta.append(html.escape(r["Source"]))
         if r["_refs"]:
-            meta.append("Ontology: " + ", ".join(f'<a href="{html.escape(l)}" color="#476E6A">{html.escape(n)}</a>' for n, l in r["_refs"]))
+            meta.append("Ontology: " + ", ".join(f'<a href="{html.escape(l)}" color="#7E5615">{html.escape(n)}</a>' for n, l in r["_refs"]))
         for m in meta:
             parts.append(Paragraph(m, S["meta"]))
         story += [KeepTogether(lead + [head] + parts), Spacer(1, 7)]

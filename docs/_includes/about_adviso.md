@@ -12,13 +12,13 @@ The glossary is part of the advISO Guide Series. Each guide covers a different p
     <a class="asp-visit" href="https://adviso-guide-series.readthedocs.io/" target="_blank" rel="noopener">Visit the series &rarr;</a>
   </div>
   <div class="asp-pills">
-    <a class="asp-pill" href="https://adviso-sop-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#3A9E6B"></span>SOP Writing Guide</a>
-    <a class="asp-pill" href="https://adviso-audit-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#BC6A3C"></span>Audit Guide</a>
-    <a class="asp-pill" href="https://adviso-competency-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#8B6FAE"></span>Competency Guide</a>
-    <a class="asp-pill" href="https://adviso-validation-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#5B8BC4"></span>Validation Guide</a>
-    <span class="asp-pill asp-cur" aria-current="page"><span class="asp-dot" style="background:#6A8C86"></span>Glossary of Terms <small>(this guide)</small></span>
+    <a class="asp-pill" href="https://adviso-sop-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#4CB07E"></span>SOP Writing Guide</a>
+    <a class="asp-pill" href="https://adviso-audit-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#E08A3C"></span>Audit Guide</a>
+    <a class="asp-pill" href="https://adviso-competency-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#E0606A"></span>Competency Guide</a>
+    <a class="asp-pill" href="https://adviso-validation-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#5B9BDF"></span>Validation Guide</a>
+    <span class="asp-pill asp-cur" aria-current="page"><span class="asp-dot" style="background:#E3A83E"></span>Glossary of Terms <small>(this guide)</small></span>
   </div>
-  <div class="asp-stripe"><span style="background:#3A9E6B"></span><span style="background:#BC6A3C"></span><span style="background:#8B6FAE"></span><span style="background:#5B8BC4"></span><span style="background:#6A8C86"></span></div>
+  <div class="asp-stripe"><span style="background:#4CB07E"></span><span style="background:#E08A3C"></span><span style="background:#E0606A"></span><span style="background:#5B9BDF"></span><span style="background:#E3A83E"></span></div>
 </div>
 <style>
 .asp { background:#22324A; border-radius:14px; overflow:hidden; box-shadow:0 2px 6px rgba(0,0,0,.15); margin:8px 0 24px; }
