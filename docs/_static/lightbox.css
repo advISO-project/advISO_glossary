@@ -1,0 +1,80 @@
+.document img,
+.rst-content img {
+  cursor: zoom-in;
+}
+
+.px-intro-logo {
+  cursor: default !important;
+}
+
+#img-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(0, 0, 0, 0.85);
+  cursor: zoom-out;
+  align-items: center;
+  justify-content: center;
+}
+
+#img-lightbox.active {
+  display: flex;
+}
+
+#img-lightbox figure {
+  display: inline-flex;
+  flex-direction: column;
+  margin: 0;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  cursor: default;
+}
+
+#img-lightbox img {
+  display: block;
+  max-width: calc(90vw - 32px);
+  max-height: calc(85vh - 90px);
+  object-fit: contain;
+  padding: 16px;
+  margin: 0 auto;
+  box-sizing: content-box;
+  cursor: zoom-out;
+}
+
+#img-lightbox figcaption {
+  width: 0;
+  min-width: 100%;
+  box-sizing: border-box;
+  background: #F3F5F7;
+  border-top: 1px solid #E1E4E8;
+  padding: 10px 16px;
+  color: #555D6A;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: left;
+  font-style: normal;
+}
+
+#img-lightbox figcaption:empty {
+  display: none;
+}
+
+#img-lightbox figcaption p,
+#img-lightbox figcaption .caption-text {
+  margin: 0;
+  font-style: normal;
+}
+
+#img-lightbox figcaption .caption-text > em:first-child {
+  font-style: normal;
+  font-weight: 700;
+  color: #14171C;
+  margin-right: 4px;
+}
+
+#img-lightbox figcaption .headerlink {
+  display: none;
+}
