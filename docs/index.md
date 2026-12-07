@@ -15,12 +15,7 @@ This guide is still under development. Please check back for updates, and feel f
 
 ---
 
-```{include} _includes/guide_series.md
-```
-
----
-
-```{include} _includes/project_partners.md
+```{include} _includes/about_adviso.md
 ```
 
 ```{include} toc.md
