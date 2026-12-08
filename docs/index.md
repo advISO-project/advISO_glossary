@@ -3,8 +3,6 @@
 ```{include} intro.md
 ```
 
----
-
 ```{include} _includes/about_adviso.md
 ```
 

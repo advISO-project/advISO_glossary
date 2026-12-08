@@ -1,0 +1,29 @@
+{% extends "!layout.html" %}
+{#- Guide switcher at the bottom of the sidebar, shared across the advISO Guide Series -#}
+{% block menu %}
+{{ super() }}
+<div class="adv-switch" role="navigation" aria-label="advISO Guide Series">
+  <p class="adv-switch-h"><span>advISO Guide Series</span><a href="https://adviso-guide-series.readthedocs.io/">All guides &rarr;</a></p>
+  <ul>
+    <li><a href="https://adviso-sop-guide.readthedocs.io/"><i style="background:#65C27C"></i>SOP Writing Guide</a></li>
+    <li><a href="https://adviso-audit-guide.readthedocs.io/"><i style="background:#D7A035"></i>Audit Guide</a></li>
+    <li><a href="https://adviso-competency-guide.readthedocs.io/"><i style="background:#F4877F"></i>Competency Guide</a></li>
+    <li><a href="https://adviso-validation-guide.readthedocs.io/"><i style="background:#6EADFE"></i>Validation Guide</a></li>
+    <li class="adv-cur"><a href="{{ pathto(root_doc) }}"><i style="background:#C592EA"></i>Glossary of Terms<small>this guide</small></a></li>
+    <li class="adv-soon"><span><i style="background:#00C3CC"></i>Good Coding Practice<small>coming soon</small></span></li>
+  </ul>
+</div>
+<style>
+.adv-switch { margin:22px 0 18px; padding:14px 0 0; border-top:1px solid rgba(255,255,255,.12); }
+.adv-switch-h { display:flex; justify-content:space-between; align-items:baseline; padding:0 1.618em; margin:0 0 6px; font-size:11.5px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:#82B1E0; }
+.adv-switch-h a { text-transform:none; letter-spacing:0; font-weight:600; font-size:12px; color:#AEBBCC !important; }
+.adv-switch-h a:hover { color:#fff !important; }
+.adv-switch ul { list-style:none; margin:0; padding:0; }
+.adv-switch li a, .adv-switch li > span { display:flex; align-items:center; gap:9px; padding:5px 1.618em; font-size:13.5px; color:#C9D4E2; }
+.adv-switch li a:hover { background:#2C3E59; color:#fff; }
+.adv-switch i { width:9px; height:9px; border-radius:50%; flex:0 0 9px; }
+.adv-switch small { margin-left:auto; font-size:11px; color:#7F8DA3; }
+.adv-switch .adv-cur a { color:#fff; font-weight:700; background:rgba(255,255,255,.06); }
+.adv-switch .adv-soon > span { color:#7F8DA3; }
+</style>
+{% endblock %}
