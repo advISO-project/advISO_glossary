@@ -13,16 +13,26 @@ authors:
     organisation: Public Health Wales
 
 maintainers:
-  - name: advISO Project
-    github: advISO-project
+  - name: Amy Gaskin
+    github: aegaskin
+    organisation: Public Health Wales
   - name: Ash Sendell-Price
     github: ASendellPrice
+    organisation: Public Health Wales
 
 contributors:
-  - name: advISO Project
-    github: advISO-project
+  - name: Amy Gaskin
+    github: aegaskin
+    organisation: Public Health Wales
   - name: Ash Sendell-Price
     github: ASendellPrice
+    organisation: Public Health Wales
+  - name: Dominique Anderson
+    github: Dominique0804
+    organisation: SANBI
+  - name: Sibongiseni Msipa
+    github: Lateyshia
+    organisation: SANBI
 
 # Thanks to groups who are not listed individually above.
 acknowledgements:
