@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" font-family="Lato, 'Helvetica Neue', Arial, sans-serif">
+<title>The ISO 15189 temple, with this guide highlighted</title>
+<polygon points="260,10 504,82 16,82" fill="#22324A"/>
+<text x="260" y="68" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">ISO 15189</text>
+<rect x="12" y="82" width="496" height="6" fill="#17233A"/>
+<rect x="22" y="88" width="476" height="30" fill="#F9F2FF" stroke="#C592EA" stroke-width="3"/>
+<text x="260" y="108" font-size="14" font-weight="bold" fill="#774E94" text-anchor="middle">Glossary of Terms</text>
+<rect x="27" y="126" width="110" height="9" rx="2" fill="#DDE1E6"/>
+<rect x="34" y="135" width="96" height="98" fill="#F5F6F8" stroke="#DDE1E6" stroke-width="1"/>
+<text x="82.0" y="176" font-size="13" font-weight="bold" fill="#9AA1AC" text-anchor="middle">Process</text>
+<text x="82.0" y="193" font-size="13" font-weight="bold" fill="#9AA1AC" text-anchor="middle">documentation</text>
+<rect x="27" y="233" width="110" height="9" rx="2" fill="#DDE1E6"/>
+<rect x="147" y="126" width="110" height="9" rx="2" fill="#DDE1E6"/>
+<rect x="154" y="135" width="96" height="98" fill="#F5F6F8" stroke="#DDE1E6" stroke-width="1"/>
+<text x="202.0" y="176" font-size="13" font-weight="bold" fill="#9AA1AC" text-anchor="middle">Training and</text>
+<text x="202.0" y="193" font-size="13" font-weight="bold" fill="#9AA1AC" text-anchor="middle">competency</text>
+<rect x="147" y="233" width="110" height="9" rx="2" fill="#DDE1E6"/>
+<rect x="267" y="126" width="110" height="9" rx="2" fill="#DDE1E6"/>
+<rect x="274" y="135" width="96" height="98" fill="#F5F6F8" stroke="#DDE1E6" stroke-width="1"/>
+<text x="322.0" y="176" font-size="13" font-weight="bold" fill="#9AA1AC" text-anchor="middle">Validation and</text>
+<text x="322.0" y="193" font-size="13" font-weight="bold" fill="#9AA1AC" text-anchor="middle">verification</text>
+<rect x="267" y="233" width="110" height="9" rx="2" fill="#DDE1E6"/>
+<rect x="387" y="126" width="110" height="9" rx="2" fill="#DDE1E6"/>
+<rect x="394" y="135" width="96" height="98" fill="#F5F6F8" stroke="#DDE1E6" stroke-width="1"/>
+<text x="442.0" y="184" font-size="13" font-weight="bold" fill="#9AA1AC" text-anchor="middle">Audit</text>
+<rect x="387" y="233" width="110" height="9" rx="2" fill="#DDE1E6"/>
+<rect x="20" y="242" width="480" height="28" fill="#3A4B66"/>
+<text x="260" y="261" font-size="13.5" fill="#D6DEE9" text-anchor="middle"><tspan font-weight="bold" fill="#fff">Risk management</tspan></text>
+<rect x="6" y="270" width="508" height="14" rx="3" fill="#22324A"/>
+</svg>

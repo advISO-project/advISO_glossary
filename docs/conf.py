@@ -182,6 +182,13 @@ _settings_path = os.path.join(os.path.dirname(__file__), '_brand_assets', '_sett
 with open(_settings_path, 'w') as _f:
     _f.write(f'<p>Current settings: subtitle <strong>"{guide_subtitle}"</strong>, colour <span style="display:inline-block;width:14px;height:14px;background:{guide_color};border-radius:3px;vertical-align:middle;margin-right:4px;border:1px solid #ccc;"></span><strong>{guide_color}</strong>, on the shared navy sidebar.</p>')
 
+# -- Landing page banner: release number and development status ---------------
+
+with open(os.path.join(os.path.dirname(__file__), '_static', 'landing.css'), 'w') as _f:
+    _f.write(f'.gh-rel::before {{ content: "Release {release}"; }}\n'
+             f'.gh-dev {{ display: {"inline-block" if under_development else "none"}; }}\n')
+html_css_files.append('landing.css')
+
 # -- Custom config values ----------------------------------------------------
 
 def setup(app):

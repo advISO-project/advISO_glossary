@@ -1,0 +1,2 @@
+.gh-rel::before { content: "Release 1.0.0"; }
+.gh-dev { display: none; }
