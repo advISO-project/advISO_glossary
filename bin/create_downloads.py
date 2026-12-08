@@ -108,7 +108,7 @@ def write_tables(rows):
             "advISO Glossary of Terms",
             f"Release {release()}, downloaded version generated {date.today():%d %B %Y}.",
             f"The current version is at {SITE}",
-            "Examples are drawn from Pathogen Exemplar, the fictional case study used across the advISO Guide Series.",
+            "Examples are drawn from Pathogen Exemplar, the fictional worked example used across the advISO Guide Series.",
             "Entries with a Source include contributions from the advISO October 2026 Pilot Site Workshop.",
             "Entries with the Status \"Draft for review\" are proposed terms not yet reviewed by the advISO team; their wording may change.",
             "Shared under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
@@ -197,7 +197,7 @@ def write_pdf(rows):
     story += [
         Paragraph("advISO Glossary of Terms", S["title"]), Spacer(1, 4 * mm),
         Paragraph("A shared glossary of ISO 15189 terms, each with what it means in the laboratory alongside what it means for bioinformatics, giving wet laboratory and bioinformatics staff a common language.", S["lead"]),
-        Paragraph("The examples are drawn from Pathogen Exemplar, the fictional case study used across the advISO Guide Series, in which a regional laboratory sets up a whole-genome sequencing service called Exemplar sequencing. Entries marked <b>Pilot Site Workshop</b> include definitions contributed by participants at the advISO October 2026 Pilot Site Workshop.", S["lead"]),
+        Paragraph("The examples are drawn from Pathogen Exemplar, the fictional worked example used across the advISO Guide Series, in which a regional laboratory sets up a whole-genome sequencing service called Exemplar sequencing. Entries marked <b>Pilot Site Workshop</b> include definitions contributed by participants at the advISO October 2026 Pilot Site Workshop.", S["lead"]),
         Spacer(1, 3 * mm),
         Paragraph(f"Release {rel} · {sum(not r['_draft'] for r in rows)} terms and {sum(r['_draft'] for r in rows)} draft terms · generated {today}", S["small"]),
         Paragraph("Entries marked <b>Draft for review</b> are proposed terms that have not yet been reviewed by the advISO team, and their wording may change.", S["small"]),

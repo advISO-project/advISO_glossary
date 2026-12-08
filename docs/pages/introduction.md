@@ -6,14 +6,14 @@
 
 - ISO 15189 was written for the wet laboratory, so many of its terms describe instruments, reagents and specimens rather than pipelines, data and software.
 - When a service runs end to end across several teams, each team needs to understand these terms in the same way.
-- The glossary gives each term a definition, a bioinformatics translation and examples from the Pathogen Exemplar case study.
+- The glossary gives each term a definition, a bioinformatics translation and examples from Pathogen Exemplar, the worked example used across the series.
 ```
 
 ## Why a glossary of terms?
 
 In clinical and public health laboratories, the language of bioinformatics often differs from that of the wet laboratory. Wet laboratory terms describe physical procedures, instruments and biological materials, while bioinformatics works with computational workflows, data and software. Standards such as [ISO 15189](https://www.iso.org/standard/76677.html) were written with the wet laboratory in mind, so their terms do not always carry across directly.
 
-This matters most where the work of different teams meets. A genomics service is end to end: a sample is received, sequenced, analysed and reported by different teams, each relying on the work of the one before. If those teams use the same word to mean different things, such as a *control*, a *calibration* or a *validated* change, the gap can go unnoticed until an assessor asks, or a result is wrong. The Pathogen Exemplar case study below shows where these handoffs fall in a typical service.
+This matters most where the work of different teams meets. A genomics service is end to end: a sample is received, sequenced, analysed and reported by different teams, each relying on the work of the one before. If those teams use the same word to mean different things, such as a *control*, a *calibration* or a *validated* change, the gap can go unnoticed until an assessor asks, or a result is wrong. The Pathogen Exemplar worked example below shows where these handoffs fall in a typical service.
 
 The glossary sets out how each term is used in ISO 15189 and the related standards, and what it means for bioinformatics, so that wet laboratory staff, bioinformaticians, clinical scientists and quality teams can work from the same understanding.
 
@@ -21,13 +21,27 @@ The glossary sets out how each term is used in ISO 15189 and the related standar
 
 (case-study)=
 
-## The Pathogen Exemplar case study
+## The Pathogen Exemplar worked example
 
 ```{raw} html
-<div class="cs-intro">
-  <img src="../_static/images/exemplar_logo.svg" alt="Pathogen Exemplar: an advISO case study" class="cs-logo">
-  <p>A few years ago, a pathogen known as Pathogen Exemplar began causing outbreaks of serious infection across the region. Strains resistant to the first-line treatment soon began to spread, and existing resistance testing took weeks. The regional laboratory was asked to set up <b>Exemplar sequencing</b>, a whole-genome sequencing service that predicts resistance within days and assigns each sample to a lineage.</p>
-  <p class="cs-note">Pathogen Exemplar and the Exemplar sequencing service are not real. They are the case study used across the advISO Guide Series, and the examples in this glossary are drawn from it.</p>
+<div class="wx">
+  <div class="wx-h"><span class="wx-tag">Worked example</span><span>Used throughout this glossary</span></div>
+  <div class="wx-top">
+    <img src="../_static/images/exemplar_logo.svg" alt="Pathogen Exemplar: an advISO worked example" class="wx-logo">
+    <p class="wx-lead">A fictional pathogen, and the whole-genome sequencing service a regional laboratory sets up to track its drug-resistant strains.</p>
+  </div>
+  <div class="wx-story">
+    <p>A few years ago, a pathogen known as Pathogen Exemplar began causing outbreaks of serious infection across the region. Strains resistant to the first-line treatment soon began to spread, and existing resistance testing took weeks. The regional laboratory was asked to set up <b>Exemplar sequencing</b>, a whole-genome sequencing service that predicts resistance within days and assigns each sample to a lineage.</p>
+  </div>
+  <dl class="wx-facts">
+    <div><dt>The test</dt><dd>Whole-genome sequencing for resistance prediction and lineage assignment</dd></div>
+    <div><dt>Platform</dt><dd>Illumina MiSeq i100</dd></div>
+    <div><dt>Laboratory</dt><dd>Clinical pathogen genomics, accredited to ISO 15189</dd></div>
+    <div><dt>Teams</dt><dd>Sample reception, wet laboratory, bioinformatics, clinical scientists</dd></div>
+    <div><dt>Sample journey</dt><dd>Ten steps, from request to report</dd></div>
+    <div><dt>In this glossary</dt><dd>Examples of each term in use, in the laboratory and in bioinformatics</dd></div>
+  </dl>
+  <p class="wx-note"><span class="wx-fic">Fictional</span>Pathogen Exemplar and the Exemplar sequencing service are not real. They are the worked example used across the advISO Guide Series, and the examples in this glossary are drawn from it.</p>
 </div>
 ```
 
@@ -113,14 +127,10 @@ Each term in the {ref}`glossary <glossary>` shows its name and a one-line summar
 
 Use the search box at the top of the glossary to search definitions and examples as well as term names, or jump to a letter with the A–Z bar.
 
-The examples in each entry are drawn from the {ref}`Pathogen Exemplar case study <case-study>` above. Entries marked <span class="gl-badge gl-badge-ws">Pilot Site Workshop</span> include definitions contributed by participants at the advISO October 2026 Pilot Site Workshop.
+The examples in each entry are drawn from the {ref}`Pathogen Exemplar worked example <case-study>` above. Entries marked <span class="gl-badge gl-badge-ws">Pilot Site Workshop</span> include definitions contributed by participants at the advISO October 2026 Pilot Site Workshop.
 
 ```{raw} html
 <style>
-.cs-intro { background:#F9F2FF; border-radius:12px; padding:20px 24px; margin:8px 0 20px; }
-.rst-content .cs-intro img.cs-logo, .cs-logo { display:block; width:360px; max-width:85%; height:auto; margin:0 0 14px; }
-.cs-intro p { margin:0 0 10px !important; }
-.cs-note { color:#555D6A; font-style:italic; font-size:95%; margin:0 !important; }
 .cs-teams { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:12px 0 18px; }
 .cs-team { border:1px solid #E1E4E8; border-top:4px solid var(--c); border-radius:8px; padding:10px 14px; background:#fff; }
 .cs-team b { display:block; color:var(--c); margin-bottom:2px; }

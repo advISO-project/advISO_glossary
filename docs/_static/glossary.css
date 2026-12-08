@@ -62,3 +62,22 @@ mark.gl-hit { background: #EBDDF7; padding: 0; }
 .gl-downloads a:hover { background:#774E94; color:#fff !important; }
 .gl-badge-ws { background:#E8F1F8; color:#1D6492; border:1px solid #C6DCEC; }
 p .gl-badge { font-size:12px; vertical-align:1px; }
+
+/* ---- Worked example card: the Pathogen Exemplar introduction, same pattern in every advISO guide ---- */
+.wx { background:#fff; border:1px solid var(--wx-line); border-radius:12px; overflow:hidden; margin:8px 0 26px; }
+.wx-h { display:flex; align-items:center; gap:10px; background:var(--wx-t); border-bottom:1px solid var(--wx-line); padding:10px 22px; font-size:12px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--wx-d); }
+.wx-tag { background:var(--wx-d); color:#fff; border-radius:10px; padding:2px 9px; font-size:10.5px; letter-spacing:.08em; }
+.wx-top { display:flex; align-items:center; gap:26px; padding:22px 24px 6px; }
+.rst-content .wx img.wx-logo, .wx-logo { width:320px; flex:0 0 320px; max-width:100%; height:auto; margin:0; }
+.rst-content p.wx-lead { font-size:112%; line-height:1.5; color:#14171C; margin:0 !important; padding-left:24px; border-left:1px solid #E3E6EA; }
+.wx-story { padding:10px 24px 4px; }
+.rst-content .wx-story p { margin:0 0 10px !important; line-height:1.65; }
+.wx-facts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:6px 24px 16px !important; }
+.wx-facts > div { background:#F7F8FA; border-radius:8px; padding:10px 12px; }
+.rst-content .wx-facts dt { font-weight:700; font-size:11.5px; color:var(--wx-d); text-transform:uppercase; letter-spacing:.05em; margin:0 0 2px !important; padding:0 !important; background:none !important; border:0 !important; }
+.rst-content .wx-facts dd { margin:0 !important; font-size:93%; line-height:1.45; color:#30353D; }
+.rst-content p.wx-note { display:flex; gap:10px; align-items:baseline; border-top:1px solid #EEF0F3; padding:12px 24px; margin:0 !important; font-size:92%; color:#555D6A; }
+.wx-fic { flex:none; font-size:10.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#555D6A; border:1px solid #CDD2D9; border-radius:10px; padding:1px 8px; }
+@media (max-width:720px) { .wx-top { flex-direction:column; align-items:flex-start; } .rst-content p.wx-lead { border-left:0; padding-left:0; } .wx-facts { grid-template-columns:1fr 1fr; } }
+
+.wx { --wx-d:#5E3D76; --wx-t:#F9F2FF; --wx-line:#E6D9F2; }

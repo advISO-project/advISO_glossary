@@ -94,7 +94,7 @@ with open(output_md, "w") as f:
     f.write(
         "Each entry gives the meaning of the term in an ISO 15189 laboratory alongside "
         "what it means for bioinformatics. The examples are drawn from "
-        "{ref}`Pathogen Exemplar <case-study>`, the fictional case study used across the "
+        "{ref}`Pathogen Exemplar <case-study>`, the fictional worked example used across the "
         "advISO Guide Series.\n\n"
     )
     f.write(

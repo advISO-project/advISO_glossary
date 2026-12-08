@@ -2,7 +2,7 @@
 
 # Glossary of ISO terms
 
-Each entry gives the meaning of the term in an ISO 15189 laboratory alongside what it means for bioinformatics. The examples are drawn from {ref}`Pathogen Exemplar <case-study>`, the fictional case study used across the advISO Guide Series.
+Each entry gives the meaning of the term in an ISO 15189 laboratory alongside what it means for bioinformatics. The examples are drawn from {ref}`Pathogen Exemplar <case-study>`, the fictional worked example used across the advISO Guide Series.
 
 Entries marked <span class='gl-badge gl-badge-ws'>Pilot Site Workshop</span> include definitions contributed by participants at the advISO October 2026 Pilot Site Workshop.
 
