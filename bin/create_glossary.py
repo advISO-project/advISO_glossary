@@ -91,6 +91,16 @@ rows.sort(key=lambda r: r[0].lower())
 with open(output_md, "w") as f:
     f.write("(glossary)=\n\n")
     f.write("# Glossary of ISO terms\n\n")
+    # Key numbers, counted from the spreadsheet so they stay correct
+    n_pub = sum(1 for _, r in rows if not r["_draft"])
+    n_draft = sum(1 for _, r in rows if r["_draft"])
+    tiles = [(n_pub, "ISO 15189 terms, each translated for bioinformatics")]
+    if include_drafts:
+        tiles.append((n_draft, "draft terms open for review"))
+    tiles.append((3, "download formats: PDF, Excel and CSV"))
+    f.write("```{raw} html\n<div class=\"adv-stats\">"
+            + "".join(f"\n  <div><b>{n}</b><span>{d}</span></div>" for n, d in tiles)
+            + "\n</div>\n```\n\n")
     f.write(
         "Each entry gives the meaning of the term in an ISO 15189 laboratory alongside "
         "what it means for bioinformatics. The examples are drawn from "

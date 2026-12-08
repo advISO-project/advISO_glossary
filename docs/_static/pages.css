@@ -64,3 +64,23 @@ body:has(.adv-pb) .rst-content .document h1:first-of-type { position:absolute; w
 /* Inline code: neutral, not the theme's red */
 .rst-content code.literal, .rst-content tt.literal { color:#30353D !important; background:#F3F5F7 !important; border:1px solid #E6E8EB !important; border-radius:4px; padding:1px 5px !important; font-size:84% !important; }
 .rst-content a code.literal { color:var(--g-deep) !important; }
+
+/* ---- On this page, key points and key-number tiles ---- */
+.adv-otp { background:#fff; border:1px solid #E3E6EA; border-radius:12px; padding:12px 18px 10px; margin:-8px 0 26px; }
+.rst-content p.adv-otp-h, .rst-content p.adv-kp-h { font-size:11.5px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--g-deep); margin:0 0 6px !important; }
+.rst-content .adv-otp ol { columns:2; column-gap:28px; margin:0 !important; padding:0 0 0 22px !important; }
+.rst-content .adv-otp li { list-style:decimal !important; margin:0 0 4px !important; break-inside:avoid; font-size:14.5px; line-height:1.45; }
+.rst-content .adv-otp li::marker { color:var(--g-deep); font-weight:700; font-size:13px; }
+.rst-content .adv-otp a { color:#30353D; text-decoration:none; }
+.rst-content .adv-otp a:hover { color:var(--g-deep); text-decoration:underline; }
+.adv-kp { background:color-mix(in srgb, var(--g-bright) 9%, white); border:1px solid color-mix(in srgb, var(--g-bright) 35%, white); border-radius:12px; padding:14px 20px 6px; margin:34px 0 0; }
+.rst-content .adv-kp ul { margin:0 0 8px !important; padding-left:20px !important; }
+.rst-content .adv-kp ul li { list-style:disc !important; }
+.rst-content .adv-kp li p { margin:0 !important; }
+.rst-content .adv-kp li { margin-bottom:4px; }
+.rst-content .adv-kp p { margin:0 0 8px; }
+.adv-stats { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:4px 0 22px; }
+.adv-stats > div { background:#fff; border:1px solid #E3E6EA; border-radius:10px; padding:12px 16px; display:flex; gap:12px; align-items:center; }
+.adv-stats b { font-family:"Roboto Slab", Georgia, serif; font-size:32px; line-height:1; color:var(--g-deep); }
+.adv-stats span { font-size:13.5px; line-height:1.4; color:#404040; }
+@media (max-width:720px) { .rst-content .adv-otp ol { columns:1; } .adv-stats { grid-template-columns:1fr; } }

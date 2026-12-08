@@ -7,10 +7,15 @@ it adds to the template context:
   adv_sec      {'num', 'total', 'summary', 'color'} for the page's top-level section, or None
   adv_prev     {'title', 'link', 'num', 'color'} for the previous page, or None
   adv_next     the same for the next page
+  adv_toc      [(title, anchor)] for the page's main sections, when there are three or more
+  adv_keypoints  HTML of the page's "In brief" list, repeated as "Key points" at the end
 """
 
+import copy
 import os
 import re
+
+from docutils import nodes
 
 ITEM = re.compile(r'<a href="(pages/[^"]+)\.html"><span class="gh-n" style="background:(#[0-9A-Fa-f]{6})">(\d+)</span>'
                   r'<span><b>(.*?)</b><small>(.*?)</small>')
@@ -44,7 +49,8 @@ def _page_context(app, pagename, templatename, context, doctree):
     if top:
         s = secs[top]
         sec = {'num': s['num'], 'total': total, 'color': s['color'],
-               'summary': s['summary'] if top == pagename else ''}
+               'summary': s['summary'] if top == pagename else '',
+               'parent': '' if top == pagename else s['title']}
     context['adv_sec'] = sec
 
     def card(key, idx):
@@ -58,8 +64,44 @@ def _page_context(app, pagename, templatename, context, doctree):
                 'num': secs[t]['num'] if t and t == doc else None,
                 'color': secs[t]['color'] if t else None}
 
+    context['adv_toc'] = _toc(doctree) if pagename != app.config.root_doc else []
+    context['adv_keypoints'] = _keypoints(app, doctree) if pagename != app.config.root_doc else ''
     context['adv_prev'] = card('prev', 1)
     context['adv_next'] = card('next', 2)
+
+
+def _toc(doctree):
+    if doctree is None:
+        return []
+    top = next(iter(doctree.findall(nodes.section)), None)
+    if top is None:
+        return []
+    out = []
+    for sec in top.children:
+        if isinstance(sec, nodes.section) and sec.get('ids'):
+            title = sec.next_node(nodes.title)
+            if title is not None:
+                out.append((title.astext(), sec['ids'][0]))
+    return out if len(out) >= 3 else []
+
+
+def _keypoints(app, doctree):
+    if doctree is None:
+        return ''
+    for adm in doctree.findall(nodes.admonition):
+        title = adm.next_node(nodes.title)
+        if title is not None and title.astext().strip().lower() == 'in brief':
+            box = nodes.container()
+            for child in adm.children:
+                if not isinstance(child, nodes.title):
+                    box += copy.deepcopy(child)
+            try:
+                html = app.builder.render_partial(box)['fragment']
+                # The recap sits at the end of the page, so 'below' no longer applies
+                return html.replace(' provided below.', ' provided on this page.').replace(' below.', ' on this page.')
+            except Exception:
+                return ''
+    return ''
 
 
 def _init(app):
