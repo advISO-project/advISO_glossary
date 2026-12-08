@@ -23,8 +23,8 @@ sidebar_color = '#22324A'
 
 # This guide's colour: a bright tone for the dark sidebar, logo and button,
 # and a deeper tone for accents on the page.
-guide_color = '#E3A83E'
-guide_color_deep = '#A9741F'
+guide_color = '#C592EA'
+guide_color_deep = '#774E94'
 
 github_repo = 'https://github.com/advISO-project/advISO_glossary'
 
