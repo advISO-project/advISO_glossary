@@ -1,4 +1,9 @@
 {% extends "!layout.html" %}
+{#- Guide colours for the shared page styles, set here so they are always present -#}
+{% block extrahead %}
+{{ super() }}
+<style>:root { --g-bright: {{ guide_color }}; --g-deep: {{ guide_color_deep }}; }</style>
+{% endblock %}
 {#- Guide switcher at the bottom of the sidebar, shared across the advISO Guide Series -#}
 {% block menu %}
 {{ super() }}

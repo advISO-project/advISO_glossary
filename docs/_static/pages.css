@@ -23,3 +23,44 @@ body:has(.adv-pb) .rst-content .document h1:first-of-type { position:absolute; w
 .adv-pn-n { flex:0 0 30px; height:30px; border-radius:50%; color:#fff; font-weight:700; font-size:13px; display:flex; align-items:center; justify-content:center; }
 .adv-pn-arrow { flex:0 0 auto; font-size:20px; color:var(--g-deep); }
 @media (max-width:720px) { .adv-pn { grid-template-columns:1fr; } .adv-pn-next { grid-column:1; } .rst-content p.rst-content p.adv-pb-t { font-size:23px; } }
+
+/* ---- Shared components: the same cards, tables, buttons, boxes and code across the advISO guides ---- */
+
+/* Cards and dropdowns (sphinx-design): one border, radius and header colour.
+   Coloured accent borders set by a guide still win, because they use !important. */
+:root { --sd-color-card-border: #E3E6EA; --sd-color-card-header: #F7F8FA; }
+.rst-content .sd-card { border-radius:12px !important; }
+.rst-content details.sd-dropdown { border-radius:12px !important; overflow:hidden; }
+.rst-content .sd-card-header { border-bottom-color:#EEF0F3 !important; }
+
+/* Tables: white, rounded, a light header row and hairline rules */
+.rst-content table.docutils { border:1px solid #E3E6EA !important; border-radius:10px; border-collapse:separate !important; border-spacing:0; overflow:hidden; background:#fff; margin-bottom:20px; }
+.rst-content table.docutils thead th { background:#F3F6FA !important; color:#14171C; font-weight:700; border:0 !important; border-bottom:1px solid #E3E6EA !important; }
+.rst-content table.docutils td, .rst-content table.docutils tbody th { border:0 !important; border-top:1px solid #EEF0F3 !important; background:#fff !important; }
+.rst-content table.docutils tbody tr:first-child td { border-top:0 !important; }
+.rst-content table.docutils tbody tr:hover td { background:#FAFBFC !important; }
+.rst-content table.docutils td + td, .rst-content table.docutils th + th { border-left:1px solid #F1F2F4 !important; }
+.wy-table-responsive { margin-bottom:20px; }
+.wy-table-responsive table.docutils { margin-bottom:0; }
+
+/* Buttons (sphinx-design): guide colour, rounded, bold */
+.rst-content .sd-btn { border-radius:8px !important; font-weight:700 !important; padding:8px 16px !important; }
+.rst-content .sd-btn-primary, .rst-content .sd-btn-primary:visited { background-color:var(--g-deep) !important; border-color:var(--g-deep) !important; color:#fff !important; }
+.rst-content .sd-btn-primary:hover { filter:brightness(.9); }
+.rst-content .sd-btn-outline-primary, .rst-content .sd-btn-outline-primary:visited { background:#fff !important; color:var(--g-deep) !important; border-color:color-mix(in srgb, var(--g-deep) 45%, white) !important; }
+.rst-content .sd-btn-outline-primary:hover { background:color-mix(in srgb, var(--g-bright) 10%, white) !important; }
+.rst-content .sd-btn .sd-octicon { fill:currentColor; }
+
+/* Boxes (admonitions): rounded, no shadow */
+.rst-content .admonition, .rst-content .note, .rst-content .warning, .rst-content .attention, .rst-content .important, .rst-content .seealso { border-radius:10px; overflow:hidden; box-shadow:none; }
+
+/* Figures: image and caption in one card */
+.rst-content figure { border:1px solid #E3E6EA; border-radius:12px; overflow:hidden; background:#fff; margin:1.2em auto 1.6em !important; }
+.rst-content figure > a, .rst-content figure > img { display:block; padding:14px 14px 10px; }
+.rst-content figure img { display:block; margin:0 auto !important; }
+.rst-content figure figcaption { background:#F7F8FA; border-top:1px solid #EEF0F3; padding:9px 14px; margin:0 !important; text-align:left; font-style:normal; font-size:14px; line-height:1.5; color:#555D6A; }
+.rst-content figure figcaption p { margin:0 !important; }
+
+/* Inline code: neutral, not the theme's red */
+.rst-content code.literal, .rst-content tt.literal { color:#30353D !important; background:#F3F5F7 !important; border:1px solid #E6E8EB !important; border-radius:4px; padding:1px 5px !important; font-size:84% !important; }
+.rst-content a code.literal { color:var(--g-deep) !important; }
