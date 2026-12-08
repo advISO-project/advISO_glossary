@@ -27,3 +27,28 @@
 .adv-switch .adv-soon > span { color:#7F8DA3; }
 </style>
 {% endblock %}
+
+{#- Page banner (top) and next/previous cards (bottom) on every page except the landing page -#}
+{% block document %}
+{%- if pagename != root_doc %}
+<div class="adv-pb{% if not adv_sec %} adv-pb-solo{% endif %}">
+  <div class="adv-pb-in">
+    <p class="adv-pb-k"><span>{{ guide_label }}</span>{% if adv_sec %}<span class="adv-pb-sec">Section {{ adv_sec.num }} of {{ adv_sec.total }}</span>{% endif %}</p>
+    <p class="adv-pb-t">{{ title|striptags|e }}</p>
+    {%- if adv_sec and adv_sec.summary %}<p class="adv-pb-s">{{ adv_sec.summary }}</p>{% endif %}
+  </div>
+  <div class="adv-pb-bar"><span style="width:{% if adv_sec %}{{ (100 * adv_sec.num / adv_sec.total)|round|int }}{% else %}100{% endif %}%"></span></div>
+</div>
+{%- endif %}
+{{ super() }}
+{%- if adv_prev or adv_next %}
+<nav class="adv-pn" aria-label="Previous and next pages">
+  {%- if adv_prev %}
+  <a class="adv-pn-c adv-pn-prev" href="{{ adv_prev.link|e }}" rel="prev"><span class="adv-pn-arrow">&larr;</span>{% if adv_prev.num %}<span class="adv-pn-n" style="background:{{ adv_prev.color }}">{{ adv_prev.num }}</span>{% endif %}<span><small>Previous</small><b>{{ adv_prev.title|striptags|e }}</b></span></a>
+  {%- endif %}
+  {%- if adv_next %}
+  <a class="adv-pn-c adv-pn-next" href="{{ adv_next.link|e }}" rel="next"><span><small>Next</small><b>{{ adv_next.title|striptags|e }}</b></span>{% if adv_next.num %}<span class="adv-pn-n" style="background:{{ adv_next.color }}">{{ adv_next.num }}</span>{% endif %}<span class="adv-pn-arrow">&rarr;</span></a>
+  {%- endif %}
+</nav>
+{%- endif %}
+{% endblock %}

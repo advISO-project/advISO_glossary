@@ -185,11 +185,16 @@ with open(_settings_path, 'w') as _f:
 # -- Landing page banner: release number and development status ---------------
 
 with open(os.path.join(os.path.dirname(__file__), '_static', 'landing.css'), 'w') as _f:
-    _f.write(f'.gh-rel::before {{ content: "Release {release}"; }}\n'
+    _f.write(f':root {{ --g-bright: {guide_color}; --g-deep: {guide_color_deep}; }}\n'
+             f'.gh-rel::before {{ content: "Release {release}"; }}\n'
              f'.gh-dev {{ display: {"inline-block" if under_development else "none"}; }}\n')
 html_css_files.append('landing.css')
+html_css_files.append('pages.css')
+html_context['guide_label'] = guide_subtitle
 
 # -- Custom config values ----------------------------------------------------
 
 def setup(app):
+    from page_nav import setup_page_nav
+    setup_page_nav(app)
     app.add_config_value('under_development', False, 'env')
