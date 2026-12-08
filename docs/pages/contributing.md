@@ -93,19 +93,19 @@ Thank you for helping to make ISO 15189 terms clearer for everyone who works acr
 ```{raw} html
 <style>
 .ct-actions { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:16px 0 22px; }
-.rst-content a.ct-action, a.ct-action { display:flex; flex-direction:column; gap:8px; border:1px solid #EEDDBF; border-radius:12px; padding:16px 18px; background:#FBF5EA; color:inherit !important; text-decoration:none !important; transition:transform .15s, box-shadow .15s; }
+.rst-content a.ct-action, a.ct-action { display:flex; flex-direction:column; gap:8px; border:1px solid #E6D9F2; border-radius:12px; padding:16px 18px; background:#F9F2FF; color:inherit !important; text-decoration:none !important; transition:transform .15s, box-shadow .15s; }
 a.ct-action:hover { transform:translateY(-2px); box-shadow:0 6px 14px rgba(0,0,0,.12); }
-.ct-icon { width:34px; height:34px; border-radius:50%; background:#A9741F; color:#fff; font-weight:700; font-size:20px; display:flex; align-items:center; justify-content:center; }
+.ct-icon { width:34px; height:34px; border-radius:50%; background:#774E94; color:#fff; font-weight:700; font-size:20px; display:flex; align-items:center; justify-content:center; }
 .ct-text b { display:block; font-size:110%; color:#14171C; margin-bottom:2px; }
 .ct-text span { color:#404040; font-size:95%; }
-.ct-go { margin-top:auto; font-weight:600; color:#7E5615; }
+.ct-go { margin-top:auto; font-weight:600; color:#5E3D76; }
 .ct-parts { display:flex; flex-direction:column; gap:8px; margin:12px 0 18px; }
 .ct-part { border:1px solid #E1E4E8; border-left:4px solid #C9CED6; border-radius:8px; padding:10px 14px; background:#fff; }
 .ct-part b { display:block; color:#14171C; margin-bottom:2px; }
 .ct-part span { color:#404040; font-size:95%; }
 .ct-lab { background:#F5F7FA; border-left-color:#7A8494; }
 .ct-bio { background:#F1F7F6; border-left-color:#4E8A85; }
-.ct-conf { background:#FFF8EB; border-color:#F1DFB8; border-left-color:#D99A1E; }
+.ct-conf { background:#F9F2FF; border-color:#E6D9F2; border-left-color:#774E94; }
 .ct-dodont { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0 18px; }
 .ct-do, .ct-dont { border-radius:8px; padding:10px 14px 4px; border:1px solid #E1E4E8; background:#fff; }
 .ct-do { border-top:4px solid #2E8A5B; }
@@ -116,8 +116,8 @@ a.ct-action:hover { transform:translateY(-2px); box-shadow:0 6px 14px rgba(0,0,0
 .rst-content .ct-dodont ul li { font-size:95%; margin-bottom:4px; }
 .rst-content ol.ct-steps, ol.ct-steps { list-style:none !important; margin:12px 0 18px !important; padding:0 !important; counter-reset:ct; }
 .rst-content ol.ct-steps li, ol.ct-steps li { counter-increment:ct; position:relative; padding:0 0 14px 48px !important; margin:0 !important; list-style:none !important; }
-ol.ct-steps li::before { content:counter(ct); position:absolute; left:0; top:0; width:32px; height:32px; border-radius:50%; background:#A9741F; color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
-ol.ct-steps li:not(:last-child)::after { content:""; position:absolute; left:15px; top:34px; bottom:2px; width:2px; background:#EEDDBF; }
+ol.ct-steps li::before { content:counter(ct); position:absolute; left:0; top:0; width:32px; height:32px; border-radius:50%; background:#774E94; color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
+ol.ct-steps li:not(:last-child)::after { content:""; position:absolute; left:15px; top:34px; bottom:2px; width:2px; background:#E6D9F2; }
 ol.ct-steps b { display:block; color:#14171C; }
 ol.ct-steps span { color:#404040; font-size:95%; }
 @media (max-width:720px) { .ct-actions, .ct-dodont { grid-template-columns:1fr; } }

@@ -29,11 +29,11 @@ SITE = "https://adviso-glossary.readthedocs.io/"
 LOGO = "docs/_static/images/logo.png"
 SAME_MEANING = {"as above", "same as above", "as above."}
 
-TEAL, TEAL_DARK, TEAL_BG = colors.HexColor("#A9741F"), colors.HexColor("#7E5615"), colors.HexColor("#FBF5EA")
+TEAL, TEAL_DARK, TEAL_BG = colors.HexColor("#774E94"), colors.HexColor("#5E3D76"), colors.HexColor("#F9F2FF")
 GREY, GREY_BG = colors.HexColor("#7A8494"), colors.HexColor("#F5F7FA")
 BIO_BG = colors.HexColor("#F1F7F6")
 BIO, BIO_DARK = colors.HexColor("#4E8A85"), colors.HexColor("#3F6965")
-AMBER, AMBER_BG = colors.HexColor("#D99A1E"), colors.HexColor("#FFF8EB")
+AMBER, AMBER_BG = colors.HexColor("#774E94"), colors.HexColor("#F9F2FF")
 INK, MUTED, RULE = colors.HexColor("#14171C"), colors.HexColor("#5B6270"), colors.HexColor("#E1E4E8")
 
 
@@ -47,32 +47,36 @@ def release():
     return m.group(1) if m else ""
 
 
-def load():
-    df = pd.read_excel(INPUT, sheet_name="Sheet1")
+def load(include_drafts=True):
+    frames = [(pd.read_excel(INPUT, sheet_name="Sheet1"), False)]
+    if include_drafts:
+        frames.append((pd.read_excel(INPUT, sheet_name="Draft terms"), True))
     rows = []
-    for _, r in df.iterrows():
-        term = clean(r.get("Term"))
-        if not term:
-            continue
-        bio = clean(r.get("Bioinformatics translation"))
-        same = bio.lower() in SAME_MEANING
-        refs = []
-        names = [x.strip() for x in clean(r.get("Ontological reference(s)")).split("|") if x.strip()]
-        links = [x.strip() for x in clean(r.get("Link to reference")).split("|") if x.strip()]
-        if names and len(names) == len(links):
-            for n, l in zip(names, links):
-                refs.append((n.split("[")[0].strip(), l))
-        rows.append({
-            "Term": term,
-            "Definition (laboratory, ISO)": clean(r.get("Definition")),
-            "Example (laboratory)": clean(r.get("Example usage")),
-            "Bioinformatics translation": "Same meaning in bioinformatics: the laboratory definition applies as written." if same else bio,
-            "Example (bioinformatics)": clean(r.get("Bioinformatics example sentence")),
-            "Common confusion": clean(r.get("Common Confusion/ Motivation")),
-            "Ontology references": "; ".join(f"{n} ({l})" for n, l in refs),
-            "Source": clean(r.get("Source")),
-            "_same": same, "_refs": refs,
-        })
+    for df, draft in frames:
+      for _, r in df.iterrows():
+          term = clean(r.get("Term"))
+          if not term:
+              continue
+          bio = clean(r.get("Bioinformatics translation"))
+          same = bio.lower() in SAME_MEANING
+          refs = []
+          names = [x.strip() for x in clean(r.get("Ontological reference(s)")).split("|") if x.strip()]
+          links = [x.strip() for x in clean(r.get("Link to reference")).split("|") if x.strip()]
+          if names and len(names) == len(links):
+              for n, l in zip(names, links):
+                  refs.append((n.split("[")[0].strip(), l))
+          rows.append({
+              "Term": term,
+              "Definition (laboratory, ISO)": clean(r.get("Definition")),
+              "Example (laboratory)": clean(r.get("Example usage")),
+              "Bioinformatics translation": "Same meaning in bioinformatics: the laboratory definition applies as written." if same else bio,
+              "Example (bioinformatics)": clean(r.get("Bioinformatics example sentence")),
+              "Common confusion": clean(r.get("Common Confusion/ Motivation")),
+              "Ontology references": "; ".join(f"{n} ({l})" for n, l in refs),
+              "Source": clean(r.get("Source")),
+              "Status": "Draft for review" if draft else "Published",
+              "_draft": draft, "_same": same, "_refs": refs,
+          })
     rows.sort(key=lambda x: x["Term"].lower())
     return rows
 
@@ -86,7 +90,7 @@ def write_tables(rows):
         df.to_excel(xw, index=False, sheet_name="Glossary")
         ws = xw.sheets["Glossary"]
         from openpyxl.styles import Alignment, Font, PatternFill
-        widths = [28, 60, 60, 60, 60, 50, 40, 40]
+        widths = [28, 60, 60, 60, 60, 50, 40, 40, 18]
         for i, w in enumerate(widths, 1):
             ws.column_dimensions[chr(64 + i)].width = w
         for c in ws[1]:
@@ -106,6 +110,7 @@ def write_tables(rows):
             f"The current version is at {SITE}",
             "Examples are drawn from Pathogen Exemplar, the fictional case study used across the advISO Guide Series.",
             "Entries with a Source include contributions from the advISO October 2026 Pilot Site Workshop.",
+            "Entries with the Status \"Draft for review\" are proposed terms not yet reviewed by the advISO team; their wording may change.",
             "Shared under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
         ], 1):
             about.cell(i, 1, line).font = Font(bold=(i == 1), size=14 if i == 1 else 11)
@@ -129,7 +134,7 @@ def write_pdf(rows):
         "meta": ParagraphStyle("meta", fontName="Helvetica", fontSize=8.5, leading=12, textColor=MUTED, spaceBefore=3),
     }
     S["blabel"] = ParagraphStyle("blabel", parent=S["label"], textColor=BIO_DARK)
-    S["alabel"] = ParagraphStyle("alabel", parent=S["label"], textColor=colors.HexColor("#9A6A0E"))
+    S["alabel"] = ParagraphStyle("alabel", parent=S["label"], textColor=colors.HexColor("#5E3D76"))
 
     W = A4[0] - 36 * mm
 
@@ -194,9 +199,10 @@ def write_pdf(rows):
         Paragraph("A shared glossary of ISO 15189 terms, each with what it means in the laboratory alongside what it means for bioinformatics, giving wet laboratory and bioinformatics staff a common language.", S["lead"]),
         Paragraph("The examples are drawn from Pathogen Exemplar, the fictional case study used across the advISO Guide Series, in which a regional laboratory sets up a whole-genome sequencing service called Exemplar sequencing. Entries marked <b>Pilot Site Workshop</b> include definitions contributed by participants at the advISO October 2026 Pilot Site Workshop.", S["lead"]),
         Spacer(1, 3 * mm),
-        Paragraph(f"Release {rel} · {len(rows)} terms · generated {today}", S["small"]),
-        Paragraph(f'This is a snapshot. The current version, and the forms for suggesting a new term or a change, are at <a href="{SITE}" color="#7E5615">{SITE}</a>.', S["small"]),
-        Paragraph('Shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" color="#7E5615">CC BY-SA 4.0</a>. You are free to share and adapt it, with attribution.', S["small"]),
+        Paragraph(f"Release {rel} · {sum(not r['_draft'] for r in rows)} terms and {sum(r['_draft'] for r in rows)} draft terms · generated {today}", S["small"]),
+        Paragraph("Entries marked <b>Draft for review</b> are proposed terms that have not yet been reviewed by the advISO team, and their wording may change.", S["small"]),
+        Paragraph(f'This is a snapshot. The current version, and the forms for suggesting a new term or a change, are at <a href="{SITE}" color="#5E3D76">{SITE}</a>.', S["small"]),
+        Paragraph('Shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" color="#5E3D76">CC BY-SA 4.0</a>. You are free to share and adapt it, with attribution.', S["small"]),
         Spacer(1, 6 * mm),
     ]
 
@@ -208,6 +214,8 @@ def write_pdf(rows):
             lead = [Paragraph(letter, S["letter"])]  # kept with the first entry below
             current = letter
         tags = []
+        if r["_draft"]:
+            tags.append('<font color="#9B2C3A" size="8">  DRAFT FOR REVIEW</font>')
         if r["_same"]:
             tags.append('<font color="#3F6965" size="8">  SAME MEANING IN BIOINFORMATICS</font>')
         if r["Source"]:
@@ -222,7 +230,7 @@ def write_pdf(rows):
         if r["Source"]:
             meta.append(html.escape(r["Source"]))
         if r["_refs"]:
-            meta.append("Ontology: " + ", ".join(f'<a href="{html.escape(l)}" color="#7E5615">{html.escape(n)}</a>' for n, l in r["_refs"]))
+            meta.append("Ontology: " + ", ".join(f'<a href="{html.escape(l)}" color="#5E3D76">{html.escape(n)}</a>' for n, l in r["_refs"]))
         for m in meta:
             parts.append(Paragraph(m, S["meta"]))
         story += [KeepTogether(lead + [head] + parts), Spacer(1, 7)]
@@ -232,7 +240,8 @@ def write_pdf(rows):
 
 if __name__ == "__main__":
     os.makedirs(OUT_DIR, exist_ok=True)
-    rows = load()
+    import sys
+    rows = load(include_drafts="--no-drafts" not in sys.argv)
     write_tables(rows)
     write_pdf(rows)
     print(f"Wrote {len(rows)} terms to {OUT_DIR}/{NAME}.pdf, .xlsx and .csv")

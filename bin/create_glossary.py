@@ -69,9 +69,9 @@ def example_html(text):
     return f'<div class="gl-example"><span class="gl-label">Example</span><p>“{esc(text)}”</p></div>'
 
 
-# Pass --drafts to include the "Draft terms" sheet, marked as drafts, for a local
-# preview only. Don't commit a glossary.md built with --drafts.
-include_drafts = "--drafts" in sys.argv
+# Terms on the "Draft terms" sheet are included and marked "Draft for review".
+# Pass --no-drafts to build the glossary from Sheet1 only.
+include_drafts = "--no-drafts" not in sys.argv
 
 df = pd.read_excel(input_excel, sheet_name="Sheet1")
 rows = []
@@ -101,6 +101,12 @@ with open(output_md, "w") as f:
         "Entries marked <span class='gl-badge gl-badge-ws'>Pilot Site Workshop</span> include definitions contributed by "
         "participants at the advISO October 2026 Pilot Site Workshop.\n\n"
     )
+    if include_drafts:
+        f.write(
+            "Entries marked <span class='gl-badge gl-badge-draft'>Draft for review</span> are proposed terms that "
+            "have not yet been reviewed by the advISO team. Their wording may change. "
+            "[Comment on a draft or suggest a change](https://github.com/advISO-project/advISO_glossary/issues/new/choose).\n\n"
+        )
 
     # Search box, result count and A-Z bar
     letters = sorted({t[0].upper() for t, _ in rows})
@@ -152,7 +158,7 @@ with open(output_md, "w") as f:
 
         same = bio_def.lower() in SAME_MEANING
         search_text = " ".join(
-            x for x in [term, definition, example, "" if same else bio_def, bio_example, confusion, source] if x
+            x for x in [term, definition, example, "" if same else bio_def, bio_example, confusion, source, "draft for review" if row.get("_draft") else ""] if x
         ).lower()
 
         badges = []

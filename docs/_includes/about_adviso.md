@@ -12,13 +12,14 @@ The glossary is part of the advISO Guide Series. Each guide covers a different p
     <a class="asp-visit" href="https://adviso-guide-series.readthedocs.io/" target="_blank" rel="noopener">Visit the series &rarr;</a>
   </div>
   <div class="asp-pills">
-    <a class="asp-pill" href="https://adviso-sop-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#4CB07E"></span>SOP Writing Guide</a>
-    <a class="asp-pill" href="https://adviso-audit-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#E08A3C"></span>Audit Guide</a>
-    <a class="asp-pill" href="https://adviso-competency-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#E0606A"></span>Competency Guide</a>
-    <a class="asp-pill" href="https://adviso-validation-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#5B9BDF"></span>Validation Guide</a>
-    <span class="asp-pill asp-cur" aria-current="page"><span class="asp-dot" style="background:#E3A83E"></span>Glossary of Terms <small>(this guide)</small></span>
+    <a class="asp-pill" href="https://adviso-sop-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#65C27C"></span>SOP Writing Guide</a>
+    <a class="asp-pill" href="https://adviso-audit-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#D7A035"></span>Audit Guide</a>
+    <a class="asp-pill" href="https://adviso-competency-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#F4877F"></span>Competency Guide</a>
+    <a class="asp-pill" href="https://adviso-validation-guide.readthedocs.io/" target="_blank" rel="noopener"><span class="asp-dot" style="background:#6EADFE"></span>Validation Guide</a>
+    <span class="asp-pill asp-cur" aria-current="page"><span class="asp-dot" style="background:#C592EA"></span>Glossary of Terms <small>(this guide)</small></span>
+      <span class="asp-pill asp-soon"><span class="asp-dot" style="background:#00C3CC"></span>Good Coding Practice <small>(coming soon)</small></span>
   </div>
-  <div class="asp-stripe"><span style="background:#4CB07E"></span><span style="background:#E08A3C"></span><span style="background:#E0606A"></span><span style="background:#5B9BDF"></span><span style="background:#E3A83E"></span></div>
+  <div class="asp-stripe"><span style="background:#65C27C"></span><span style="background:#D7A035"></span><span style="background:#F4877F"></span><span style="background:#6EADFE"></span><span style="background:#C592EA"></span><span style="background:#00C3CC"></span></div>
 </div>
 <style>
 .asp { background:#22324A; border-radius:14px; overflow:hidden; box-shadow:0 2px 6px rgba(0,0,0,.15); margin:8px 0 24px; }
@@ -34,7 +35,8 @@ a.asp-visit:hover { background:rgba(255,255,255,.1); }
 .rst-content .asp-pill, .asp-pill { display:flex; align-items:center; gap:8px; background:rgba(255,255,255,.08); color:#fff !important; text-decoration:none !important; font-size:14.5px; font-weight:600; padding:7px 14px; border-radius:18px; }
 a.asp-pill:hover { background:rgba(255,255,255,.18); }
 .asp-cur { background:rgba(255,255,255,.18) !important; }
-.asp-cur small { font-weight:400; color:#C9D4E2; }
+.asp-cur small, .asp-soon small { font-weight:400; color:#C9D4E2; }
+.asp-soon { opacity:.75; }
 .asp-dot { width:10px; height:10px; border-radius:50%; flex:0 0 10px; }
 .asp-stripe { display:flex; height:6px; } .asp-stripe span { flex:1; }
 @media (max-width:560px) { .asp-visit { margin-left:0; } }
