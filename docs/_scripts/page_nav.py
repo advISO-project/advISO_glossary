@@ -9,7 +9,7 @@ it adds to the template context:
                kind is 'num' (numbered, e.g. '4' or '4.2'), 'home' or 'page' (unnumbered)
   adv_next     the same for the next page
   adv_toc      [(title, anchor)] for the page's main sections, when there are three or more
-  adv_keypoints  HTML of the page's "In brief" list, repeated as "Key points" at the end
+  adv_keypoints  HTML of the page's "In brief" list, repeated as "Key points" at the end of long pages
 """
 
 import copy
@@ -20,6 +20,9 @@ from docutils import nodes
 
 ITEM = re.compile(r'<a href="(pages/[^"]+)\.html"><span class="gh-n" style="background:(#[0-9A-Fa-f]{6})">(\d+)</span>'
                   r'<span><b>(.*?)</b><small>(.*?)</small>')
+
+# Pages shorter than this skip the end-of-page Key points recap
+KEYPOINTS_MIN_WORDS = 900
 
 
 def _sections(app):
@@ -67,7 +70,9 @@ def _page_context(app, pagename, templatename, context, doctree):
                 'color': secs[t]['color'] if t else None}
 
     context['adv_toc'] = _toc(doctree) if pagename != app.config.root_doc else []
-    context['adv_keypoints'] = _keypoints(app, doctree) if pagename != app.config.root_doc else ''
+    # The end-of-page recap only earns its place on long pages, where In brief is well out of view
+    long_page = doctree is not None and len(doctree.astext().split()) >= KEYPOINTS_MIN_WORDS
+    context['adv_keypoints'] = _keypoints(app, doctree) if pagename != app.config.root_doc and long_page else ''
     context['adv_prev'] = card('prev', 1)
     context['adv_next'] = card('next', 2)
 
