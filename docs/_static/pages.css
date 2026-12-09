@@ -20,7 +20,9 @@ body:has(.adv-pb) .rst-content .document h1:first-of-type { position:absolute; w
 .adv-pn-next { grid-column:2; justify-content:flex-end; text-align:right; }
 .adv-pn-c small { display:block; font-size:11.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--g-deep); margin-bottom:2px; }
 .adv-pn-c b { display:block; color:#14171C; font-size:15px; line-height:1.35; }
-.adv-pn-n { flex:0 0 30px; height:30px; border-radius:50%; color:#fff; font-weight:700; font-size:13px; display:flex; align-items:center; justify-content:center; }
+.adv-pn-n { flex:0 0 auto; min-width:30px; height:30px; padding:0 7px; box-sizing:border-box; border-radius:15px; color:#fff; font-weight:700; font-size:13px; display:flex; align-items:center; justify-content:center; }
+.adv-pn-sub { font-size:12px; letter-spacing:.01em; }
+.adv-pn-icon { background:color-mix(in srgb, var(--g-deep) 12%, white); color:var(--g-deep); padding:0; }
 .adv-pn-arrow { flex:0 0 auto; font-size:20px; color:var(--g-deep); }
 @media (max-width:720px) { .adv-pn { grid-template-columns:1fr; } .adv-pn-next { grid-column:1; } .rst-content p.rst-content p.adv-pb-t { font-size:23px; } }
 

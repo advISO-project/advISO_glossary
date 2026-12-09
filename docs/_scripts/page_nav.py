@@ -5,7 +5,8 @@ so section numbers, colours and one-line summaries have a single source. For eac
 it adds to the template context:
 
   adv_sec      {'num', 'total', 'summary', 'color'} for the page's top-level section, or None
-  adv_prev     {'title', 'link', 'num', 'color'} for the previous page, or None
+  adv_prev     {'title', 'link', 'kind', 'num', 'color'} for the previous page, or None;
+               kind is 'num' (numbered, e.g. '4' or '4.2'), 'home' or 'page' (unnumbered)
   adv_next     the same for the next page
   adv_toc      [(title, anchor)] for the page's main sections, when there are three or more
   adv_keypoints  HTML of the page's "In brief" list, repeated as "Key points" at the end
@@ -60,14 +61,28 @@ def _page_context(app, pagename, templatename, context, doctree):
             return None
         t = _top(doc, rel, secs)
         title = 'Home' if doc == app.config.root_doc else link.get('title', '')
-        return {'title': title, 'link': link.get('link', '#'),
-                'num': secs[t]['num'] if t and t == doc else None,
+        kind = 'home' if doc == app.config.root_doc else ('num' if t else 'page')
+        return {'title': title, 'link': link.get('link', '#'), 'kind': kind,
+                'num': _label(doc, t, rel, secs, app.builder._adv_inc) if t else None,
                 'color': secs[t]['color'] if t else None}
 
     context['adv_toc'] = _toc(doctree) if pagename != app.config.root_doc else []
     context['adv_keypoints'] = _keypoints(app, doctree) if pagename != app.config.root_doc else ''
     context['adv_prev'] = card('prev', 1)
     context['adv_next'] = card('next', 2)
+
+
+def _label(doc, top, rel, secs, inc):
+    """'4' for a section page, '4.2' for the second page inside section 4, and so on."""
+    parts = []
+    while doc and doc != top:
+        parent = rel.get(doc, [None])[0]
+        kids = inc.get(parent, [])
+        if doc not in kids:
+            return str(secs[top]['num'])
+        parts.insert(0, str(kids.index(doc) + 1))
+        doc = parent
+    return '.'.join([str(secs[top]['num'])] + parts)
 
 
 def _toc(doctree):
@@ -107,10 +122,12 @@ def _keypoints(app, doctree):
 def _init(app):
     app.builder._adv_secs = _sections(app)
     app.builder._adv_rel = {}
+    app.builder._adv_inc = {}
 
 
 def _rel(app, env):
     app.builder._adv_rel = env.collect_relations()
+    app.builder._adv_inc = dict(env.toctree_includes)
 
 
 def setup_page_nav(app):

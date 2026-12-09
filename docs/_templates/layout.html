@@ -58,13 +58,14 @@
   {{ adv_keypoints }}
 </aside>
 {%- endif %}
+{%- macro adv_badge(c) -%}{%- if c.kind == "num" %}<span class="adv-pn-n{% if "." in c.num %} adv-pn-sub{% endif %}" style="background:{{ c.color }}">{{ c.num }}</span>{%- elif c.kind == "home" %}<span class="adv-pn-n adv-pn-icon"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2 7.2 8 2l6 5.2V14H9.6v-3.8H6.4V14H2z" fill="currentColor"/></svg></span>{%- else %}<span class="adv-pn-n adv-pn-icon"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 1.5h5.5L13 5v9.5H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6.5 8.5h4M6.5 11h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>{%- endif -%}{%- endmacro %}
 {%- if adv_prev or adv_next %}
 <nav class="adv-pn" aria-label="Previous and next pages">
   {%- if adv_prev %}
-  <a class="adv-pn-c adv-pn-prev" href="{{ adv_prev.link|e }}" rel="prev"><span class="adv-pn-arrow">&larr;</span>{% if adv_prev.num %}<span class="adv-pn-n" style="background:{{ adv_prev.color }}">{{ adv_prev.num }}</span>{% endif %}<span><small>Previous</small><b>{{ adv_prev.title|striptags|e }}</b></span></a>
+  <a class="adv-pn-c adv-pn-prev" href="{{ adv_prev.link|e }}" rel="prev"><span class="adv-pn-arrow">&larr;</span>{{ adv_badge(adv_prev) }}<span><small>Previous</small><b>{{ adv_prev.title|striptags|e }}</b></span></a>
   {%- endif %}
   {%- if adv_next %}
-  <a class="adv-pn-c adv-pn-next" href="{{ adv_next.link|e }}" rel="next"><span><small>Next</small><b>{{ adv_next.title|striptags|e }}</b></span>{% if adv_next.num %}<span class="adv-pn-n" style="background:{{ adv_next.color }}">{{ adv_next.num }}</span>{% endif %}<span class="adv-pn-arrow">&rarr;</span></a>
+  <a class="adv-pn-c adv-pn-next" href="{{ adv_next.link|e }}" rel="next"><span><small>Next</small><b>{{ adv_next.title|striptags|e }}</b></span>{{ adv_badge(adv_next) }}<span class="adv-pn-arrow">&rarr;</span></a>
   {%- endif %}
 </nav>
 {%- endif %}
