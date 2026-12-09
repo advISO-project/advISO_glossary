@@ -84,3 +84,24 @@ body:has(.adv-pb) .rst-content .document h1:first-of-type { position:absolute; w
 .adv-stats b { font-family:"Roboto Slab", Georgia, serif; font-size:32px; line-height:1; color:var(--g-deep); }
 .adv-stats span { font-size:13.5px; line-height:1.4; color:#404040; }
 @media (max-width:720px) { .rst-content .adv-otp ol { columns:1; } .adv-stats { grid-template-columns:1fr; } }
+
+/* ---- Phones ---- */
+@media (max-width:720px) {
+  /* The page banner already shows where you are, so drop the breadcrumb bar */
+  [role="navigation"][aria-label="Page navigation"] { display:none; }
+  /* Wide tables scroll sideways inside their own box, not the whole page */
+  .rst-content .wy-table-responsive { overflow-x:auto !important; -webkit-overflow-scrolling:touch; margin-bottom:20px; }
+  .rst-content table.docutils { font-size:13.5px; }
+  .rst-content table.docutils td, .rst-content table.docutils th { padding:7px 9px !important; }
+  /* Number tiles: three across, number above the label */
+  .rst-content .adv-stats, .rst-content .gh-stats { grid-template-columns:repeat(3,1fr) !important; gap:8px !important; }
+  .adv-stats > div, .gh-stats > div { flex-direction:column; align-items:flex-start !important; gap:4px !important; padding:10px 10px !important; }
+  .adv-stats b, .gh-stats b { font-size:26px !important; }
+  .adv-stats span, .gh-stats span { font-size:12px !important; line-height:1.35 !important; }
+  /* Banner and cards: a little tighter */
+  .adv-pb-in { padding:16px 18px 14px; }
+  .rst-content p.adv-pb-k { font-size:12px; }
+  .adv-otp { padding:10px 14px 8px; }
+  .rst-content .gh-series img, .gh-series img { flex:none !important; width:100% !important; max-width:340px; }
+  .adv-kp { padding:12px 16px 4px; }
+}
