@@ -2,7 +2,7 @@
 <div class="gh-hero">
   <div class="gh-in">
     <div class="gh-meta"><p class="gh-kicker">advISO Glossary of Terms</p><span class="gh-rel"></span><span class="gh-dev">In development</span></div>
-    <p class="gh-h">One language for the laboratory and bioinformatics</p>
+    <p class="gh-h">A common language for the laboratory and bioinformatics</p>
     <p class="gh-lead">A shared glossary of <a href="https://www.iso.org/standard/76677.html" target="_blank" rel="noopener">ISO 15189</a> terms, each with a definition, a bioinformatics translation and examples of use, giving wet laboratory and bioinformatics staff a common language.</p>
     <div class="gh-cta">
       <a class="gh-btn " href="pages/glossary.html">Browse the glossary &rarr;</a>
