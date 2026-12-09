@@ -192,6 +192,22 @@ html_css_files.append('landing.css')
 html_css_files.append('pages.css')
 html_context['guide_label'] = guide_subtitle
 
+# -- Cache busting: version stamp on our stylesheets ----------------------------
+# Browsers keep old copies of CSS files. A short hash of each file's contents is
+# added to its link, so an updated stylesheet is always fetched after a change.
+import hashlib as _hashlib
+
+
+def _stamp(name):
+    path = os.path.join(os.path.dirname(__file__), '_static', name)
+    if '?' in name or not os.path.exists(path):
+        return name
+    with open(path, 'rb') as _fh:
+        return f"{name}?v={_hashlib.md5(_fh.read()).hexdigest()[:8]}"
+
+
+html_css_files = [_stamp(f) for f in html_css_files]
+
 # -- Custom config values ----------------------------------------------------
 
 def setup(app):
