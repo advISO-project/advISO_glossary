@@ -92,15 +92,13 @@ with open(output_md, "w") as f:
     f.write("(glossary)=\n\n")
     f.write("# Glossary of ISO terms\n\n")
     # Key numbers, counted from the spreadsheet so they stay correct
-    n_pub = sum(1 for _, r in rows if not r["_draft"])
-    n_draft = sum(1 for _, r in rows if r["_draft"])
-    tiles = [(n_pub, "ISO 15189 terms, each translated for bioinformatics")]
-    if include_drafts:
-        tiles.append((n_draft, "draft terms open for review"))
-    tiles.append((3, "download formats: PDF, Excel and CSV"))
-    f.write("```{raw} html\n<div class=\"adv-stats\">"
-            + "".join(f"\n  <div><b>{n}</b><span>{d}</span></div>" for n, d in tiles)
-            + "\n</div>\n```\n\n")
+    # Drafts are counted in, since they are reviewed before each release
+    tiles = [(len(rows), "ISO 15189 terms, each translated for bioinformatics"),
+             (3, "download formats: PDF, Excel and CSV")]
+    stats_html = ("<div class=\"{cls}\">"
+                  + "".join(f"\n  <div><b>{n}</b><span>{d}</span></div>" for n, d in tiles)
+                  + "\n</div>")
+    f.write("```{raw} html\n" + stats_html.format(cls="adv-stats") + "\n```\n\n")
     f.write(
         "Each entry gives the meaning of the term in an ISO 15189 laboratory alongside "
         "what it means for bioinformatics. The examples are drawn from "
@@ -111,12 +109,8 @@ with open(output_md, "w") as f:
         "Entries marked <span class='gl-badge gl-badge-ws'>Pilot Site Workshop</span> include definitions contributed by "
         "participants at the advISO October 2026 Pilot Site Workshop.\n\n"
     )
-    if include_drafts:
-        f.write(
-            "Entries marked <span class='gl-badge gl-badge-draft'>Draft for review</span> are proposed terms that "
-            "have not yet been reviewed by the advISO team. Their wording may change. "
-            "[Comment on a draft or suggest a change](https://github.com/advISO-project/advISO_glossary/issues/new/choose).\n\n"
-        )
+    # Draft entries keep their "Draft for review" pill for the team's own review,
+    # so the page does not explain the pill to readers
 
     # Search box, result count and A-Z bar
     letters = sorted({t[0].upper() for t, _ in rows})
@@ -246,3 +240,13 @@ with open(output_md, "w") as f:
 
     if current is not None:
         f.write("```{raw} html\n</section>\n```\n")
+
+
+# Keep the same key numbers on the landing page (docs/intro.md) in step
+intro_md = "docs/intro.md"
+with open(intro_md) as f:
+    intro = f.read()
+new_intro = re.sub(r'<div class="gh-stats">.*?\n</div>', lambda m: stats_html.format(cls="gh-stats"), intro, count=1, flags=re.S)
+if new_intro != intro:
+    with open(intro_md, "w") as f:
+        f.write(new_intro)

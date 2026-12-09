@@ -4,8 +4,7 @@
 
 ```{raw} html
 <div class="adv-stats">
-  <div><b>90</b><span>ISO 15189 terms, each translated for bioinformatics</span></div>
-  <div><b>63</b><span>draft terms open for review</span></div>
+  <div><b>153</b><span>ISO 15189 terms, each translated for bioinformatics</span></div>
   <div><b>3</b><span>download formats: PDF, Excel and CSV</span></div>
 </div>
 ```
@@ -13,8 +12,6 @@
 Each entry gives the meaning of the term in an ISO 15189 laboratory alongside what it means for bioinformatics. The examples are drawn from {ref}`Pathogen Exemplar <case-study>`, the fictional worked example used across the advISO Guide Series.
 
 Entries marked <span class='gl-badge gl-badge-ws'>Pilot Site Workshop</span> include definitions contributed by participants at the advISO October 2026 Pilot Site Workshop.
-
-Entries marked <span class='gl-badge gl-badge-draft'>Draft for review</span> are proposed terms that have not yet been reviewed by the advISO team. Their wording may change. [Comment on a draft or suggest a change](https://github.com/advISO-project/advISO_glossary/issues/new/choose).
 
 ```{raw} html
 <div class="gl-downloads"><span>Download the glossary:</span><a href="../_static/downloads/advISO_Glossary_of_Terms.pdf" download>PDF</a><a href="../_static/downloads/advISO_Glossary_of_Terms.xlsx" download>Excel</a><a href="../_static/downloads/advISO_Glossary_of_Terms.csv" download>CSV</a></div>

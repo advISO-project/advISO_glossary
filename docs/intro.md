@@ -12,8 +12,7 @@
   <div class="gh-band"></div>
 </div>
 <div class="gh-stats">
-  <div><b>90</b><span>ISO 15189 terms, each translated for bioinformatics</span></div>
-  <div><b>63</b><span>draft terms open for review</span></div>
+  <div><b>153</b><span>ISO 15189 terms, each translated for bioinformatics</span></div>
   <div><b>3</b><span>download formats: PDF, Excel and CSV</span></div>
 </div>
 <p class="gh-sub">Standards such as ISO 15189 were written with the wet laboratory in mind, where terms describe instruments, reagents and specimens. Bioinformatics works with pipelines, data and software, so the same terms can be hard to apply. Whether you are validating a pipeline or calibrating a sequencer, the glossary shows how each concept carries across.</p>
@@ -61,7 +60,7 @@ body:has(.gh-hero) [role="navigation"][aria-label="Page navigation"] { display:n
 .rst-content .gh-meta p.gh-kicker { margin:0; }
 .gh-rel { font-size:12.5px; color:#AEBBCC; }
 .gh-dev { font-size:10.5px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:#22324A; background:#C592EA; border-radius:10px; padding:2px 9px; }
-.gh-stats { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:0 0 18px; }
+.gh-stats { display:grid; grid-auto-flow:column; grid-auto-columns:1fr; gap:12px; margin:0 0 18px; }
 .gh-stats > div { background:#fff; border:1px solid #E3E6EA; border-radius:10px; padding:12px 16px; display:flex; gap:12px; align-items:center; }
 .gh-stats b { font-family:"Roboto Slab", Georgia, serif; font-size:34px; line-height:1; color:#774E94; }
 .gh-stats span { font-size:13.5px; line-height:1.4; color:#404040; }
